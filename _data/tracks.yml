@@ -105,7 +105,7 @@
   about: Docker images for the JVM, Kubernetes objects and probes, Helm, CI/CD pipelines and deployment strategies.
   topics: [Docker, Kubernetes, Probes, Helm, CI/CD, Blue-green & canary]
 - slug: obs
-  status: planned
+  status: live
   title: Observability
   short: Observability
   area: Delivery
