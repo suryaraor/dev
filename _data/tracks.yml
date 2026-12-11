@@ -89,7 +89,7 @@
   about: TypeScript's type system, Vue 3 and the Composition API, state with Pinia, routing, talking to a Spring backend, and building with Vite.
   topics: [TypeScript, Vue 3, Composition API, Pinia, Vue Router, Vite]
 - slug: test
-  status: planned
+  status: live
   title: Testing
   short: Testing
   area: Delivery
