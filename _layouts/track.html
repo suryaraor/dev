@@ -24,6 +24,9 @@ layout: default
     <ul class="chips">{% for x in t.topics %}<li>{{ x }}</li>{% endfor %}</ul>
     <h3>Versions</h3>
     <p class="versions">{{ site.versions }}</p>
+    {% assign blc = site.data.blog.courses[page.slug] %}{% if blc %}<h3 class="with-ico">{% include icon.html name="blog" px=18 %}Blog</h3>
+    <p><a class="fc-course" data-sa href="{{ blc.url }}" target="_blank" rel="noopener">Read the story: {{ blc.title }} →</a></p>
+    <p class="muted small">The whole track as one story. Each key concept links to its part. <a href="{{ site.data.blog.tag_url }}" target="_blank" rel="noopener">All track posts</a></p>{% endif %}
   </aside>
   <article class="notes">
     {% assign concepts = site.concepts | where: "track", page.slug | sort: "n" %}

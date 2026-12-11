@@ -22,6 +22,7 @@ layout: default
     </ol>
   </aside>
   <article class="notes">
+    {% assign bl_key = page.track | append: '/' | append: page.slug %}{% assign bl = site.data.blog.concepts[bl_key] %}{% if bl %}<div class="reads"><a class="source blog" data-sa href="{{ bl.url }}" target="_blank" rel="noopener" title="{{ bl.label | escape }}">{% include icon.html name="blog" px=22 %}<span data-sa-slot><small>Blog story · {{ bl.label }}</small>{% if bl.kid %}“{{ bl.kid }}”{% else %}Read the story{% endif %} →</span></a></div>{% endif %}
     {{ content }}
   </article>
 </main>

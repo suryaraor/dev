@@ -1,0 +1,1703 @@
+{
+ "tag_url": "https://blog.suryarao.in/tags/#full-stack",
+ "courses": {
+  "ai": {
+   "title": "AI for Java Developers",
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#the-20-ideas-at-a-glance"
+  },
+  "api": {
+   "title": "API Design",
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/api-design/#the-20-ideas-at-a-glance"
+  },
+  "boot": {
+   "title": "Spring Boot & the Spring Container",
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#the-20-ideas-at-a-glance"
+  },
+  "conc": {
+   "title": "Concurrency & Virtual Threads",
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#the-20-ideas-at-a-glance"
+  },
+  "db": {
+   "title": "Databases & SQL",
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#the-20-ideas-at-a-glance"
+  },
+  "java": {
+   "title": "Modern Java (17 to 21)",
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#the-20-ideas-at-a-glance"
+  },
+  "jpa": {
+   "title": "Data Access with JPA, Hibernate & Spring Data",
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#the-20-ideas-at-a-glance"
+  },
+  "jvm": {
+   "title": "JVM Internals & Performance",
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#the-20-ideas-at-a-glance"
+  },
+  "kafka": {
+   "title": "Messaging & Event-Driven Design with Kafka",
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#the-20-ideas-at-a-glance"
+  },
+  "micro": {
+   "title": "Microservices Patterns",
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#the-20-ideas-at-a-glance"
+  },
+  "obs": {
+   "title": "Observability",
+   "url": "https://blog.suryarao.in/2026/12/11/observability/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/observability/#the-20-ideas-at-a-glance"
+  },
+  "ops": {
+   "title": "Containers, Kubernetes & CI/CD",
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#the-20-ideas-at-a-glance"
+  },
+  "sd": {
+   "title": "System Design",
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/system-design/#the-20-ideas-at-a-glance"
+  },
+  "sec": {
+   "title": "Application Security & Spring Security",
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#the-20-ideas-at-a-glance"
+  },
+  "test": {
+   "title": "Testing",
+   "url": "https://blog.suryarao.in/2026/12/11/testing/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/testing/#the-20-ideas-at-a-glance"
+  },
+  "web": {
+   "title": "Frontend with TypeScript & Vue",
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#the-20-ideas-at-a-glance"
+  }
+ },
+ "concepts": {
+  "ai/advanced-rag": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-3-the-professors-own-library",
+   "label": "Part 3: The Professor’s own library",
+   "kid": "Keyword plus meaning, reorder, rewrite"
+  },
+  "ai/agents": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-4-trusting-the-assistant",
+   "label": "Part 4: Trusting the assistant",
+   "kid": "Plan, act, check within limits"
+  },
+  "ai/chat-memory": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-2-working-together",
+   "label": "Part 2: Working together",
+   "kid": "The office keeps the notes"
+  },
+  "ai/chunking-ingestion": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-3-the-professors-own-library",
+   "label": "Part 3: The Professor’s own library",
+   "kid": "Cut papers into titled sections"
+  },
+  "ai/embeddings": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-3-the-professors-own-library",
+   "label": "Part 3: The Professor’s own library",
+   "kid": "Meaning fingerprints"
+  },
+  "ai/evals": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-4-trusting-the-assistant",
+   "label": "Part 4: Trusting the assistant",
+   "kid": "Exam questions for every version"
+  },
+  "ai/langchain4j": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-1-getting-to-know-the-assistant",
+   "label": "Part 1: Getting to know the assistant",
+   "kid": "Describe the job on a form"
+  },
+  "ai/llm-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-1-getting-to-know-the-assistant",
+   "label": "Part 1: Getting to know the assistant",
+   "kid": "One word-piece at a time"
+  },
+  "ai/llm-observability": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-4-trusting-the-assistant",
+   "label": "Part 4: Trusting the assistant",
+   "kid": "Log every request and cost"
+  },
+  "ai/llm-security": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-4-trusting-the-assistant",
+   "label": "Part 4: Trusting the assistant",
+   "kid": "No more access than the person helped"
+  },
+  "ai/local-models": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-4-trusting-the-assistant",
+   "label": "Part 4: Trusting the assistant",
+   "kid": "The right assistant for each job"
+  },
+  "ai/mcp": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-2-working-together",
+   "label": "Part 2: Working together",
+   "kid": "A standard plug for tools"
+  },
+  "ai/prompt-engineering": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-1-getting-to-know-the-assistant",
+   "label": "Part 1: Getting to know the assistant",
+   "kid": "Clear instructions and examples"
+  },
+  "ai/rag": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-3-the-professors-own-library",
+   "label": "Part 3: The Professor’s own library",
+   "kid": "Answer only from the pages given"
+  },
+  "ai/spring-ai": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-1-getting-to-know-the-assistant",
+   "label": "Part 1: Getting to know the assistant",
+   "kid": "A Spring-style intercom"
+  },
+  "ai/streaming": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-2-working-together",
+   "label": "Part 2: Working together",
+   "kid": "Read the answer as it’s written"
+  },
+  "ai/structured-output": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-1-getting-to-know-the-assistant",
+   "label": "Part 1: Getting to know the assistant",
+   "kid": "A form to fill, every box checked"
+  },
+  "ai/tokens-context": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-1-getting-to-know-the-assistant",
+   "label": "Part 1: Getting to know the assistant",
+   "kid": "Pieces, desk size and cost"
+  },
+  "ai/tool-calling": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-2-working-together",
+   "label": "Part 2: Working together",
+   "kid": "Request slips the office checks"
+  },
+  "ai/vector-stores": {
+   "url": "https://blog.suryarao.in/2026/12/11/ai-for-java-developers/#part-3-the-professors-own-library",
+   "label": "Part 3: The Professor’s own library",
+   "kid": "A cabinet of fingerprints"
+  },
+  "api/api-evolution": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-2-big-menus-and-changing-menus",
+   "label": "Part 2: Big menus and changing menus",
+   "kid": "Only ever add to the menu"
+  },
+  "api/conditional-requests": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-2-big-menus-and-changing-menus",
+   "label": "Part 2: Big menus and changing menus",
+   "kid": "‘Changed since this version?’"
+  },
+  "api/error-contracts": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-1-a-menu-everyone-understands",
+   "label": "Part 1: A menu everyone understands",
+   "kid": "Every complaint in the same format"
+  },
+  "api/file-transfer": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-4-other-windows-for-other-needs",
+   "label": "Part 4: Other windows for other needs",
+   "kid": "Big files in pieces or by side door"
+  },
+  "api/graphql": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-4-other-windows-for-other-needs",
+   "label": "Part 4: Other windows for other needs",
+   "kid": "Ask for exactly the fields you want"
+  },
+  "api/grpc": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-4-other-windows-for-other-needs",
+   "label": "Part 4: Other windows for other needs",
+   "kid": "Compact shorthand between kitchens"
+  },
+  "api/http-caching": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-2-big-menus-and-changing-menus",
+   "label": "Part 2: Big menus and changing menus",
+   "kid": "Keep a copy for an hour"
+  },
+  "api/http-semantics": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-1-a-menu-everyone-understands",
+   "label": "Part 1: A menu everyone understands",
+   "kid": "Which actions are safe to repeat"
+  },
+  "api/idempotency": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-2-big-menus-and-changing-menus",
+   "label": "Part 2: Big menus and changing menus",
+   "kid": "Retries never make two sandwiches"
+  },
+  "api/long-running": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-3-slow-orders-callbacks-and-limits",
+   "label": "Part 3: Slow orders, callbacks and limits",
+   "kid": "‘Accepted, check this ticket’"
+  },
+  "api/openapi": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-2-big-menus-and-changing-menus",
+   "label": "Part 2: Big menus and changing menus",
+   "kid": "A precise written menu"
+  },
+  "api/pagination-filtering": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-2-big-menus-and-changing-menus",
+   "label": "Part 2: Big menus and changing menus",
+   "kid": "One page at a time with a bookmark"
+  },
+  "api/payload-design": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-1-a-menu-everyone-understands",
+   "label": "Part 1: A menu everyone understands",
+   "kid": "Clear, consistent order slips"
+  },
+  "api/rate-limiting": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-3-slow-orders-callbacks-and-limits",
+   "label": "Part 3: Slow orders, callbacks and limits",
+   "kid": "A fair quota per customer"
+  },
+  "api/realtime": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-4-other-windows-for-other-needs",
+   "label": "Part 4: Other windows for other needs",
+   "kid": "Live updates on your order"
+  },
+  "api/resource-modeling": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-1-a-menu-everyone-understands",
+   "label": "Part 1: A menu everyone understands",
+   "kid": "Clear nouns in the paths"
+  },
+  "api/rest-principles": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-1-a-menu-everyone-understands",
+   "label": "Part 1: A menu everyone understands",
+   "kid": "Things plus a few standard verbs"
+  },
+  "api/status-codes": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-1-a-menu-everyone-understands",
+   "label": "Part 1: A menu everyone understands",
+   "kid": "Standard reply signals"
+  },
+  "api/versioning": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-2-big-menus-and-changing-menus",
+   "label": "Part 2: Big menus and changing menus",
+   "kid": "Menu v2 beside the old menu"
+  },
+  "api/webhooks": {
+   "url": "https://blog.suryarao.in/2026/12/11/api-design/#part-3-slow-orders-callbacks-and-limits",
+   "label": "Part 3: Slow orders, callbacks and limits",
+   "kid": "Sam calls you, and signs the call"
+  },
+  "boot/actuator": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-5-running-a-calm-kitchen",
+   "label": "Part 5: Running a calm kitchen",
+   "kid": "A health screen on the wall"
+  },
+  "boot/aop-proxies": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-3-invisible-helpers",
+   "label": "Part 3: Invisible helpers",
+   "kid": "A helper suit around each robot"
+  },
+  "boot/async-scheduling": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-5-running-a-calm-kitchen",
+   "label": "Part 5: Running a calm kitchen",
+   "kid": "Background jobs and timers"
+  },
+  "boot/auto-configuration": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-2-the-kitchen-that-sets-itself-up",
+   "label": "Part 2: The kitchen that sets itself up",
+   "kid": "The kitchen sets itself up from what’s on the shelf"
+  },
+  "boot/bean-lifecycle": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-1-who-builds-the-robots",
+   "label": "Part 1: Who builds the robots?",
+   "kid": "Shared, per-order, warm up and clean up"
+  },
+  "boot/caching": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-5-running-a-calm-kitchen",
+   "label": "Part 5: Running a calm kitchen",
+   "kid": "Write the answer on a board"
+  },
+  "boot/component-scan": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-1-who-builds-the-robots",
+   "label": "Part 1: Who builds the robots?",
+   "kid": "Robots wear badges so the chef finds them"
+  },
+  "boot/dispatcher-servlet": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-4-an-order-arrives",
+   "label": "Part 4: An order arrives",
+   "kid": "One front desk for every order"
+  },
+  "boot/events": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-5-running-a-calm-kitchen",
+   "label": "Part 5: Running a calm kitchen",
+   "kid": "A bell that anyone can react to"
+  },
+  "boot/exception-handling": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-4-an-order-arrives",
+   "label": "Part 4: An order arrives",
+   "kid": "Every apology in the same format"
+  },
+  "boot/externalized-config": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-2-the-kitchen-that-sets-itself-up",
+   "label": "Part 2: The kitchen that sets itself up",
+   "kid": "Recipe cards kept outside the robots"
+  },
+  "boot/filters-interceptors": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-4-an-order-arrives",
+   "label": "Part 4: An order arrives",
+   "kid": "Building doorman versus station doorman"
+  },
+  "boot/http-clients": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-5-running-a-calm-kitchen",
+   "label": "Part 5: Running a calm kitchen",
+   "kid": "A tidy script for calling suppliers"
+  },
+  "boot/ioc-di": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-1-who-builds-the-robots",
+   "label": "Part 1: Who builds the robots?",
+   "kid": "Someone else hands you your tools"
+  },
+  "boot/packaging-startup": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-5-running-a-calm-kitchen",
+   "label": "Part 5: Running a calm kitchen",
+   "kid": "Finish orders, then turn off the ovens"
+  },
+  "boot/profiles": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-2-the-kitchen-that-sets-itself-up",
+   "label": "Part 2: The kitchen that sets itself up",
+   "kid": "Different cards for test and real kitchens"
+  },
+  "boot/rest-controllers": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-4-an-order-arrives",
+   "label": "Part 4: An order arrives",
+   "kid": "Stations that answer in JSON"
+  },
+  "boot/testing-slices": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-5-running-a-calm-kitchen",
+   "label": "Part 5: Running a calm kitchen",
+   "kid": "Test one station or the whole kitchen"
+  },
+  "boot/transactional": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-3-invisible-helpers",
+   "label": "Part 3: Invisible helpers",
+   "kid": "All or nothing, but not if you call yourself"
+  },
+  "boot/validation": {
+   "url": "https://blog.suryarao.in/2026/12/11/spring-boot-and-the-spring-container/#part-4-an-order-arrives",
+   "label": "Part 4: An order arrives",
+   "kid": "Check the order makes sense"
+  },
+  "conc/atomics": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
+   "label": "Part 1: More cooks, more problems",
+   "kid": "A tally clicker that never miscounts"
+  },
+  "conc/completable-future": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-2-organising-the-crew",
+   "label": "Part 2: Organising the crew",
+   "kid": "When both parts are ready, combine"
+  },
+  "conc/concurrent-collections": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
+   "label": "Part 1: More cooks, more problems",
+   "kid": "Shelves built for many hands"
+  },
+  "conc/deadlocks": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-4-when-the-kitchen-jams",
+   "label": "Part 4: When the kitchen jams",
+   "kid": "Two cooks waiting for each other"
+  },
+  "conc/executors": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-2-organising-the-crew",
+   "label": "Part 2: Organising the crew",
+   "kid": "A crew and a ticket rail"
+  },
+  "conc/fork-join": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-2-organising-the-crew",
+   "label": "Part 2: Organising the crew",
+   "kid": "Split the onions again and again"
+  },
+  "conc/locks": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
+   "label": "Part 1: More cooks, more problems",
+   "kid": "Smarter locks"
+  },
+  "conc/memory-model": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
+   "label": "Part 1: More cooks, more problems",
+   "kid": "Pocket copies versus the board"
+  },
+  "conc/pool-sizing": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-2-organising-the-crew",
+   "label": "Part 2: Organising the crew",
+   "kid": "How many cooks, and when to say no"
+  },
+  "conc/producer-consumer": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-4-when-the-kitchen-jams",
+   "label": "Part 4: When the kitchen jams",
+   "kid": "A rail between order-takers and cooks"
+  },
+  "conc/race-conditions": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
+   "label": "Part 1: More cooks, more problems",
+   "kid": "Check and update must be one step"
+  },
+  "conc/reactive": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-4-when-the-kitchen-jams",
+   "label": "Part 4: When the kitchen jams",
+   "kid": "Food flowing through reactions"
+  },
+  "conc/scoped-values": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-3-the-new-hires",
+   "label": "Part 3: The new hires",
+   "kid": "Notes that travel down the chain"
+  },
+  "conc/structured-concurrency": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-3-the-new-hires",
+   "label": "Part 3: The new hires",
+   "kid": "Wait for all helpers, recall on failure"
+  },
+  "conc/synchronized": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
+   "label": "Part 1: More cooks, more problems",
+   "kid": "One key to the pantry"
+  },
+  "conc/synchronizers": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-4-when-the-kitchen-jams",
+   "label": "Part 4: When the kitchen jams",
+   "kid": "Start together, limit the walk-in"
+  },
+  "conc/testing-concurrency": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-4-when-the-kitchen-jams",
+   "label": "Part 4: When the kitchen jams",
+   "kid": "Rehearse rush hour"
+  },
+  "conc/thread-safe-design": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-4-when-the-kitchen-jams",
+   "label": "Part 4: When the kitchen jams",
+   "kid": "Design so sharing is safe"
+  },
+  "conc/threads": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
+   "label": "Part 1: More cooks, more problems",
+   "kid": "Cooks that start, wait and finish"
+  },
+  "conc/virtual-threads": {
+   "url": "https://blog.suryarao.in/2026/12/11/concurrency-and-virtual-threads/#part-3-the-new-hires",
+   "label": "Part 3: The new hires",
+   "kid": "Featherweight helpers that step aside"
+  },
+  "db/acid-transactions": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-3-many-cooks-in-the-vault",
+   "label": "Part 3: Many cooks in the vault",
+   "kid": "All or nothing, and it survives a power cut"
+  },
+  "db/aggregation-window": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-1-neat-boxes",
+   "label": "Part 1: Neat boxes",
+   "kid": "Counts and comparisons"
+  },
+  "db/backup-recovery": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-4-rosas-power-tools-and-backups",
+   "label": "Part 4: Rosa’s power tools and backups",
+   "kid": "Practise restoring the vault"
+  },
+  "db/connection-pooling": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-3-many-cooks-in-the-vault",
+   "label": "Part 3: Many cooks in the vault",
+   "kid": "Doors propped open to share"
+  },
+  "db/ctes-subqueries": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-1-neat-boxes",
+   "label": "Part 1: Neat boxes",
+   "kid": "Questions broken into named steps"
+  },
+  "db/db-locking": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-3-many-cooks-in-the-vault",
+   "label": "Part 3: Many cooks in the vault",
+   "kid": "Waiting for the same page"
+  },
+  "db/db-performance": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-5-other-kinds-of-storage",
+   "label": "Part 5: Other kinds of storage",
+   "kid": "The same routine for every slowdown"
+  },
+  "db/index-types": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-2-finding-things-fast",
+   "label": "Part 2: Finding things fast",
+   "kid": "Special cabinets for special searches"
+  },
+  "db/indexes": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-2-finding-things-fast",
+   "label": "Part 2: Finding things fast",
+   "kid": "A sorted card cabinet"
+  },
+  "db/isolation-levels": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-3-many-cooks-in-the-vault",
+   "label": "Part 3: Many cooks in the vault",
+   "kid": "How much unfinished work you see"
+  },
+  "db/mvcc": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-3-many-cooks-in-the-vault",
+   "label": "Part 3: Many cooks in the vault",
+   "kid": "Never erase, write a new version"
+  },
+  "db/normalization": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-1-neat-boxes",
+   "label": "Part 1: Neat boxes",
+   "kid": "Write each fact once"
+  },
+  "db/nosql": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-5-other-kinds-of-storage",
+   "label": "Part 5: Other kinds of storage",
+   "kid": "Neighbours’ different storage"
+  },
+  "db/partitioning": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-4-rosas-power-tools-and-backups",
+   "label": "Part 4: Rosa’s power tools and backups",
+   "kid": "One box per year"
+  },
+  "db/postgres-features": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-4-rosas-power-tools-and-backups",
+   "label": "Part 4: Rosa’s power tools and backups",
+   "kid": "Upsert, flexible pages, lists"
+  },
+  "db/query-plans": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-2-finding-things-fast",
+   "label": "Part 2: Finding things fast",
+   "kid": "Explain the plan, then time it"
+  },
+  "db/redis": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-5-other-kinds-of-storage",
+   "label": "Part 5: Other kinds of storage",
+   "kid": "A super-fast counter notepad"
+  },
+  "db/relational-model": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-1-neat-boxes",
+   "label": "Part 1: Neat boxes",
+   "kid": "Neat boxes with labels and rules"
+  },
+  "db/replication": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-4-rosas-power-tools-and-backups",
+   "label": "Part 4: Rosa’s power tools and backups",
+   "kid": "Copies in other houses"
+  },
+  "db/sql-joins": {
+   "url": "https://blog.suryarao.in/2026/12/11/databases-and-sql/#part-1-neat-boxes",
+   "label": "Part 1: Neat boxes",
+   "kid": "Line boxes up by matching labels"
+  },
+  "java/annotations-reflection": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-5-labels-and-walls",
+   "label": "Part 5: Labels and walls",
+   "kid": "Sticky notes tools can read"
+  },
+  "java/bigdecimal": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-4-when-things-go-wrong",
+   "label": "Part 4: When things go wrong",
+   "kid": "Exact pennies on invoices"
+  },
+  "java/collections": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-2-bins-and-boxes",
+   "label": "Part 2: Bins and boxes",
+   "kid": "Shelves that know first and last"
+  },
+  "java/collectors": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-3-conveyor-belts",
+   "label": "Part 3: Conveyor belts",
+   "kid": "Sort toys into bins at the end"
+  },
+  "java/date-time": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-4-when-things-go-wrong",
+   "label": "Part 4: When things go wrong",
+   "kid": "Calendars that handle time zones"
+  },
+  "java/enums": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-2-bins-and-boxes",
+   "label": "Part 2: Bins and boxes",
+   "kid": "A fixed list with behaviour"
+  },
+  "java/equals-hashcode": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-2-bins-and-boxes",
+   "label": "Part 2: Bins and boxes",
+   "kid": "Rules for ‘the same toy’"
+  },
+  "java/exceptions": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-4-when-things-go-wrong",
+   "label": "Part 4: When things go wrong",
+   "kid": "Raise the alarm, return the tools"
+  },
+  "java/generics": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-2-bins-and-boxes",
+   "label": "Part 2: Bins and boxes",
+   "kid": "Labels checked on the floor, not the truck"
+  },
+  "java/immutability": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-2-bins-and-boxes",
+   "label": "Part 2: Bins and boxes",
+   "kid": "Toys that never change"
+  },
+  "java/interfaces": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-2-bins-and-boxes",
+   "label": "Part 2: Bins and boxes",
+   "kid": "Job descriptions with defaults"
+  },
+  "java/java-releases": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-1-new-machines-every-six-months",
+   "label": "Part 1: New machines every six months",
+   "kid": "A new machine every six months"
+  },
+  "java/lambdas": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-3-conveyor-belts",
+   "label": "Part 3: Conveyor belts",
+   "kid": "Short instruction cards"
+  },
+  "java/modules": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-5-labels-and-walls",
+   "label": "Part 5: Labels and walls",
+   "kid": "Walls with doors between departments"
+  },
+  "java/optional": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-3-conveyor-belts",
+   "label": "Part 3: Conveyor belts",
+   "kid": "A box marked ‘maybe a toy’"
+  },
+  "java/pattern-matching": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-1-new-machines-every-six-months",
+   "label": "Part 1: New machines every six months",
+   "kid": "Recognise and unpack in one step"
+  },
+  "java/records": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-1-new-machines-every-six-months",
+   "label": "Part 1: New machines every six months",
+   "kid": "Sealed boxes with labelled parts"
+  },
+  "java/sealed-types": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-1-new-machines-every-six-months",
+   "label": "Part 1: New machines every six months",
+   "kid": "Only the toy kinds Maya allows"
+  },
+  "java/streams": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-3-conveyor-belts",
+   "label": "Part 3: Conveyor belts",
+   "kid": "A conveyor belt that filters and counts"
+  },
+  "java/var-and-text-blocks": {
+   "url": "https://blog.suryarao.in/2026/12/11/modern-java-17-to-21/#part-1-new-machines-every-six-months",
+   "label": "Part 1: New machines every six months",
+   "kid": "Shorter names, pasted instructions"
+  },
+  "jpa/batching": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-5-keeping-the-library-fast-and-tidy",
+   "label": "Part 5: Keeping the library fast and tidy",
+   "kid": "File new cards in bundles"
+  },
+  "jpa/cascading-orphans": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-4-two-librarians-one-card",
+   "label": "Part 4: Two librarians, one card",
+   "kid": "Deleting a parent removes its children"
+  },
+  "jpa/dirty-checking": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-1-cards-and-copies",
+   "label": "Part 1: Cards and copies",
+   "kid": "Edit the copy, the clerk sends only changes"
+  },
+  "jpa/entity-mapping": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-1-cards-and-copies",
+   "label": "Part 1: Cards and copies",
+   "kid": "Card layout and a unique number"
+  },
+  "jpa/fetch-strategies": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-2-cards-that-point-to-other-cards",
+   "label": "Part 2: Cards that point to other cards",
+   "kid": "Fetch books and authors together"
+  },
+  "jpa/fetch-types": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-2-cards-that-point-to-other-cards",
+   "label": "Part 2: Cards that point to other cards",
+   "kid": "Bring related cards now or later"
+  },
+  "jpa/inheritance": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-4-two-librarians-one-card",
+   "label": "Part 4: Two librarians, one card",
+   "kid": "Several ways to file similar cards"
+  },
+  "jpa/n-plus-one": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-2-cards-that-point-to-other-cards",
+   "label": "Part 2: Cards that point to other cards",
+   "kid": "One trip for books, a hundred for authors"
+  },
+  "jpa/optimistic-locking": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-4-two-librarians-one-card",
+   "label": "Part 4: Two librarians, one card",
+   "kid": "A version number catches clashes"
+  },
+  "jpa/orm-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-1-cards-and-copies",
+   "label": "Part 1: Cards and copies",
+   "kid": "A clerk who translates desk copies to basement cards"
+  },
+  "jpa/pagination": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-3-asking-good-questions",
+   "label": "Part 3: Asking good questions",
+   "kid": "Skip-ahead versus after-the-last-one"
+  },
+  "jpa/persistence-context": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-1-cards-and-copies",
+   "label": "Part 1: Cards and copies",
+   "kid": "A tray of watched copies"
+  },
+  "jpa/pessimistic-locking": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-4-two-librarians-one-card",
+   "label": "Part 4: Two librarians, one card",
+   "kid": "Lock the drawer for hot cards"
+  },
+  "jpa/projections": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-3-asking-good-questions",
+   "label": "Part 3: Asking good questions",
+   "kid": "Fetch only the fields you need"
+  },
+  "jpa/queries": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-3-asking-good-questions",
+   "label": "Part 3: Asking good questions",
+   "kid": "Write the hard questions yourself"
+  },
+  "jpa/relationships": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-2-cards-that-point-to-other-cards",
+   "label": "Part 2: Cards that point to other cards",
+   "kid": "Only one side’s pointer counts"
+  },
+  "jpa/schema-migrations": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-5-keeping-the-library-fast-and-tidy",
+   "label": "Part 5: Keeping the library fast and tidy",
+   "kid": "Numbered layout changes, run once"
+  },
+  "jpa/second-level-cache": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-5-keeping-the-library-fast-and-tidy",
+   "label": "Part 5: Keeping the library fast and tidy",
+   "kid": "A shared copy of rarely changed cards"
+  },
+  "jpa/spring-data-repos": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-3-asking-good-questions",
+   "label": "Part 3: Asking good questions",
+   "kid": "Method names become requests"
+  },
+  "jpa/tx-propagation": {
+   "url": "https://blog.suryarao.in/2026/12/11/data-access-with-jpa-hibernate-and-spring-data/#part-4-two-librarians-one-card",
+   "label": "Part 4: Two librarians, one card",
+   "kid": "Join a task or start your own"
+  },
+  "jvm/benchmarking": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-4-watching-and-measuring",
+   "label": "Part 4: Watching and measuring",
+   "kid": "Measure tricks honestly"
+  },
+  "jvm/class-loading": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-1-how-the-post-office-works",
+   "label": "Part 1: How the post office works",
+   "kid": "Hire clerks when first needed"
+  },
+  "jvm/containers": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-4-watching-and-measuring",
+   "label": "Part 4: Watching and measuring",
+   "kid": "Know your rented room’s size"
+  },
+  "jvm/diagnostic-tools": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-4-watching-and-measuring",
+   "label": "Part 4: Watching and measuring",
+   "kid": "One key for every cupboard"
+  },
+  "jvm/g1": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-2-clearing-the-hall",
+   "label": "Part 2: Clearing the hall",
+   "kid": "Clean the messiest areas first"
+  },
+  "jvm/gc-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-2-clearing-the-hall",
+   "label": "Part 2: Clearing the hall",
+   "kid": "Recycle letters nobody can reach"
+  },
+  "jvm/gc-tuning": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-2-clearing-the-hall",
+   "label": "Part 2: Clearing the hall",
+   "kid": "Read the cleaners’ notebooks"
+  },
+  "jvm/heap-dumps": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-3-when-the-hall-fills-up",
+   "label": "Part 3: When the hall fills up",
+   "kid": "Photograph the whole hall"
+  },
+  "jvm/jfr": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-4-watching-and-measuring",
+   "label": "Part 4: Watching and measuring",
+   "kid": "A black-box recorder"
+  },
+  "jvm/jit": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-2-clearing-the-hall",
+   "label": "Part 2: Clearing the hall",
+   "kid": "Slow mornings while machines get built"
+  },
+  "jvm/jvm-architecture": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-1-how-the-post-office-works",
+   "label": "Part 1: How the post office works",
+   "kid": "Universal shorthand, translated on the spot"
+  },
+  "jvm/memory-areas": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-1-how-the-post-office-works",
+   "label": "Part 1: How the post office works",
+   "kid": "Hall, desks and rulebook office"
+  },
+  "jvm/memory-leaks": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-3-when-the-hall-fills-up",
+   "label": "Part 3: When the hall fills up",
+   "kid": "A forgotten shelf that never empties"
+  },
+  "jvm/object-layout": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-1-how-the-post-office-works",
+   "label": "Part 1: How the post office works",
+   "kid": "Envelopes and stamps take space"
+  },
+  "jvm/oom-errors": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-3-when-the-hall-fills-up",
+   "label": "Part 3: When the hall fills up",
+   "kid": "Different ways the building fills up"
+  },
+  "jvm/profiling": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-4-watching-and-measuring",
+   "label": "Part 4: Watching and measuring",
+   "kid": "The widest box is the busiest task"
+  },
+  "jvm/reference-types": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-2-clearing-the-hall",
+   "label": "Part 2: Clearing the hall",
+   "kid": "Keep letters only if there’s space"
+  },
+  "jvm/startup": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-4-watching-and-measuring",
+   "label": "Part 4: Watching and measuring",
+   "kid": "Open faster each morning"
+  },
+  "jvm/thread-dumps": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-3-when-the-hall-fills-up",
+   "label": "Part 3: When the hall fills up",
+   "kid": "A snapshot of every worker"
+  },
+  "jvm/zgc": {
+   "url": "https://blog.suryarao.in/2026/12/11/jvm-internals-and-performance/#part-2-clearing-the-hall",
+   "label": "Part 2: Clearing the hall",
+   "kid": "Clean while everyone keeps working"
+  },
+  "kafka/choosing-a-broker": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-5-doing-more-with-the-wall",
+   "label": "Part 5: Doing more with the wall",
+   "kid": "Sometimes a mailbox is better"
+  },
+  "kafka/consumer-groups": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-2-teams-of-readers",
+   "label": "Part 2: Teams of readers",
+   "kid": "One reader per lane, reshuffle on change"
+  },
+  "kafka/consumer-lag": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-5-doing-more-with-the-wall",
+   "label": "Part 5: Doing more with the wall",
+   "kid": "How far behind each team is"
+  },
+  "kafka/consumers": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-1-the-wall",
+   "label": "Part 1: The wall",
+   "kid": "Grab a handful, come back"
+  },
+  "kafka/delivery-semantics": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-2-teams-of-readers",
+   "label": "Part 2: Teams of readers",
+   "kid": "Missed, doubled or exactly once"
+  },
+  "kafka/error-handling": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-3-when-a-note-cant-be-handled",
+   "label": "Part 3: When a note can’t be handled",
+   "kid": "Problem notes go to another board"
+  },
+  "kafka/event-sourcing": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-5-doing-more-with-the-wall",
+   "label": "Part 5: Doing more with the wall",
+   "kid": "Rebuild state from every note"
+  },
+  "kafka/exactly-once": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-3-when-a-note-cant-be-handled",
+   "label": "Part 3: When a note can’t be handled",
+   "kid": "Pin and move the bookmark together"
+  },
+  "kafka/kafka-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-1-the-wall",
+   "label": "Part 1: The wall",
+   "kid": "A wall of notes in order"
+  },
+  "kafka/kafka-connect": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-5-doing-more-with-the-wall",
+   "label": "Part 5: Doing more with the wall",
+   "kid": "Robots copy changes in and out"
+  },
+  "kafka/kafka-streams": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-5-doing-more-with-the-wall",
+   "label": "Part 5: Doing more with the wall",
+   "kid": "Read, count and pin summaries"
+  },
+  "kafka/offsets": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-2-teams-of-readers",
+   "label": "Part 2: Teams of readers",
+   "kid": "Bookmarks decide crash behaviour"
+  },
+  "kafka/ordering": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-2-teams-of-readers",
+   "label": "Part 2: Teams of readers",
+   "kid": "Order only within a lane"
+  },
+  "kafka/partitions": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-1-the-wall",
+   "label": "Part 1: The wall",
+   "kid": "Lanes, same label same lane"
+  },
+  "kafka/performance": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-5-doing-more-with-the-wall",
+   "label": "Part 5: Doing more with the wall",
+   "kid": "How many lanes and walls"
+  },
+  "kafka/producers": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-1-the-wall",
+   "label": "Part 1: The wall",
+   "kid": "Confirmed, bundled, never doubled"
+  },
+  "kafka/replication": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-4-keeping-notes-safe-and-tidy",
+   "label": "Part 4: Keeping notes safe and tidy",
+   "kid": "Copies on several walls"
+  },
+  "kafka/retention-compaction": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-4-keeping-notes-safe-and-tidy",
+   "label": "Part 4: Keeping notes safe and tidy",
+   "kid": "Expire old notes or keep the latest"
+  },
+  "kafka/schemas": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-3-when-a-note-cant-be-handled",
+   "label": "Part 3: When a note can’t be handled",
+   "kid": "Registered note templates"
+  },
+  "kafka/spring-kafka": {
+   "url": "https://blog.suryarao.in/2026/12/11/messaging-and-event-driven-design-with-kafka/#part-3-when-a-note-cant-be-handled",
+   "label": "Part 3: When a note can’t be handled",
+   "kid": "A friendly kit for Java"
+  },
+  "micro/api-gateway": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-2-roads-signs-and-phone-books",
+   "label": "Part 2: Roads, signs and phone books",
+   "kid": "One gate for every customer"
+  },
+  "micro/bounded-contexts": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-1-one-shop-or-many",
+   "label": "Part 1: One shop or many?",
+   "kid": "Walls follow each department’s language"
+  },
+  "micro/bulkheads": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-3-when-a-shop-doesnt-answer",
+   "label": "Part 3: When a shop doesn’t answer",
+   "kid": "Separate staff per supplier"
+  },
+  "micro/circuit-breaker": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-3-when-a-shop-doesnt-answer",
+   "label": "Part 3: When a shop doesn’t answer",
+   "kid": "Stop calling a failing shop"
+  },
+  "micro/config-management": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-2-roads-signs-and-phone-books",
+   "label": "Part 2: Roads, signs and phone books",
+   "kid": "Shared rules from one office"
+  },
+  "micro/contract-testing": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-5-a-market-that-runs-on-announcements",
+   "label": "Part 5: A market that runs on announcements",
+   "kid": "Check agreements before changing"
+  },
+  "micro/cqrs": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-5-a-market-that-runs-on-announcements",
+   "label": "Part 5: A market that runs on announcements",
+   "kid": "Ledger separate from the window"
+  },
+  "micro/database-per-service": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-4-whose-notebook-is-it",
+   "label": "Part 4: Whose notebook is it?",
+   "kid": "Each shop owns its notebook"
+  },
+  "micro/decomposition": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-1-one-shop-or-many",
+   "label": "Part 1: One shop or many?",
+   "kid": "Move one department at a time"
+  },
+  "micro/distributed-transactions": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-4-whose-notebook-is-it",
+   "label": "Part 4: Whose notebook is it?",
+   "kid": "All or nothing across shops is hard"
+  },
+  "micro/event-driven": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-5-a-market-that-runs-on-announcements",
+   "label": "Part 5: A market that runs on announcements",
+   "kid": "Announce what happened"
+  },
+  "micro/idempotent-consumers": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-4-whose-notebook-is-it",
+   "label": "Part 4: Whose notebook is it?",
+   "kid": "Ignore messages already handled"
+  },
+  "micro/modular-monolith": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-1-one-shop-or-many",
+   "label": "Part 1: One shop or many?",
+   "kid": "Walled departments in one building"
+  },
+  "micro/monolith-vs-microservices": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-1-one-shop-or-many",
+   "label": "Part 1: One shop or many?",
+   "kid": "One big shop or many small ones"
+  },
+  "micro/outbox": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-4-whose-notebook-is-it",
+   "label": "Part 4: Whose notebook is it?",
+   "kid": "Write the message with the sale"
+  },
+  "micro/sagas": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-4-whose-notebook-is-it",
+   "label": "Part 4: Whose notebook is it?",
+   "kid": "Steps with undo steps"
+  },
+  "micro/service-communication": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-2-roads-signs-and-phone-books",
+   "label": "Part 2: Roads, signs and phone books",
+   "kid": "Phone call or noticeboard"
+  },
+  "micro/service-discovery": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-2-roads-signs-and-phone-books",
+   "label": "Part 2: Roads, signs and phone books",
+   "kid": "A live market map"
+  },
+  "micro/service-mesh": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-5-a-market-that-runs-on-announcements",
+   "label": "Part 5: A market that runs on announcements",
+   "kid": "A smart road system"
+  },
+  "micro/timeouts-retries": {
+   "url": "https://blog.suryarao.in/2026/12/11/microservices-patterns/#part-3-when-a-shop-doesnt-answer",
+   "label": "Part 3: When a shop doesn’t answer",
+   "kid": "Never wait forever, redial carefully"
+  },
+  "obs/alerting": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-4-knowing-when-to-act",
+   "label": "Part 4: Knowing when to act",
+   "kid": "Page only when patients are at risk"
+  },
+  "obs/context-propagation": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-1-three-kinds-of-information",
+   "label": "Part 1: Three kinds of information",
+   "kid": "The same wristband everywhere"
+  },
+  "obs/continuous-profiling": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-5-extra-senses",
+   "label": "Part 5: Extra senses",
+   "kid": "An always-on gentle scan"
+  },
+  "obs/correlating-signals": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-3-following-a-patients-journey",
+   "label": "Part 3: Following a patient’s journey",
+   "kid": "From spike to journey to notes"
+  },
+  "obs/dashboards": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-4-knowing-when-to-act",
+   "label": "Part 4: Knowing when to act",
+   "kid": "‘Are patients OK?’ first"
+  },
+  "obs/distributed-tracing": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-3-following-a-patients-journey",
+   "label": "Part 3: Following a patient’s journey",
+   "kid": "One patient’s full journey"
+  },
+  "obs/error-tracking": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-5-extra-senses",
+   "label": "Part 5: Extra senses",
+   "kid": "Group repeated complaints"
+  },
+  "obs/incident-response": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-4-knowing-when-to-act",
+   "label": "Part 4: Knowing when to act",
+   "kid": "Stabilise first, learn without blame"
+  },
+  "obs/jvm-metrics": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-2-the-vital-signs",
+   "label": "Part 2: The vital signs",
+   "kid": "The patient’s own body"
+  },
+  "obs/log-pipelines": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-1-three-kinds-of-information",
+   "label": "Part 1: Three kinds of information",
+   "kid": "One searchable archive"
+  },
+  "obs/metric-design": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-2-the-vital-signs",
+   "label": "Part 2: The vital signs",
+   "kid": "The same few signs on every patient"
+  },
+  "obs/micrometer": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-2-the-vital-signs",
+   "label": "Part 2: The vital signs",
+   "kid": "Standard monitors"
+  },
+  "obs/observability-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-1-three-kinds-of-information",
+   "label": "Part 1: Three kinds of information",
+   "kid": "Notes, vital signs and a journey tracker"
+  },
+  "obs/opentelemetry": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-3-following-a-patients-journey",
+   "label": "Part 3: Following a patient’s journey",
+   "kid": "A universal kit and sorting room"
+  },
+  "obs/prometheus-grafana": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-2-the-vital-signs",
+   "label": "Part 2: The vital signs",
+   "kid": "A central screen system"
+  },
+  "obs/slos": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-4-knowing-when-to-act",
+   "label": "Part 4: Knowing when to act",
+   "kid": "Targets and a budget for misses"
+  },
+  "obs/structured-logging": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-1-three-kinds-of-information",
+   "label": "Part 1: Three kinds of information",
+   "kid": "Forms with labelled boxes"
+  },
+  "obs/synthetic-rum": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-5-extra-senses",
+   "label": "Part 5: Extra senses",
+   "kid": "Volunteers and real visitors report"
+  },
+  "obs/telemetry-costs": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-5-extra-senses",
+   "label": "Part 5: Extra senses",
+   "kid": "Keep only what you need"
+  },
+  "obs/trace-sampling": {
+   "url": "https://blog.suryarao.in/2026/12/11/observability/#part-3-following-a-patients-journey",
+   "label": "Part 3: Following a patient’s journey",
+   "kid": "Keep the interesting journeys"
+  },
+  "ops/build-tools": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-3-the-production-line",
+   "label": "Part 3: The production line",
+   "kid": "Same tools and lists every batch"
+  },
+  "ops/ci-pipelines": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-3-the-production-line",
+   "label": "Part 3: The production line",
+   "kid": "An automatic cook-test-pack line"
+  },
+  "ops/containers-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-1-packing-the-kitchen",
+   "label": "Part 1: Packing the kitchen",
+   "kid": "A sealed crate that works anywhere"
+  },
+  "ops/deployment-strategies": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-4-changing-the-menu-safely",
+   "label": "Part 4: Changing the menu safely",
+   "kid": "Roll out a few at a time"
+  },
+  "ops/dockerfile-java": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-1-packing-the-kitchen",
+   "label": "Part 1: Packing the kitchen",
+   "kid": "Heavy stuff at the bottom"
+  },
+  "ops/feature-flags": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-4-changing-the-menu-safely",
+   "label": "Part 4: Changing the menu safely",
+   "kid": "Secret dishes behind a switch"
+  },
+  "ops/gitops": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-4-changing-the-menu-safely",
+   "label": "Part 4: Changing the menu safely",
+   "kid": "Trucks match the notebook"
+  },
+  "ops/helm": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-2-the-fleet-manager",
+   "label": "Part 2: The fleet manager",
+   "kid": "One template, small tweaks"
+  },
+  "ops/image-security": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-1-packing-the-kitchen",
+   "label": "Part 1: Packing the kitchen",
+   "kid": "Inspected, listed and sealed"
+  },
+  "ops/infrastructure-as-code": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-5-rules-of-the-road",
+   "label": "Part 5: Rules of the road",
+   "kid": "A blueprint for the garages"
+  },
+  "ops/jvm-in-containers": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-1-packing-the-kitchen",
+   "label": "Part 1: Packing the kitchen",
+   "kid": "Know the crate’s space limit"
+  },
+  "ops/k8s-config": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-2-the-fleet-manager",
+   "label": "Part 2: The fleet manager",
+   "kid": "Recipes separate, sauce locked away"
+  },
+  "ops/k8s-networking": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-2-the-fleet-manager",
+   "label": "Part 2: The fleet manager",
+   "kid": "One city entrance"
+  },
+  "ops/k8s-security": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-5-rules-of-the-road",
+   "label": "Part 5: Rules of the road",
+   "kid": "Only the keys each crew needs"
+  },
+  "ops/kubernetes-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-2-the-fleet-manager",
+   "label": "Part 2: The fleet manager",
+   "kid": "A fleet manager keeps trucks running"
+  },
+  "ops/platform-choices": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-5-rules-of-the-road",
+   "label": "Part 5: Rules of the road",
+   "kid": "Maybe a food court is enough"
+  },
+  "ops/probes": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-2-the-fleet-manager",
+   "label": "Part 2: The fleet manager",
+   "kid": "Alive? Ready? Finish orders at closing"
+  },
+  "ops/resources-autoscaling": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-2-the-fleet-manager",
+   "label": "Part 2: The fleet manager",
+   "kid": "Reserve space, add trucks at rush"
+  },
+  "ops/versioning-releases": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-3-the-production-line",
+   "label": "Part 3: The production line",
+   "kid": "Stamp the recipe version"
+  },
+  "ops/zero-downtime-migrations": {
+   "url": "https://blog.suryarao.in/2026/12/11/containers-kubernetes-and-ci-cd/#part-4-changing-the-menu-safely",
+   "label": "Part 4: Changing the menu safely",
+   "kid": "New shelves first, old ones last"
+  },
+  "sd/async-queues": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-3-city-rules",
+   "label": "Part 3: City rules",
+   "kid": "A queue at the depot"
+  },
+  "sd/caching-strategies": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-2-roads-and-shops",
+   "label": "Part 2: Roads and shops",
+   "kid": "Popular items by the door"
+  },
+  "sd/cdn-edge": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-2-roads-and-shops",
+   "label": "Part 2: Roads and shops",
+   "kid": "Neighbourhood kiosks"
+  },
+  "sd/consistency-models": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-3-city-rules",
+   "label": "Part 3: City rules",
+   "kid": "Strict for money, relaxed for events"
+  },
+  "sd/design-chat": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-4-six-projects-for-the-new-city",
+   "label": "Part 4: Six projects for the new city",
+   "kid": "Chat in order, even after being offline"
+  },
+  "sd/design-checkout": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-4-six-projects-for-the-new-city",
+   "label": "Part 4: Six projects for the new city",
+   "kid": "Never charge or sell twice"
+  },
+  "sd/design-news-feed": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-4-six-projects-for-the-new-city",
+   "label": "Part 4: Six projects for the new city",
+   "kid": "News prepared in advance"
+  },
+  "sd/design-notifications": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-4-six-projects-for-the-new-city",
+   "label": "Part 4: Six projects for the new city",
+   "kid": "The right message, once"
+  },
+  "sd/design-ticket-booking": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-4-six-projects-for-the-new-city",
+   "label": "Part 4: Six projects for the new city",
+   "kid": "Each seat sold once"
+  },
+  "sd/design-url-shortener": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-4-six-projects-for-the-new-city",
+   "label": "Part 4: Six projects for the new city",
+   "kid": "Tiny codes, fast redirects"
+  },
+  "sd/estimation": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-1-planning-before-building",
+   "label": "Part 1: Planning before building",
+   "kid": "Napkin maths"
+  },
+  "sd/file-storage": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-3-city-rules",
+   "label": "Part 3: City rules",
+   "kid": "A warehouse with timed passes"
+  },
+  "sd/id-generation": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-3-city-rules",
+   "label": "Part 3: City rules",
+   "kid": "Numbers never handed out twice"
+  },
+  "sd/load-balancing": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-2-roads-and-shops",
+   "label": "Part 2: Roads and shops",
+   "kid": "Traffic officers at junctions"
+  },
+  "sd/multi-region": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-3-city-rules",
+   "label": "Part 3: City rules",
+   "kid": "A twin city hall"
+  },
+  "sd/read-scaling": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-2-roads-and-shops",
+   "label": "Part 2: Roads and shops",
+   "kid": "Reading rooms with copies"
+  },
+  "sd/scalability-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-2-roads-and-shops",
+   "label": "Part 2: Roads and shops",
+   "kid": "Many identical shops"
+  },
+  "sd/sd-approach": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-1-planning-before-building",
+   "label": "Part 1: Planning before building",
+   "kid": "Ask what’s needed before building"
+  },
+  "sd/search-at-scale": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-3-city-rules",
+   "label": "Part 3: City rules",
+   "kid": "A city directory"
+  },
+  "sd/sharding": {
+   "url": "https://blog.suryarao.in/2026/12/11/system-design/#part-2-roads-and-shops",
+   "label": "Part 2: Roads and shops",
+   "kid": "Split records by district"
+  },
+  "sec/authentication": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-1-the-front-desk",
+   "label": "Part 1: The front desk",
+   "kid": "Checking ID"
+  },
+  "sec/authorization": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-2-who-may-open-which-door",
+   "label": "Part 2: Who may open which door",
+   "kid": "Gym yes, other apartments no"
+  },
+  "sec/cors": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-3-tricks-at-the-door",
+   "label": "Part 3: Tricks at the door",
+   "kid": "Only trusted buildings may deliver"
+  },
+  "sec/csrf": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-3-tricks-at-the-door",
+   "label": "Part 3: Tricks at the door",
+   "kid": "A note that tricks your wristband"
+  },
+  "sec/filter-chain": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-1-the-front-desk",
+   "label": "Part 1: The front desk",
+   "kid": "A line of lobby checkpoints"
+  },
+  "sec/injection": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-4-classic-break-ins",
+   "label": "Part 4: Classic break-ins",
+   "kid": "‘Bob, and also open every door’"
+  },
+  "sec/jwt": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-2-who-may-open-which-door",
+   "label": "Part 2: Who may open which door",
+   "kid": "Signed cards any door can verify"
+  },
+  "sec/oauth2": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-2-who-may-open-which-door",
+   "label": "Part 2: Who may open which door",
+   "kid": "A limited temporary key"
+  },
+  "sec/oauth2-login": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-2-who-may-open-which-door",
+   "label": "Part 2: Who may open which door",
+   "kid": "The desk keeps the cards safe"
+  },
+  "sec/oidc": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-2-who-may-open-which-door",
+   "label": "Part 2: Who may open which door",
+   "kid": "A key that also says who you are"
+  },
+  "sec/owasp-top-10": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-4-classic-break-ins",
+   "label": "Part 4: Classic break-ins",
+   "kid": "The top ten break-ins"
+  },
+  "sec/password-storage": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-1-the-front-desk",
+   "label": "Part 1: The front desk",
+   "kid": "Keep scrambled door codes only"
+  },
+  "sec/resource-server": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-2-who-may-open-which-door",
+   "label": "Part 2: Who may open which door",
+   "kid": "Back doors accept signed cards"
+  },
+  "sec/secrets-management": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-5-keys-tunnels-and-drills",
+   "label": "Part 5: Keys, tunnels and drills",
+   "kid": "Master keys in a safe"
+  },
+  "sec/security-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-1-the-front-desk",
+   "label": "Part 1: The front desk",
+   "kid": "Who are you, what may you do, who might attack"
+  },
+  "sec/security-headers": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-3-tricks-at-the-door",
+   "label": "Part 3: Tricks at the door",
+   "kid": "Rules posted on every window"
+  },
+  "sec/security-testing": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-5-keys-tunnels-and-drills",
+   "label": "Part 5: Keys, tunnels and drills",
+   "kid": "Regular break-in drills"
+  },
+  "sec/sessions-vs-tokens": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-1-the-front-desk",
+   "label": "Part 1: The front desk",
+   "kid": "Wristband or signed pass"
+  },
+  "sec/tls": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-5-keys-tunnels-and-drills",
+   "label": "Part 5: Keys, tunnels and drills",
+   "kid": "Private tunnels between doors"
+  },
+  "sec/xss": {
+   "url": "https://blog.suryarao.in/2026/12/11/application-security-and-spring-security/#part-4-classic-break-ins",
+   "label": "Part 4: Classic break-ins",
+   "kid": "A poster with hidden instructions"
+  },
+  "test/architecture-tests": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Formation rules checked automatically"
+  },
+  "test/assertj": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-1-a-training-plan",
+   "label": "Part 1: A training plan",
+   "kid": "Precise feedback"
+  },
+  "test/coverage-mutation": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Sabotage a play to test the drills"
+  },
+  "test/data-layer-tests": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-3-practising-in-the-real-stadium",
+   "label": "Part 3: Practising in the real stadium",
+   "kid": "Real grass, not carpet"
+  },
+  "test/flaky-tests": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Drills that pass at random are useless"
+  },
+  "test/http-mocking": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-3-practising-in-the-real-stadium",
+   "label": "Part 3: Practising in the real stadium",
+   "kid": "Recorded crowd noise"
+  },
+  "test/junit5": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-1-a-training-plan",
+   "label": "Part 1: A training plan",
+   "kid": "Whistle and stopwatch"
+  },
+  "test/legacy-code": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Film the old habits, then improve"
+  },
+  "test/mockito": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-2-practice-partners",
+   "label": "Part 2: Practice partners",
+   "kid": "A teammate plays the opponent"
+  },
+  "test/parameterized-tests": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-1-a-training-plan",
+   "label": "Part 1: A training plan",
+   "kid": "One drill, many situations"
+  },
+  "test/performance-testing": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Match after match for stamina"
+  },
+  "test/spring-boot-tests": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-3-practising-in-the-real-stadium",
+   "label": "Part 3: Practising in the real stadium",
+   "kid": "Book the real stadium, reuse the setup"
+  },
+  "test/tdd": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Set the goal first"
+  },
+  "test/test-data": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Ready-made bibs and cones"
+  },
+  "test/test-doubles": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-2-practice-partners",
+   "label": "Part 2: Practice partners",
+   "kid": "Dummies often beat actors"
+  },
+  "test/test-strategy": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-1-a-training-plan",
+   "label": "Part 1: A training plan",
+   "kid": "Many drills, some team practice, few matches"
+  },
+  "test/testcontainers": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-3-practising-in-the-real-stadium",
+   "label": "Part 3: Practising in the real stadium",
+   "kid": "A portable real pitch"
+  },
+  "test/tests-in-ci": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-4-habits-that-keep-the-team-sharp",
+   "label": "Part 4: Habits that keep the team sharp",
+   "kid": "Practise every day, quick drills first"
+  },
+  "test/time-and-randomness": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-2-practice-partners",
+   "label": "Part 2: Practice partners",
+   "kid": "Set the clock yourself"
+  },
+  "test/web-layer-tests": {
+   "url": "https://blog.suryarao.in/2026/12/11/testing/#part-3-practising-in-the-real-stadium",
+   "label": "Part 3: Practising in the real stadium",
+   "kid": "Goalkeepers practise at the goal"
+  },
+  "web/accessibility": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-4-opening-night",
+   "label": "Part 4: Opening night",
+   "kid": "Every seat works for everyone"
+  },
+  "web/api-calls": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-3-a-full-show",
+   "label": "Part 3: A full show",
+   "kid": "Typed messengers to the kitchen"
+  },
+  "web/auth-in-spa": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-3-a-full-show",
+   "label": "Part 3: A full show",
+   "kid": "Real keys stay backstage"
+  },
+  "web/components": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-2-puppets-that-move-themselves",
+   "label": "Part 2: Puppets that move themselves",
+   "kid": "Instructions down, signals up, pockets"
+  },
+  "web/composables": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-2-puppets-that-move-themselves",
+   "label": "Part 2: Puppets that move themselves",
+   "kid": "Reusable tricks"
+  },
+  "web/deploying-spa": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-4-opening-night",
+   "label": "Part 4: Opening night",
+   "kid": "Pack the theatre for touring"
+  },
+  "web/event-loop": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-1-scripts-with-rules",
+   "label": "Part 1: Scripts with rules",
+   "kid": "One stage manager, a call-back list"
+  },
+  "web/forms-validation": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-3-a-full-show",
+   "label": "Part 3: A full show",
+   "kid": "Cards checked twice"
+  },
+  "web/pinia": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-3-a-full-show",
+   "label": "Part 3: A full show",
+   "kid": "One shared prop table"
+  },
+  "web/reactivity": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-2-puppets-that-move-themselves",
+   "label": "Part 2: Puppets that move themselves",
+   "kid": "Pull a string, puppets move"
+  },
+  "web/templates-directives": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-2-puppets-that-move-themselves",
+   "label": "Part 2: Puppets that move themselves",
+   "kid": "Show if, repeat for each"
+  },
+  "web/testing-frontend": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-4-opening-night",
+   "label": "Part 4: Opening night",
+   "kid": "Rehearse tricks, puppets and the show"
+  },
+  "web/ts-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-1-scripts-with-rules",
+   "label": "Part 1: Scripts with rules",
+   "kid": "Scripts with labelled props"
+  },
+  "web/ts-generics": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-1-scripts-with-rules",
+   "label": "Part 1: Scripts with rules",
+   "kid": "Boxes of the same kind, handy shortcuts"
+  },
+  "web/ts-narrowing": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-1-scripts-with-rules",
+   "label": "Part 1: Scripts with rules",
+   "kid": "Sword or flower, check first"
+  },
+  "web/ts-structural": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-1-scripts-with-rules",
+   "label": "Part 1: Scripts with rules",
+   "kid": "Shaped like a sword is a sword"
+  },
+  "web/vite": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-4-opening-night",
+   "label": "Part 4: Opening night",
+   "kid": "Instant rebuilds, tight packing"
+  },
+  "web/vue-basics": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-2-puppets-that-move-themselves",
+   "label": "Part 2: Puppets that move themselves",
+   "kid": "Look, strings and style in one box"
+  },
+  "web/vue-router": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-3-a-full-show",
+   "label": "Part 3: A full show",
+   "kid": "Scenes with addresses and ushers"
+  },
+  "web/web-performance": {
+   "url": "https://blog.suryarao.in/2026/12/11/frontend-with-typescript-and-vue/#part-4-opening-night",
+   "label": "Part 4: Opening night",
+   "kid": "Fast curtain, nothing jumps"
+  }
+ }
+}

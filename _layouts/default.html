@@ -17,7 +17,7 @@
     <div class="wrap topbar-inner">
       <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">FULL STACK</span> <span class="brand-sub">Notes · Java &amp; Spring</span></a>
       <nav class="topnav">
-        {% assign live = site.data.tracks | where: "status", "live" %}{% for t in live %}<a href="{{ '/' | append: t.slug | append: '/' | relative_url }}"{% if page.slug == t.slug or page.track == t.slug %} class="on"{% endif %} title="{{ t.title }}">{{ t.short }}</a>{% endfor %}<a class="nav-blog" href="https://suryarao.in/msds/" title="My data science notes">MSDS notes</a><a class="nav-connect" href="https://suryarao.in/msds/connect/">Connect</a>
+        {% assign live = site.data.tracks | where: "status", "live" %}{% for t in live %}<a href="{{ '/' | append: t.slug | append: '/' | relative_url }}"{% if page.slug == t.slug or page.track == t.slug %} class="on"{% endif %} title="{{ t.title }}">{{ t.short }}</a>{% endfor %}<a class="nav-blog" href="{{ site.data.blog.tag_url | default: 'https://blog.suryarao.in/' }}" target="_blank" rel="noopener" title="Track stories on the blog">{% include icon.html name="blog" px=15 %}Blog</a><a class="nav-blog" href="https://suryarao.in/msds/" title="My data science notes">MSDS notes</a><a class="nav-connect" href="https://suryarao.in/msds/connect/">Connect</a>
       </nav>
     </div>
   </header>
