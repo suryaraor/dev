@@ -25,7 +25,7 @@
   about: Records, sealed types, pattern matching, switch expressions, text blocks, the collections and streams APIs, Optional and the module system.
   topics: [Records, Sealed types, Pattern matching, Streams, Optional, Modules]
 - slug: jvm
-  status: planned
+  status: live
   title: JVM Internals & Performance
   short: JVM Internals
   area: Language & runtime
