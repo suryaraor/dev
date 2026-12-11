@@ -3,7 +3,7 @@ layout: concept
 track: boot
 n: 8
 slug: transactional
-title: "\"@Transactional Boundaries\""
+title: "@Transactional Boundaries"
 gist: "A declarative transaction wraps a service method so its database work commits together or rolls back together."
 layers: [service, repository]
 permalink: /boot/transactional/

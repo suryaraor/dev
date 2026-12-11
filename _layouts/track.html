@@ -27,11 +27,17 @@ layout: default
     {% assign blc = site.data.blog.courses[page.slug] %}{% if blc %}<h3 class="with-ico">{% include icon.html name="blog" px=18 %}Blog</h3>
     <p><a class="fc-course" data-sa href="{{ blc.url }}" target="_blank" rel="noopener">Read the story: {{ blc.title }} →</a></p>
     <p class="muted small">The whole track as one story. Each key concept links to its part. <a href="{{ site.data.blog.tag_url }}" target="_blank" rel="noopener">All track posts</a></p>{% endif %}
+    {% assign fc_n = site.data.flashcards.courses[page.slug] %}{% if fc_n %}<h3 class="with-ico">{% include icon.html name="cards" px=18 %}Flashcards</h3>
+    <p><a class="fc-course" data-sa href="{{ site.data.flashcards.url }}?dev={{ page.slug }}">Study {{ fc_n }} flashcards for this track →</a></p>
+    <p class="muted small">Key terms and interview questions from every concept page. Each concept page lists its own cards.</p>{% endif %}
+    {% assign mgc = site.data.magazine.courses[page.slug] %}{% if mgc %}<h3 class="with-ico">{% include icon.html name="magazine" px=18 %}Magazine</h3>
+    <p><a class="fc-course" data-sa href="{{ mgc.url }}" target="_blank" rel="noopener">Read {{ mgc.label }} →</a></p>
+    <p class="muted small">One page per key concept, in the {{ site.data.magazine.series }} magazine series.</p>{% endif %}
   </aside>
   <article class="notes">
     {% assign concepts = site.concepts | where: "track", page.slug | sort: "n" %}
     <h2 id="key-concepts">Key concepts</h2>
-    {% if concepts.size > 0 %}<ul class="labels">{% for k in concepts %}<li><a href="{{ k.url | relative_url }}" title="{{ k.gist | escape }}" data-sa><span>{% if k.n < 10 %}0{% endif %}{{ k.n }}</span>{{ k.title }}</a></li>{% endfor %}</ul>{% else %}<p class="empty">Nothing here yet.</p>{% endif %}
+    {% if concepts.size > 0 %}<ul class="labels">{% for k in concepts %}<li><a href="{{ k.url | relative_url }}" title="{{ k.gist | escape }}" data-sa><span>{% if k.n < 10 %}0{% endif %}{{ k.n }}</span>{{ k.title }}{% assign kkey = k.track | append: '/' | append: k.slug %}{% assign kfc = site.data.flashcards.concepts[kkey] %}{% if kfc %} <em title="{{ kfc.size }} flashcards">{{ kfc.size }} cards</em>{% endif %}</a></li>{% endfor %}</ul>{% else %}<p class="empty">Nothing here yet.</p>{% endif %}
     {{ content }}
   </article>
 </main>

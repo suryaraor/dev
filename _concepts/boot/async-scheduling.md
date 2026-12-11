@@ -3,7 +3,7 @@ layout: concept
 track: boot
 n: 15
 slug: async-scheduling
-title: "\"@Async, @Scheduled & Virtual Threads\""
+title: "@Async, @Scheduled & Virtual Threads"
 gist: "Run work off the request thread or on a timer, with bounded executors and, on Java 21, virtual threads."
 layers: [service]
 permalink: /boot/async-scheduling/

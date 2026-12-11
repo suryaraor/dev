@@ -22,7 +22,14 @@ layout: default
     </ol>
   </aside>
   <article class="notes">
-    {% assign bl_key = page.track | append: '/' | append: page.slug %}{% assign bl = site.data.blog.concepts[bl_key] %}{% if bl %}<div class="reads"><a class="source blog" data-sa href="{{ bl.url }}" target="_blank" rel="noopener" title="{{ bl.label | escape }}">{% include icon.html name="blog" px=22 %}<span data-sa-slot><small>Blog story · {{ bl.label }}</small>{% if bl.kid %}“{{ bl.kid }}”{% else %}Read the story{% endif %} →</span></a></div>{% endif %}
+    {% assign fc_key = page.track | append: '/' | append: page.slug %}{% assign fc = site.data.flashcards.concepts[fc_key] %}
+    {% if fc %}{% capture fc_url %}{{ site.data.flashcards.url }}?dev={{ fc_key }}{% endcapture %}<aside class="flashcards">
+      <a class="fc-study" href="{{ fc_url }}" data-sa>{% include icon.html name="cards" %}<span data-sa-slot><small>Flashcards</small>Study {{ fc.size }} card{% if fc.size != 1 %}s{% endif %} on this →</span></a>
+      <ul class="fc-list">{% for f in fc %}<li><a href="{{ fc_url }}&amp;card={{ f.id }}" title="Open this flashcard" data-sa>{{ f.q | escape }}</a></li>{% endfor %}</ul>
+    </aside>{% endif %}
+    {% assign mg = site.data.magazine.concepts[fc_key] %}{% assign bl = site.data.blog.concepts[fc_key] %}{% if mg or bl %}<div class="reads">
+    {% if bl %}<a class="source blog" data-sa href="{{ bl.url }}" target="_blank" rel="noopener" title="{{ bl.label | escape }}">{% include icon.html name="blog" px=22 %}<span data-sa-slot><small>Blog story · {{ bl.label }}</small>{% if bl.kid %}“{{ bl.kid }}”{% else %}Read the story{% endif %} →</span></a>{% endif %}
+    {% if mg %}<a class="source" data-sa href="{{ mg.url }}" target="_blank" rel="noopener">{% include icon.html name="magazine" px=22 %}<span data-sa-slot><small>{{ site.data.magazine.series }} magazine · one page on this</small>{{ mg.label }} →</span></a>{% endif %}</div>{% endif %}
     {{ content }}
   </article>
 </main>

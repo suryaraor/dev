@@ -1,0 +1,1367 @@
+{
+ "series": "STACK/TRACE",
+ "concepts": {
+  "boot/ioc-di": {
+   "label": "STACK/TRACE Issue 01, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=3"
+  },
+  "boot/bean-lifecycle": {
+   "label": "STACK/TRACE Issue 01, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=4"
+  },
+  "boot/component-scan": {
+   "label": "STACK/TRACE Issue 01, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=5"
+  },
+  "boot/auto-configuration": {
+   "label": "STACK/TRACE Issue 01, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=6"
+  },
+  "boot/externalized-config": {
+   "label": "STACK/TRACE Issue 01, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=7"
+  },
+  "boot/profiles": {
+   "label": "STACK/TRACE Issue 01, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=8"
+  },
+  "boot/aop-proxies": {
+   "label": "STACK/TRACE Issue 01, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=9"
+  },
+  "boot/transactional": {
+   "label": "STACK/TRACE Issue 01, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=10"
+  },
+  "boot/dispatcher-servlet": {
+   "label": "STACK/TRACE Issue 01, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=11"
+  },
+  "boot/rest-controllers": {
+   "label": "STACK/TRACE Issue 01, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=12"
+  },
+  "boot/validation": {
+   "label": "STACK/TRACE Issue 01, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=13"
+  },
+  "boot/exception-handling": {
+   "label": "STACK/TRACE Issue 01, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=14"
+  },
+  "boot/filters-interceptors": {
+   "label": "STACK/TRACE Issue 01, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=15"
+  },
+  "boot/events": {
+   "label": "STACK/TRACE Issue 01, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=16"
+  },
+  "boot/async-scheduling": {
+   "label": "STACK/TRACE Issue 01, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=17"
+  },
+  "boot/caching": {
+   "label": "STACK/TRACE Issue 01, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=18"
+  },
+  "boot/http-clients": {
+   "label": "STACK/TRACE Issue 01, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=19"
+  },
+  "boot/actuator": {
+   "label": "STACK/TRACE Issue 01, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=20"
+  },
+  "boot/testing-slices": {
+   "label": "STACK/TRACE Issue 01, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=21"
+  },
+  "boot/packaging-startup": {
+   "label": "STACK/TRACE Issue 01, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=22"
+  },
+  "jpa/orm-basics": {
+   "label": "STACK/TRACE Issue 02, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=3"
+  },
+  "jpa/entity-mapping": {
+   "label": "STACK/TRACE Issue 02, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=4"
+  },
+  "jpa/persistence-context": {
+   "label": "STACK/TRACE Issue 02, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=5"
+  },
+  "jpa/dirty-checking": {
+   "label": "STACK/TRACE Issue 02, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=6"
+  },
+  "jpa/relationships": {
+   "label": "STACK/TRACE Issue 02, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=7"
+  },
+  "jpa/fetch-types": {
+   "label": "STACK/TRACE Issue 02, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=8"
+  },
+  "jpa/n-plus-one": {
+   "label": "STACK/TRACE Issue 02, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=9"
+  },
+  "jpa/fetch-strategies": {
+   "label": "STACK/TRACE Issue 02, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=10"
+  },
+  "jpa/spring-data-repos": {
+   "label": "STACK/TRACE Issue 02, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=11"
+  },
+  "jpa/queries": {
+   "label": "STACK/TRACE Issue 02, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=12"
+  },
+  "jpa/projections": {
+   "label": "STACK/TRACE Issue 02, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=13"
+  },
+  "jpa/pagination": {
+   "label": "STACK/TRACE Issue 02, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=14"
+  },
+  "jpa/tx-propagation": {
+   "label": "STACK/TRACE Issue 02, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=15"
+  },
+  "jpa/optimistic-locking": {
+   "label": "STACK/TRACE Issue 02, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=16"
+  },
+  "jpa/pessimistic-locking": {
+   "label": "STACK/TRACE Issue 02, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=17"
+  },
+  "jpa/cascading-orphans": {
+   "label": "STACK/TRACE Issue 02, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=18"
+  },
+  "jpa/inheritance": {
+   "label": "STACK/TRACE Issue 02, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=19"
+  },
+  "jpa/second-level-cache": {
+   "label": "STACK/TRACE Issue 02, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=20"
+  },
+  "jpa/batching": {
+   "label": "STACK/TRACE Issue 02, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=21"
+  },
+  "jpa/schema-migrations": {
+   "label": "STACK/TRACE Issue 02, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf&p=22"
+  },
+  "java/java-releases": {
+   "label": "STACK/TRACE Issue 03, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=3"
+  },
+  "java/records": {
+   "label": "STACK/TRACE Issue 03, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=4"
+  },
+  "java/sealed-types": {
+   "label": "STACK/TRACE Issue 03, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=5"
+  },
+  "java/pattern-matching": {
+   "label": "STACK/TRACE Issue 03, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=6"
+  },
+  "java/var-and-text-blocks": {
+   "label": "STACK/TRACE Issue 03, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=7"
+  },
+  "java/generics": {
+   "label": "STACK/TRACE Issue 03, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=8"
+  },
+  "java/collections": {
+   "label": "STACK/TRACE Issue 03, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=9"
+  },
+  "java/equals-hashcode": {
+   "label": "STACK/TRACE Issue 03, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=10"
+  },
+  "java/immutability": {
+   "label": "STACK/TRACE Issue 03, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=11"
+  },
+  "java/enums": {
+   "label": "STACK/TRACE Issue 03, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=12"
+  },
+  "java/interfaces": {
+   "label": "STACK/TRACE Issue 03, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=13"
+  },
+  "java/lambdas": {
+   "label": "STACK/TRACE Issue 03, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=14"
+  },
+  "java/streams": {
+   "label": "STACK/TRACE Issue 03, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=15"
+  },
+  "java/collectors": {
+   "label": "STACK/TRACE Issue 03, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=16"
+  },
+  "java/optional": {
+   "label": "STACK/TRACE Issue 03, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=17"
+  },
+  "java/exceptions": {
+   "label": "STACK/TRACE Issue 03, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=18"
+  },
+  "java/date-time": {
+   "label": "STACK/TRACE Issue 03, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=19"
+  },
+  "java/bigdecimal": {
+   "label": "STACK/TRACE Issue 03, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=20"
+  },
+  "java/annotations-reflection": {
+   "label": "STACK/TRACE Issue 03, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=21"
+  },
+  "java/modules": {
+   "label": "STACK/TRACE Issue 03, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf&p=22"
+  },
+  "jvm/jvm-architecture": {
+   "label": "STACK/TRACE Issue 04, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=3"
+  },
+  "jvm/class-loading": {
+   "label": "STACK/TRACE Issue 04, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=4"
+  },
+  "jvm/memory-areas": {
+   "label": "STACK/TRACE Issue 04, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=5"
+  },
+  "jvm/object-layout": {
+   "label": "STACK/TRACE Issue 04, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=6"
+  },
+  "jvm/gc-basics": {
+   "label": "STACK/TRACE Issue 04, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=7"
+  },
+  "jvm/g1": {
+   "label": "STACK/TRACE Issue 04, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=8"
+  },
+  "jvm/zgc": {
+   "label": "STACK/TRACE Issue 04, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=9"
+  },
+  "jvm/gc-tuning": {
+   "label": "STACK/TRACE Issue 04, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=10"
+  },
+  "jvm/jit": {
+   "label": "STACK/TRACE Issue 04, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=11"
+  },
+  "jvm/reference-types": {
+   "label": "STACK/TRACE Issue 04, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=12"
+  },
+  "jvm/memory-leaks": {
+   "label": "STACK/TRACE Issue 04, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=13"
+  },
+  "jvm/heap-dumps": {
+   "label": "STACK/TRACE Issue 04, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=14"
+  },
+  "jvm/oom-errors": {
+   "label": "STACK/TRACE Issue 04, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=15"
+  },
+  "jvm/thread-dumps": {
+   "label": "STACK/TRACE Issue 04, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=16"
+  },
+  "jvm/jfr": {
+   "label": "STACK/TRACE Issue 04, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=17"
+  },
+  "jvm/profiling": {
+   "label": "STACK/TRACE Issue 04, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=18"
+  },
+  "jvm/containers": {
+   "label": "STACK/TRACE Issue 04, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=19"
+  },
+  "jvm/startup": {
+   "label": "STACK/TRACE Issue 04, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=20"
+  },
+  "jvm/benchmarking": {
+   "label": "STACK/TRACE Issue 04, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=21"
+  },
+  "jvm/diagnostic-tools": {
+   "label": "STACK/TRACE Issue 04, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf&p=22"
+  },
+  "conc/threads": {
+   "label": "STACK/TRACE Issue 05, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=3"
+  },
+  "conc/race-conditions": {
+   "label": "STACK/TRACE Issue 05, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=4"
+  },
+  "conc/memory-model": {
+   "label": "STACK/TRACE Issue 05, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=5"
+  },
+  "conc/synchronized": {
+   "label": "STACK/TRACE Issue 05, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=6"
+  },
+  "conc/locks": {
+   "label": "STACK/TRACE Issue 05, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=7"
+  },
+  "conc/atomics": {
+   "label": "STACK/TRACE Issue 05, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=8"
+  },
+  "conc/concurrent-collections": {
+   "label": "STACK/TRACE Issue 05, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=9"
+  },
+  "conc/executors": {
+   "label": "STACK/TRACE Issue 05, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=10"
+  },
+  "conc/pool-sizing": {
+   "label": "STACK/TRACE Issue 05, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=11"
+  },
+  "conc/completable-future": {
+   "label": "STACK/TRACE Issue 05, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=12"
+  },
+  "conc/fork-join": {
+   "label": "STACK/TRACE Issue 05, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=13"
+  },
+  "conc/virtual-threads": {
+   "label": "STACK/TRACE Issue 05, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=14"
+  },
+  "conc/structured-concurrency": {
+   "label": "STACK/TRACE Issue 05, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=15"
+  },
+  "conc/scoped-values": {
+   "label": "STACK/TRACE Issue 05, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=16"
+  },
+  "conc/deadlocks": {
+   "label": "STACK/TRACE Issue 05, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=17"
+  },
+  "conc/synchronizers": {
+   "label": "STACK/TRACE Issue 05, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=18"
+  },
+  "conc/producer-consumer": {
+   "label": "STACK/TRACE Issue 05, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=19"
+  },
+  "conc/thread-safe-design": {
+   "label": "STACK/TRACE Issue 05, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=20"
+  },
+  "conc/reactive": {
+   "label": "STACK/TRACE Issue 05, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=21"
+  },
+  "conc/testing-concurrency": {
+   "label": "STACK/TRACE Issue 05, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf&p=22"
+  },
+  "api/rest-principles": {
+   "label": "STACK/TRACE Issue 06, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=3"
+  },
+  "api/http-semantics": {
+   "label": "STACK/TRACE Issue 06, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=4"
+  },
+  "api/status-codes": {
+   "label": "STACK/TRACE Issue 06, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=5"
+  },
+  "api/resource-modeling": {
+   "label": "STACK/TRACE Issue 06, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=6"
+  },
+  "api/payload-design": {
+   "label": "STACK/TRACE Issue 06, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=7"
+  },
+  "api/error-contracts": {
+   "label": "STACK/TRACE Issue 06, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=8"
+  },
+  "api/pagination-filtering": {
+   "label": "STACK/TRACE Issue 06, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=9"
+  },
+  "api/versioning": {
+   "label": "STACK/TRACE Issue 06, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=10"
+  },
+  "api/idempotency": {
+   "label": "STACK/TRACE Issue 06, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=11"
+  },
+  "api/conditional-requests": {
+   "label": "STACK/TRACE Issue 06, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=12"
+  },
+  "api/http-caching": {
+   "label": "STACK/TRACE Issue 06, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=13"
+  },
+  "api/openapi": {
+   "label": "STACK/TRACE Issue 06, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=14"
+  },
+  "api/api-evolution": {
+   "label": "STACK/TRACE Issue 06, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=15"
+  },
+  "api/long-running": {
+   "label": "STACK/TRACE Issue 06, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=16"
+  },
+  "api/webhooks": {
+   "label": "STACK/TRACE Issue 06, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=17"
+  },
+  "api/rate-limiting": {
+   "label": "STACK/TRACE Issue 06, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=18"
+  },
+  "api/grpc": {
+   "label": "STACK/TRACE Issue 06, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=19"
+  },
+  "api/graphql": {
+   "label": "STACK/TRACE Issue 06, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=20"
+  },
+  "api/realtime": {
+   "label": "STACK/TRACE Issue 06, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=21"
+  },
+  "api/file-transfer": {
+   "label": "STACK/TRACE Issue 06, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf&p=22"
+  },
+  "sec/security-basics": {
+   "label": "STACK/TRACE Issue 07, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=3"
+  },
+  "sec/filter-chain": {
+   "label": "STACK/TRACE Issue 07, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=4"
+  },
+  "sec/authentication": {
+   "label": "STACK/TRACE Issue 07, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=5"
+  },
+  "sec/password-storage": {
+   "label": "STACK/TRACE Issue 07, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=6"
+  },
+  "sec/sessions-vs-tokens": {
+   "label": "STACK/TRACE Issue 07, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=7"
+  },
+  "sec/authorization": {
+   "label": "STACK/TRACE Issue 07, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=8"
+  },
+  "sec/oauth2": {
+   "label": "STACK/TRACE Issue 07, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=9"
+  },
+  "sec/oidc": {
+   "label": "STACK/TRACE Issue 07, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=10"
+  },
+  "sec/jwt": {
+   "label": "STACK/TRACE Issue 07, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=11"
+  },
+  "sec/resource-server": {
+   "label": "STACK/TRACE Issue 07, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=12"
+  },
+  "sec/oauth2-login": {
+   "label": "STACK/TRACE Issue 07, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=13"
+  },
+  "sec/csrf": {
+   "label": "STACK/TRACE Issue 07, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=14"
+  },
+  "sec/cors": {
+   "label": "STACK/TRACE Issue 07, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=15"
+  },
+  "sec/security-headers": {
+   "label": "STACK/TRACE Issue 07, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=16"
+  },
+  "sec/injection": {
+   "label": "STACK/TRACE Issue 07, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=17"
+  },
+  "sec/xss": {
+   "label": "STACK/TRACE Issue 07, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=18"
+  },
+  "sec/owasp-top-10": {
+   "label": "STACK/TRACE Issue 07, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=19"
+  },
+  "sec/secrets-management": {
+   "label": "STACK/TRACE Issue 07, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=20"
+  },
+  "sec/tls": {
+   "label": "STACK/TRACE Issue 07, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=21"
+  },
+  "sec/security-testing": {
+   "label": "STACK/TRACE Issue 07, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf&p=22"
+  },
+  "db/relational-model": {
+   "label": "STACK/TRACE Issue 08, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=3"
+  },
+  "db/normalization": {
+   "label": "STACK/TRACE Issue 08, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=4"
+  },
+  "db/sql-joins": {
+   "label": "STACK/TRACE Issue 08, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=5"
+  },
+  "db/aggregation-window": {
+   "label": "STACK/TRACE Issue 08, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=6"
+  },
+  "db/ctes-subqueries": {
+   "label": "STACK/TRACE Issue 08, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=7"
+  },
+  "db/indexes": {
+   "label": "STACK/TRACE Issue 08, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=8"
+  },
+  "db/index-types": {
+   "label": "STACK/TRACE Issue 08, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=9"
+  },
+  "db/query-plans": {
+   "label": "STACK/TRACE Issue 08, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=10"
+  },
+  "db/acid-transactions": {
+   "label": "STACK/TRACE Issue 08, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=11"
+  },
+  "db/isolation-levels": {
+   "label": "STACK/TRACE Issue 08, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=12"
+  },
+  "db/mvcc": {
+   "label": "STACK/TRACE Issue 08, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=13"
+  },
+  "db/db-locking": {
+   "label": "STACK/TRACE Issue 08, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=14"
+  },
+  "db/connection-pooling": {
+   "label": "STACK/TRACE Issue 08, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=15"
+  },
+  "db/postgres-features": {
+   "label": "STACK/TRACE Issue 08, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=16"
+  },
+  "db/partitioning": {
+   "label": "STACK/TRACE Issue 08, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=17"
+  },
+  "db/replication": {
+   "label": "STACK/TRACE Issue 08, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=18"
+  },
+  "db/backup-recovery": {
+   "label": "STACK/TRACE Issue 08, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=19"
+  },
+  "db/redis": {
+   "label": "STACK/TRACE Issue 08, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=20"
+  },
+  "db/nosql": {
+   "label": "STACK/TRACE Issue 08, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=21"
+  },
+  "db/db-performance": {
+   "label": "STACK/TRACE Issue 08, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf&p=22"
+  },
+  "micro/monolith-vs-microservices": {
+   "label": "STACK/TRACE Issue 09, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=3"
+  },
+  "micro/modular-monolith": {
+   "label": "STACK/TRACE Issue 09, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=4"
+  },
+  "micro/bounded-contexts": {
+   "label": "STACK/TRACE Issue 09, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=5"
+  },
+  "micro/decomposition": {
+   "label": "STACK/TRACE Issue 09, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=6"
+  },
+  "micro/service-communication": {
+   "label": "STACK/TRACE Issue 09, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=7"
+  },
+  "micro/api-gateway": {
+   "label": "STACK/TRACE Issue 09, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=8"
+  },
+  "micro/service-discovery": {
+   "label": "STACK/TRACE Issue 09, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=9"
+  },
+  "micro/config-management": {
+   "label": "STACK/TRACE Issue 09, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=10"
+  },
+  "micro/timeouts-retries": {
+   "label": "STACK/TRACE Issue 09, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=11"
+  },
+  "micro/circuit-breaker": {
+   "label": "STACK/TRACE Issue 09, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=12"
+  },
+  "micro/bulkheads": {
+   "label": "STACK/TRACE Issue 09, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=13"
+  },
+  "micro/database-per-service": {
+   "label": "STACK/TRACE Issue 09, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=14"
+  },
+  "micro/distributed-transactions": {
+   "label": "STACK/TRACE Issue 09, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=15"
+  },
+  "micro/sagas": {
+   "label": "STACK/TRACE Issue 09, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=16"
+  },
+  "micro/outbox": {
+   "label": "STACK/TRACE Issue 09, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=17"
+  },
+  "micro/idempotent-consumers": {
+   "label": "STACK/TRACE Issue 09, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=18"
+  },
+  "micro/event-driven": {
+   "label": "STACK/TRACE Issue 09, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=19"
+  },
+  "micro/cqrs": {
+   "label": "STACK/TRACE Issue 09, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=20"
+  },
+  "micro/service-mesh": {
+   "label": "STACK/TRACE Issue 09, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=21"
+  },
+  "micro/contract-testing": {
+   "label": "STACK/TRACE Issue 09, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf&p=22"
+  },
+  "kafka/kafka-basics": {
+   "label": "STACK/TRACE Issue 10, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=3"
+  },
+  "kafka/partitions": {
+   "label": "STACK/TRACE Issue 10, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=4"
+  },
+  "kafka/producers": {
+   "label": "STACK/TRACE Issue 10, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=5"
+  },
+  "kafka/consumers": {
+   "label": "STACK/TRACE Issue 10, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=6"
+  },
+  "kafka/consumer-groups": {
+   "label": "STACK/TRACE Issue 10, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=7"
+  },
+  "kafka/offsets": {
+   "label": "STACK/TRACE Issue 10, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=8"
+  },
+  "kafka/delivery-semantics": {
+   "label": "STACK/TRACE Issue 10, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=9"
+  },
+  "kafka/ordering": {
+   "label": "STACK/TRACE Issue 10, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=10"
+  },
+  "kafka/error-handling": {
+   "label": "STACK/TRACE Issue 10, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=11"
+  },
+  "kafka/exactly-once": {
+   "label": "STACK/TRACE Issue 10, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=12"
+  },
+  "kafka/schemas": {
+   "label": "STACK/TRACE Issue 10, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=13"
+  },
+  "kafka/spring-kafka": {
+   "label": "STACK/TRACE Issue 10, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=14"
+  },
+  "kafka/replication": {
+   "label": "STACK/TRACE Issue 10, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=15"
+  },
+  "kafka/retention-compaction": {
+   "label": "STACK/TRACE Issue 10, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=16"
+  },
+  "kafka/kafka-streams": {
+   "label": "STACK/TRACE Issue 10, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=17"
+  },
+  "kafka/event-sourcing": {
+   "label": "STACK/TRACE Issue 10, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=18"
+  },
+  "kafka/kafka-connect": {
+   "label": "STACK/TRACE Issue 10, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=19"
+  },
+  "kafka/performance": {
+   "label": "STACK/TRACE Issue 10, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=20"
+  },
+  "kafka/consumer-lag": {
+   "label": "STACK/TRACE Issue 10, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=21"
+  },
+  "kafka/choosing-a-broker": {
+   "label": "STACK/TRACE Issue 10, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf&p=22"
+  },
+  "web/ts-basics": {
+   "label": "STACK/TRACE Issue 11, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=3"
+  },
+  "web/ts-narrowing": {
+   "label": "STACK/TRACE Issue 11, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=4"
+  },
+  "web/ts-generics": {
+   "label": "STACK/TRACE Issue 11, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=5"
+  },
+  "web/ts-structural": {
+   "label": "STACK/TRACE Issue 11, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=6"
+  },
+  "web/event-loop": {
+   "label": "STACK/TRACE Issue 11, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=7"
+  },
+  "web/vue-basics": {
+   "label": "STACK/TRACE Issue 11, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=8"
+  },
+  "web/reactivity": {
+   "label": "STACK/TRACE Issue 11, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=9"
+  },
+  "web/components": {
+   "label": "STACK/TRACE Issue 11, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=10"
+  },
+  "web/templates-directives": {
+   "label": "STACK/TRACE Issue 11, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=11"
+  },
+  "web/composables": {
+   "label": "STACK/TRACE Issue 11, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=12"
+  },
+  "web/vue-router": {
+   "label": "STACK/TRACE Issue 11, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=13"
+  },
+  "web/pinia": {
+   "label": "STACK/TRACE Issue 11, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=14"
+  },
+  "web/forms-validation": {
+   "label": "STACK/TRACE Issue 11, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=15"
+  },
+  "web/api-calls": {
+   "label": "STACK/TRACE Issue 11, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=16"
+  },
+  "web/auth-in-spa": {
+   "label": "STACK/TRACE Issue 11, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=17"
+  },
+  "web/vite": {
+   "label": "STACK/TRACE Issue 11, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=18"
+  },
+  "web/testing-frontend": {
+   "label": "STACK/TRACE Issue 11, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=19"
+  },
+  "web/web-performance": {
+   "label": "STACK/TRACE Issue 11, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=20"
+  },
+  "web/accessibility": {
+   "label": "STACK/TRACE Issue 11, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=21"
+  },
+  "web/deploying-spa": {
+   "label": "STACK/TRACE Issue 11, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf&p=22"
+  },
+  "test/test-strategy": {
+   "label": "STACK/TRACE Issue 12, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=3"
+  },
+  "test/junit5": {
+   "label": "STACK/TRACE Issue 12, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=4"
+  },
+  "test/parameterized-tests": {
+   "label": "STACK/TRACE Issue 12, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=5"
+  },
+  "test/assertj": {
+   "label": "STACK/TRACE Issue 12, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=6"
+  },
+  "test/mockito": {
+   "label": "STACK/TRACE Issue 12, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=7"
+  },
+  "test/test-doubles": {
+   "label": "STACK/TRACE Issue 12, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=8"
+  },
+  "test/time-and-randomness": {
+   "label": "STACK/TRACE Issue 12, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=9"
+  },
+  "test/spring-boot-tests": {
+   "label": "STACK/TRACE Issue 12, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=10"
+  },
+  "test/web-layer-tests": {
+   "label": "STACK/TRACE Issue 12, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=11"
+  },
+  "test/data-layer-tests": {
+   "label": "STACK/TRACE Issue 12, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=12"
+  },
+  "test/testcontainers": {
+   "label": "STACK/TRACE Issue 12, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=13"
+  },
+  "test/http-mocking": {
+   "label": "STACK/TRACE Issue 12, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=14"
+  },
+  "test/tdd": {
+   "label": "STACK/TRACE Issue 12, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=15"
+  },
+  "test/test-data": {
+   "label": "STACK/TRACE Issue 12, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=16"
+  },
+  "test/flaky-tests": {
+   "label": "STACK/TRACE Issue 12, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=17"
+  },
+  "test/coverage-mutation": {
+   "label": "STACK/TRACE Issue 12, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=18"
+  },
+  "test/architecture-tests": {
+   "label": "STACK/TRACE Issue 12, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=19"
+  },
+  "test/performance-testing": {
+   "label": "STACK/TRACE Issue 12, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=20"
+  },
+  "test/tests-in-ci": {
+   "label": "STACK/TRACE Issue 12, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=21"
+  },
+  "test/legacy-code": {
+   "label": "STACK/TRACE Issue 12, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf&p=22"
+  },
+  "ops/containers-basics": {
+   "label": "STACK/TRACE Issue 13, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=3"
+  },
+  "ops/dockerfile-java": {
+   "label": "STACK/TRACE Issue 13, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=4"
+  },
+  "ops/jvm-in-containers": {
+   "label": "STACK/TRACE Issue 13, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=5"
+  },
+  "ops/image-security": {
+   "label": "STACK/TRACE Issue 13, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=6"
+  },
+  "ops/kubernetes-basics": {
+   "label": "STACK/TRACE Issue 13, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=7"
+  },
+  "ops/k8s-config": {
+   "label": "STACK/TRACE Issue 13, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=8"
+  },
+  "ops/probes": {
+   "label": "STACK/TRACE Issue 13, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=9"
+  },
+  "ops/resources-autoscaling": {
+   "label": "STACK/TRACE Issue 13, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=10"
+  },
+  "ops/k8s-networking": {
+   "label": "STACK/TRACE Issue 13, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=11"
+  },
+  "ops/helm": {
+   "label": "STACK/TRACE Issue 13, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=12"
+  },
+  "ops/build-tools": {
+   "label": "STACK/TRACE Issue 13, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=13"
+  },
+  "ops/ci-pipelines": {
+   "label": "STACK/TRACE Issue 13, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=14"
+  },
+  "ops/versioning-releases": {
+   "label": "STACK/TRACE Issue 13, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=15"
+  },
+  "ops/deployment-strategies": {
+   "label": "STACK/TRACE Issue 13, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=16"
+  },
+  "ops/gitops": {
+   "label": "STACK/TRACE Issue 13, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=17"
+  },
+  "ops/feature-flags": {
+   "label": "STACK/TRACE Issue 13, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=18"
+  },
+  "ops/zero-downtime-migrations": {
+   "label": "STACK/TRACE Issue 13, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=19"
+  },
+  "ops/k8s-security": {
+   "label": "STACK/TRACE Issue 13, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=20"
+  },
+  "ops/infrastructure-as-code": {
+   "label": "STACK/TRACE Issue 13, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=21"
+  },
+  "ops/platform-choices": {
+   "label": "STACK/TRACE Issue 13, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf&p=22"
+  },
+  "obs/observability-basics": {
+   "label": "STACK/TRACE Issue 14, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=3"
+  },
+  "obs/structured-logging": {
+   "label": "STACK/TRACE Issue 14, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=4"
+  },
+  "obs/context-propagation": {
+   "label": "STACK/TRACE Issue 14, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=5"
+  },
+  "obs/log-pipelines": {
+   "label": "STACK/TRACE Issue 14, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=6"
+  },
+  "obs/micrometer": {
+   "label": "STACK/TRACE Issue 14, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=7"
+  },
+  "obs/metric-design": {
+   "label": "STACK/TRACE Issue 14, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=8"
+  },
+  "obs/prometheus-grafana": {
+   "label": "STACK/TRACE Issue 14, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=9"
+  },
+  "obs/jvm-metrics": {
+   "label": "STACK/TRACE Issue 14, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=10"
+  },
+  "obs/opentelemetry": {
+   "label": "STACK/TRACE Issue 14, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=11"
+  },
+  "obs/distributed-tracing": {
+   "label": "STACK/TRACE Issue 14, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=12"
+  },
+  "obs/trace-sampling": {
+   "label": "STACK/TRACE Issue 14, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=13"
+  },
+  "obs/correlating-signals": {
+   "label": "STACK/TRACE Issue 14, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=14"
+  },
+  "obs/slos": {
+   "label": "STACK/TRACE Issue 14, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=15"
+  },
+  "obs/alerting": {
+   "label": "STACK/TRACE Issue 14, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=16"
+  },
+  "obs/dashboards": {
+   "label": "STACK/TRACE Issue 14, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=17"
+  },
+  "obs/incident-response": {
+   "label": "STACK/TRACE Issue 14, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=18"
+  },
+  "obs/continuous-profiling": {
+   "label": "STACK/TRACE Issue 14, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=19"
+  },
+  "obs/synthetic-rum": {
+   "label": "STACK/TRACE Issue 14, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=20"
+  },
+  "obs/telemetry-costs": {
+   "label": "STACK/TRACE Issue 14, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=21"
+  },
+  "obs/error-tracking": {
+   "label": "STACK/TRACE Issue 14, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf&p=22"
+  },
+  "ai/llm-basics": {
+   "label": "STACK/TRACE Issue 15, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=3"
+  },
+  "ai/tokens-context": {
+   "label": "STACK/TRACE Issue 15, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=4"
+  },
+  "ai/spring-ai": {
+   "label": "STACK/TRACE Issue 15, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=5"
+  },
+  "ai/langchain4j": {
+   "label": "STACK/TRACE Issue 15, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=6"
+  },
+  "ai/prompt-engineering": {
+   "label": "STACK/TRACE Issue 15, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=7"
+  },
+  "ai/structured-output": {
+   "label": "STACK/TRACE Issue 15, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=8"
+  },
+  "ai/chat-memory": {
+   "label": "STACK/TRACE Issue 15, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=9"
+  },
+  "ai/streaming": {
+   "label": "STACK/TRACE Issue 15, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=10"
+  },
+  "ai/tool-calling": {
+   "label": "STACK/TRACE Issue 15, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=11"
+  },
+  "ai/mcp": {
+   "label": "STACK/TRACE Issue 15, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=12"
+  },
+  "ai/embeddings": {
+   "label": "STACK/TRACE Issue 15, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=13"
+  },
+  "ai/vector-stores": {
+   "label": "STACK/TRACE Issue 15, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=14"
+  },
+  "ai/rag": {
+   "label": "STACK/TRACE Issue 15, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=15"
+  },
+  "ai/chunking-ingestion": {
+   "label": "STACK/TRACE Issue 15, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=16"
+  },
+  "ai/advanced-rag": {
+   "label": "STACK/TRACE Issue 15, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=17"
+  },
+  "ai/agents": {
+   "label": "STACK/TRACE Issue 15, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=18"
+  },
+  "ai/evals": {
+   "label": "STACK/TRACE Issue 15, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=19"
+  },
+  "ai/llm-security": {
+   "label": "STACK/TRACE Issue 15, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=20"
+  },
+  "ai/llm-observability": {
+   "label": "STACK/TRACE Issue 15, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=21"
+  },
+  "ai/local-models": {
+   "label": "STACK/TRACE Issue 15, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf&p=22"
+  },
+  "sd/sd-approach": {
+   "label": "STACK/TRACE Issue 16, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=3"
+  },
+  "sd/estimation": {
+   "label": "STACK/TRACE Issue 16, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=4"
+  },
+  "sd/scalability-basics": {
+   "label": "STACK/TRACE Issue 16, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=5"
+  },
+  "sd/load-balancing": {
+   "label": "STACK/TRACE Issue 16, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=6"
+  },
+  "sd/caching-strategies": {
+   "label": "STACK/TRACE Issue 16, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=7"
+  },
+  "sd/cdn-edge": {
+   "label": "STACK/TRACE Issue 16, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=8"
+  },
+  "sd/read-scaling": {
+   "label": "STACK/TRACE Issue 16, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=9"
+  },
+  "sd/sharding": {
+   "label": "STACK/TRACE Issue 16, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=10"
+  },
+  "sd/consistency-models": {
+   "label": "STACK/TRACE Issue 16, p. 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=11"
+  },
+  "sd/async-queues": {
+   "label": "STACK/TRACE Issue 16, p. 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=12"
+  },
+  "sd/id-generation": {
+   "label": "STACK/TRACE Issue 16, p. 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=13"
+  },
+  "sd/search-at-scale": {
+   "label": "STACK/TRACE Issue 16, p. 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=14"
+  },
+  "sd/file-storage": {
+   "label": "STACK/TRACE Issue 16, p. 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=15"
+  },
+  "sd/multi-region": {
+   "label": "STACK/TRACE Issue 16, p. 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=16"
+  },
+  "sd/design-url-shortener": {
+   "label": "STACK/TRACE Issue 16, p. 17",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=17"
+  },
+  "sd/design-checkout": {
+   "label": "STACK/TRACE Issue 16, p. 18",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=18"
+  },
+  "sd/design-news-feed": {
+   "label": "STACK/TRACE Issue 16, p. 19",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=19"
+  },
+  "sd/design-chat": {
+   "label": "STACK/TRACE Issue 16, p. 20",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=20"
+  },
+  "sd/design-ticket-booking": {
+   "label": "STACK/TRACE Issue 16, p. 21",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=21"
+  },
+  "sd/design-notifications": {
+   "label": "STACK/TRACE Issue 16, p. 22",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf&p=22"
+  }
+ },
+ "courses": {
+  "boot": {
+   "issue": 1,
+   "label": "STACK/TRACE Issue 01",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf"
+  },
+  "jpa": {
+   "issue": 2,
+   "label": "STACK/TRACE Issue 02",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F02%20JPA%20and%20Hibernate.pdf"
+  },
+  "java": {
+   "issue": 3,
+   "label": "STACK/TRACE Issue 03",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F03%20Modern%20Java.pdf"
+  },
+  "jvm": {
+   "issue": 4,
+   "label": "STACK/TRACE Issue 04",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F04%20JVM%20Internals.pdf"
+  },
+  "conc": {
+   "issue": 5,
+   "label": "STACK/TRACE Issue 05",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F05%20Concurrency.pdf"
+  },
+  "api": {
+   "issue": 6,
+   "label": "STACK/TRACE Issue 06",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F06%20API%20Design.pdf"
+  },
+  "sec": {
+   "issue": 7,
+   "label": "STACK/TRACE Issue 07",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F07%20Security.pdf"
+  },
+  "db": {
+   "issue": 8,
+   "label": "STACK/TRACE Issue 08",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F08%20Databases.pdf"
+  },
+  "micro": {
+   "issue": 9,
+   "label": "STACK/TRACE Issue 09",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F09%20Microservices.pdf"
+  },
+  "kafka": {
+   "issue": 10,
+   "label": "STACK/TRACE Issue 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F10%20Kafka%20and%20Messaging.pdf"
+  },
+  "web": {
+   "issue": 11,
+   "label": "STACK/TRACE Issue 11",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F11%20TypeScript%20and%20Vue.pdf"
+  },
+  "test": {
+   "issue": 12,
+   "label": "STACK/TRACE Issue 12",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F12%20Testing.pdf"
+  },
+  "ops": {
+   "issue": 13,
+   "label": "STACK/TRACE Issue 13",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F13%20DevOps.pdf"
+  },
+  "obs": {
+   "issue": 14,
+   "label": "STACK/TRACE Issue 14",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F14%20Observability.pdf"
+  },
+  "ai": {
+   "issue": 15,
+   "label": "STACK/TRACE Issue 15",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F15%20AI%20for%20Java.pdf"
+  },
+  "sd": {
+   "issue": 16,
+   "label": "STACK/TRACE Issue 16",
+   "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F16%20System%20Design.pdf"
+  }
+ }
+}
