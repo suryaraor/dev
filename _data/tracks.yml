@@ -41,7 +41,7 @@
   about: The Java memory model, locks and atomics, executors, CompletableFuture, virtual threads and structured concurrency.
   topics: [Memory model, Locks, Executors, CompletableFuture, Virtual threads, Structured concurrency]
 - slug: api
-  status: planned
+  status: live
   title: API Design
   short: API Design
   area: Backend
