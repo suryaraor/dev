@@ -1,0 +1,18 @@
+title: Full Stack Notes
+description: Key concepts of Java full-stack development, from the JVM to Spring, data, distributed systems and delivery, written from twenty years of building enterprise software.
+author: Surya Rao
+url: https://suryarao.in
+baseurl: /dev
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+exclude:
+  - README.md
+  - _scripts
+collections:
+  concepts:
+    output: true
+# Versions every code sample on the site assumes
+versions: "Java 21 · Spring Boot 3.4 · Spring Framework 6.2 · Hibernate 6.6 · PostgreSQL 16"

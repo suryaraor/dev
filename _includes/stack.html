@@ -1,0 +1,10 @@
+{% assign L = page.layers %}<h2 class="where">Where it sits</h2>
+<ul class="stack" title="Where this concept acts in a typical Spring web request">
+  <li{% if L contains "client" %} class="on"{% endif %}>Browser / client</li><li class="arrow">↓</li>
+  <li{% if L contains "filter" %} class="on"{% endif %}>Servlet filters · security</li><li class="arrow">↓</li>
+  <li{% if L contains "controller" %} class="on"{% endif %}>DispatcherServlet · controller</li><li class="arrow">↓</li>
+  <li{% if L contains "service" %} class="on"{% endif %}>Service · business logic</li><li class="arrow">↓</li>
+  <li{% if L contains "repository" %} class="on"{% endif %}>Repository · JPA / Hibernate</li><li class="arrow">↓</li>
+  <li{% if L contains "db" %} class="on"{% endif %}>Database</li>
+  <li class="container{% if L contains 'container' %} on{% endif %}">Spring container · config · startup</li>
+</ul>

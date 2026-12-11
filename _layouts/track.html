@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{% assign live = site.data.tracks | where: "status", "live" %}
+{% assign t = site.data.tracks | where: "slug", page.slug | first %}
+{% for x in live %}{% if x.slug == page.slug %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = idx | minus: 1 %}{% assign next_i = idx | plus: 1 %}
+<section class="course-hero">
+  <div class="wrap">
+    <a class="crumb" href="{{ '/' | relative_url }}">← All tracks</a>
+    <div class="course-num">Track {{ idx | plus: 1 }} of {{ live.size }} live · {{ site.data.tracks.size }} planned</div>
+    <h1>{{ t.title }}</h1>
+    <div class="course-meta">
+      <span class="tag tag-{{ t.kind }}">{{ t.area }}</span>
+      <span class="url">suryarao.in/dev/{{ t.slug }}</span><span data-sa-page></span>
+    </div>
+  </div>
+</section>
+<main class="wrap course-body">
+  <aside class="about">
+    <h2>About the track</h2>
+    <p>{{ t.about }}</p>
+    <h3>Topics</h3>
+    <ul class="chips">{% for x in t.topics %}<li>{{ x }}</li>{% endfor %}</ul>
+    <h3>Versions</h3>
+    <p class="versions">{{ site.versions }}</p>
+  </aside>
+  <article class="notes">
+    {% assign concepts = site.concepts | where: "track", page.slug | sort: "n" %}
+    <h2 id="key-concepts">Key concepts</h2>
+    {% if concepts.size > 0 %}<ul class="labels">{% for k in concepts %}<li><a href="{{ k.url | relative_url }}" title="{{ k.gist | escape }}" data-sa><span>{% if k.n < 10 %}0{% endif %}{{ k.n }}</span>{{ k.title }}</a></li>{% endfor %}</ul>{% else %}<p class="empty">Nothing here yet.</p>{% endif %}
+    {{ content }}
+  </article>
+</main>
+<nav class="wrap pager">
+  {% if idx > 0 %}{% assign p = live[prev_i] %}<a class="prev" data-sa href="{{ '/' | append: p.slug | append: '/' | relative_url }}"><small data-sa-slot>← Previous track</small>{{ p.short }}</a>{% else %}<span></span>{% endif %}
+  {% if next_i < live.size %}{% assign n = live[next_i] %}<a class="next" data-sa href="{{ '/' | append: n.slug | append: '/' | relative_url }}"><small data-sa-slot>Next track →</small>{{ n.short }}</a>{% endif %}
+</nav>

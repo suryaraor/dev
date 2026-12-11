@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.gist | default: page.description | default: site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230e7c66'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'>FS</text></svg>">
+  <script defer src="https://suryarao.in/analytics/views.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">FULL STACK</span> <span class="brand-sub">Notes · Java &amp; Spring</span></a>
+      <nav class="topnav">
+        {% assign live = site.data.tracks | where: "status", "live" %}{% for t in live %}<a href="{{ '/' | append: t.slug | append: '/' | relative_url }}"{% if page.slug == t.slug or page.track == t.slug %} class="on"{% endif %} title="{{ t.title }}">{{ t.short }}</a>{% endfor %}<a class="nav-blog" href="https://suryarao.in/msds/" title="My data science notes">MSDS notes</a><a class="nav-connect" href="https://suryarao.in/msds/connect/">Connect</a>
+      </nav>
+    </div>
+  </header>
+  {{ content }}
+  <footer class="footer">
+    <div class="wrap">
+      <p>{{ site.author }} · Java full-stack engineer · Spring Boot, JPA, Vue, cloud</p>
+      <p>Code samples assume <span class="versions">{{ site.versions }}</span> unless a page says otherwise.</p>
+      <p class="muted">Personal notes, written from experience and the official docs. Spring, Hibernate and Java are trademarks of their owners; this site is not affiliated with them. Sibling site: <a href="https://suryarao.in/msds/">MSDS notes</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

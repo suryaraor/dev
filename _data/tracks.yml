@@ -1,0 +1,130 @@
+# Tracks in the suggested learning order. `slug` is the short URL: suryarao.in/dev/<slug>
+# status: live (20 concepts written) | planned (on the roadmap). kind sets the tag colour.
+- slug: boot
+  status: live
+  title: Spring Boot & the Spring Container
+  short: Spring Boot
+  area: Spring
+  kind: spring
+  about: How a Spring Boot application is wired, configured, started and served. Dependency injection, auto-configuration, proxies and transactions, the web request lifecycle, and the production features that make a service operable.
+  topics: [Dependency injection, Bean lifecycle, Auto-configuration, Configuration & profiles, AOP proxies, Transactions, Spring MVC, Validation & errors, Async & scheduling, Caching, HTTP clients, Actuator, Testing slices, Packaging]
+- slug: jpa
+  status: live
+  title: Data Access with JPA, Hibernate & Spring Data
+  short: JPA & Hibernate
+  area: Spring
+  kind: spring
+  about: How Java objects become rows and back. The persistence context, associations and fetching, the N+1 problem, queries and projections, transactions and locking, batching, caching and schema migrations.
+  topics: [Entity mapping, Persistence context, Dirty checking, Associations, Lazy loading, N+1, Spring Data repositories, JPQL & Specifications, Projections, Pagination, Propagation & isolation, Locking, Batching, Flyway]
+- slug: java
+  status: planned
+  title: Modern Java (17 to 21)
+  short: Modern Java
+  area: Language & runtime
+  kind: lang
+  about: Records, sealed types, pattern matching, switch expressions, text blocks, the collections and streams APIs, Optional and the module system.
+  topics: [Records, Sealed types, Pattern matching, Streams, Optional, Modules]
+- slug: jvm
+  status: planned
+  title: JVM Internals & Performance
+  short: JVM Internals
+  area: Language & runtime
+  kind: lang
+  about: Class loading, memory layout, garbage collectors, the JIT, and how to profile and tune a running service.
+  topics: [Class loading, Heap & stack, G1 & ZGC, JIT, JFR, Heap dumps]
+- slug: conc
+  status: planned
+  title: Concurrency & Virtual Threads
+  short: Concurrency
+  area: Language & runtime
+  kind: lang
+  about: The Java memory model, locks and atomics, executors, CompletableFuture, virtual threads and structured concurrency.
+  topics: [Memory model, Locks, Executors, CompletableFuture, Virtual threads, Structured concurrency]
+- slug: api
+  status: planned
+  title: API Design
+  short: API Design
+  area: Backend
+  kind: spring
+  about: Resource modelling, HTTP semantics, status codes, versioning, pagination, idempotency, OpenAPI, gRPC and GraphQL.
+  topics: [REST, HTTP semantics, Versioning, Idempotency, OpenAPI, gRPC, GraphQL]
+- slug: sec
+  status: planned
+  title: Application Security & Spring Security
+  short: Security
+  area: Backend
+  kind: spring
+  about: The security filter chain, authentication and authorization, OAuth 2 and OpenID Connect, JWTs, CSRF and CORS, and the OWASP Top 10.
+  topics: [Filter chain, OAuth 2, OIDC, JWT, CSRF & CORS, OWASP Top 10]
+- slug: db
+  status: planned
+  title: Databases & SQL
+  short: Databases
+  area: Data
+  kind: dist
+  about: Relational modelling, indexes and query plans, isolation levels and MVCC, PostgreSQL in practice, and when to reach for Redis or a document store.
+  topics: [Modelling, Indexes, Query plans, MVCC, PostgreSQL, Redis]
+- slug: micro
+  status: planned
+  title: Microservices Patterns
+  short: Microservices
+  area: Distributed systems
+  kind: dist
+  about: Service boundaries, sagas and the outbox, resilience with circuit breakers and retries, service discovery, gateways and configuration.
+  topics: [Bounded contexts, Saga, Outbox, Circuit breaker, Gateway, Service discovery]
+- slug: kafka
+  status: planned
+  title: Messaging & Event-Driven Design with Kafka
+  short: Kafka & Messaging
+  area: Distributed systems
+  kind: dist
+  about: Topics, partitions and consumer groups, delivery guarantees, ordering, schemas, Kafka Streams and event-driven architecture.
+  topics: [Partitions, Consumer groups, Delivery semantics, Schema registry, Kafka Streams, Event sourcing]
+- slug: web
+  status: planned
+  title: Frontend with TypeScript & Vue
+  short: TypeScript & Vue
+  area: Frontend
+  kind: front
+  about: TypeScript's type system, Vue 3 and the Composition API, state with Pinia, routing, talking to a Spring backend, and building with Vite.
+  topics: [TypeScript, Vue 3, Composition API, Pinia, Vue Router, Vite]
+- slug: test
+  status: planned
+  title: Testing
+  short: Testing
+  area: Delivery
+  kind: ops
+  about: Unit tests with JUnit 5 and Mockito, integration tests with Testcontainers, contract tests, and how to build a test suite you can trust.
+  topics: [JUnit 5, Mockito, Testcontainers, Contract tests, Test pyramid]
+- slug: ops
+  status: planned
+  title: Containers, Kubernetes & CI/CD
+  short: DevOps
+  area: Delivery
+  kind: ops
+  about: Docker images for the JVM, Kubernetes objects and probes, Helm, CI/CD pipelines and deployment strategies.
+  topics: [Docker, Kubernetes, Probes, Helm, CI/CD, Blue-green & canary]
+- slug: obs
+  status: planned
+  title: Observability
+  short: Observability
+  area: Delivery
+  kind: ops
+  about: Structured logging, metrics with Micrometer, distributed tracing with OpenTelemetry, SLOs and alerting.
+  topics: [Logging, Micrometer, OpenTelemetry, Tracing, SLOs]
+- slug: ai
+  status: planned
+  title: AI for Java Developers
+  short: AI for Java
+  area: AI
+  kind: ai
+  about: Calling LLMs from Java with Spring AI and LangChain4j, prompts and structured output, tool calling, embeddings and RAG, and evaluating what you build.
+  topics: [Spring AI, LangChain4j, Tool calling, Embeddings, RAG, Evals]
+- slug: sd
+  status: planned
+  title: System Design
+  short: System Design
+  area: Capstone
+  kind: design
+  about: Putting it all together. Scaling reads and writes, caching, queues, consistency trade-offs, and worked designs of real systems.
+  topics: [Scalability, Caching, Queues, CAP & consistency, Worked designs]

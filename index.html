@@ -1,0 +1,62 @@
+---
+layout: default
+---
+{% assign live = site.data.tracks | where: "status", "live" %}{% assign planned = site.data.tracks | where: "status", "planned" %}
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Java full-stack engineering <span data-sa-page></span></p>
+    <h1>Full Stack<br><span>Notes</span></h1>
+    <p class="lede">The key concepts of building Java web applications, from the JVM up through Spring, data, distributed systems and delivery. Each concept has a gentle start, the bigger picture, real code, the production gotchas and the interview angle.</p>
+    <dl class="stats">
+      <div><dt>{{ live.size }}<small>/{{ site.data.tracks.size }}</small></dt><dd>tracks written</dd></div>
+      <div><dt>{{ site.concepts.size }}</dt><dd>key concepts</dd></div>
+      <div><dt>20</dt><dd>concepts per track</dd></div>
+    </dl>
+    <p class="hubs"><span>Also by me</span>
+      <a href="https://suryarao.in/msds/" data-sa>MSDS data science notes</a>
+      <a href="https://blog.suryarao.in/" target="_blank" rel="noopener" data-sa>{% include icon.html name="blog" px=18 %}Blog</a></p>
+  </div>
+</section>
+<main class="wrap">
+  <h2 class="section-title">Tracks</h2>
+  <ol class="courses">
+    {% for c in live %}
+    <li>
+      <a class="card" data-sa href="{{ '/' | append: c.slug | append: '/' | relative_url }}">
+        <span class="num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+        <span class="card-body">
+          <span class="tags"><span class="tag tag-{{ c.kind }}">{{ c.area }}</span></span>
+          <span class="card-title">{{ c.title }}</span>
+          <span class="card-sub" data-sa-slot>{{ c.about | truncatewords: 22 }}</span>
+        </span>
+        <span class="slug">/dev/{{ c.slug }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+
+  <h2 class="section-title">On the roadmap</h2>
+  <p class="section-lede">The same format, 20 concepts each, coming next.</p>
+  <ul class="courses">
+    {% for c in planned %}
+    <li>
+      <div class="card card-planned">
+        <span class="num">–</span>
+        <span class="card-body">
+          <span class="tags"><span class="tag tag-{{ c.kind }}">{{ c.area }}</span><span class="tag tag-planned">Planned</span></span>
+          <span class="card-title">{{ c.title }}</span>
+          <span class="card-sub">{{ c.about }}</span>
+        </span>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <h2 class="section-title">How each concept page works</h2>
+  <div class="structure">
+    <div class="box b-gateway"><h3>New to this?</h3><p>A plain-language start and the words you'll meet, before any code.</p></div>
+    <div class="box b-core"><h3>Background &amp; big picture</h3><p>Collapsed by default: where the concept comes from, where it sits in the track and where it shows up in real systems.</p></div>
+    <div class="box b-stat"><h3>Idea &amp; code</h3><p>The mechanism, then a short, realistic snippet. The sidebar shows where it acts in a request.</p></div>
+    <div class="box b-ml"><h3>Gotchas &amp; interview</h3><p>What bites in production, and the questions this concept usually comes up in.</p></div>
+  </div>
+</main>

@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign t = site.data.tracks | where: "slug", page.track | first %}
+{% assign sib = site.concepts | where: "track", page.track | sort: "n" %}
+{% assign track_url = '/' | append: page.track | append: '/' | relative_url %}
+<section class="course-hero concept-hero">
+  <div class="wrap">
+    <a class="crumb" href="{{ track_url }}">← {{ t.title }}</a>
+    <div class="course-num">Key concept {{ page.n }} of {{ sib.size }}</div>
+    <h1>{{ page.title }}</h1>
+    {% if page.gist %}<p class="gist">{{ page.gist }}</p>{% endif %}
+    <div class="course-meta"><span class="url">suryarao.in/dev/{{ page.track }}/{{ page.slug }}</span><span data-sa-page></span></div>
+  </div>
+</section>
+<main class="wrap course-body">
+  <aside class="about">
+    {% if page.layers %}{% include stack.html %}{% endif %}
+    <h2>{{ t.short }}</h2>
+    <ol class="concept-list">
+      {% for k in sib %}<li{% if k.slug == page.slug %} class="on"{% endif %}><a href="{{ k.url | relative_url }}" data-sa><span>{% if k.n < 10 %}0{% endif %}{{ k.n }}</span>{{ k.title }}</a></li>{% endfor %}
+    </ol>
+  </aside>
+  <article class="notes">
+    {{ content }}
+  </article>
+</main>
+{% assign pi = page.n | minus: 2 %}{% assign ni = page.n %}
+<nav class="wrap pager">
+  {% if page.n > 1 %}{% assign p = sib[pi] %}<a class="prev" data-sa href="{{ p.url | relative_url }}"><small data-sa-slot>← Previous concept</small>{{ p.title }}</a>{% else %}<a class="prev" data-sa href="{{ track_url }}"><small data-sa-slot>← Back to</small>{{ t.short }}</a>{% endif %}
+  {% if ni < sib.size %}{% assign n = sib[ni] %}<a class="next" data-sa href="{{ n.url | relative_url }}"><small data-sa-slot>Next concept →</small>{{ n.title }}</a>{% else %}<a class="next" data-sa href="{{ track_url }}"><small data-sa-slot>Back to →</small>{{ t.short }}</a>{% endif %}
+</nav>
