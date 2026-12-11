@@ -84,6 +84,7 @@
   status: live
   title: Frontend with TypeScript & Vue
   short: TypeScript & Vue
+  nav: vue
   area: Frontend
   kind: front
   about: TypeScript's type system, Vue 3 and the Composition API, state with Pinia, routing, talking to a Spring backend, and building with Vite.

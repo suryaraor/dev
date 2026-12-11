@@ -17,16 +17,19 @@
     <div class="wrap topbar-inner">
       <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">FULL STACK</span> <span class="brand-sub">Notes · Java &amp; Spring</span></a>
       <nav class="topnav">
-        {% assign live = site.data.tracks | where: "status", "live" %}{% for t in live %}<a href="{{ '/' | append: t.slug | append: '/' | relative_url }}"{% if page.slug == t.slug or page.track == t.slug %} class="on"{% endif %} title="{{ t.title }}">{{ t.short }}</a>{% endfor %}<a class="nav-blog" href="{{ site.data.blog.tag_url | default: 'https://blog.suryarao.in/' }}" target="_blank" rel="noopener" title="Track stories on the blog">{% include icon.html name="blog" px=15 %}Blog</a>{% if site.data.flashcards.url %}<a class="nav-blog" href="{{ site.data.flashcards.url }}" title="Key terms and interview questions as flashcards">{% include icon.html name="cards" px=15 %}Cards</a>{% endif %}<a class="nav-blog" href="https://suryarao.in/magazine/" title="One magazine issue per track">{% include icon.html name="magazine" px=15 %}Magazine</a><a class="nav-blog" href="https://suryarao.in/msds/" title="My data science notes">MSDS notes</a><a class="nav-connect" href="https://suryarao.in/msds/connect/">Connect</a>
+        <a class="nav-blog" href="{{ site.data.blog.tag_url | default: 'https://blog.suryarao.in/' }}" target="_blank" rel="noopener" title="Track stories on the blog">{% include icon.html name="blog" px=15 %}Blog</a>{% if site.data.flashcards.url %}<a class="nav-blog" href="{{ site.data.flashcards.url }}" title="Key terms and interview questions as flashcards">{% include icon.html name="cards" px=15 %}Cards</a>{% endif %}<a class="nav-blog" href="https://suryarao.in/magazine/" title="One magazine issue per track">{% include icon.html name="magazine" px=15 %}Magazine</a>{% include also.html %}<a class="nav-connect" href="https://suryarao.in/msds/connect/">Connect</a>
       </nav>
     </div>
+    <nav class="wrap tracknav">
+        {% assign live = site.data.tracks | where: "status", "live" %}{% for t in live %}<a href="{{ '/' | append: t.slug | append: '/' | relative_url }}"{% if page.slug == t.slug or page.track == t.slug %} class="on"{% endif %} title="{{ t.title }}">{{ t.nav | default: t.slug }}</a>{% endfor %}
+    </nav>
   </header>
   {{ content }}
   <footer class="footer">
     <div class="wrap">
       <p>{{ site.author }} · Java full-stack engineer · Spring Boot, JPA, Vue, cloud</p>
       <p>Code samples assume <span class="versions">{{ site.versions }}</span> unless a page says otherwise.</p>
-      <p class="muted">Personal notes, written from experience and the official docs. Spring, Hibernate and Java are trademarks of their owners; this site is not affiliated with them. Sibling site: <a href="https://suryarao.in/msds/">MSDS notes</a>.</p>
+      <p class="muted">Personal notes, written from experience and the official docs. Spring, Hibernate and Java are trademarks of their owners; this site is not affiliated with them. Also by me: <a href="https://suryarao.in/msds/">MSDS notes</a> · <a href="https://blog.suryarao.in/">Blog</a> · <a href="https://suryarao.in/">About me</a>.</p>
     </div>
   </footer>
 </body>

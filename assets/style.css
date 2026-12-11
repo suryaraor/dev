@@ -267,3 +267,31 @@ a:hover { color: #0a5c4c; }
 .tag-planned { background: transparent; color: var(--muted); border: 1px dashed var(--gray-blue); }
 .tag-live { background: var(--yellow); color: var(--ink); }
 .versions { font-family: ui-monospace, Consolas, monospace; font-size: .82rem; }
+
+/* compact top bar + "Also by me" menu */
+.topnav { align-items: center; }
+.topnav a { padding: 6px 7px; letter-spacing: .03em; }
+.also { position: relative; margin-left: 6px; }
+.also summary { list-style: none; cursor: pointer; color: var(--white); font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; padding: 6px 9px; border-radius: 4px; border: 1px solid rgba(255,255,255,.55); white-space: nowrap; }
+.also summary::-webkit-details-marker { display: none; }
+.also summary::after { content: " \25BE"; }
+.also summary:hover, .also[open] summary { background: rgba(255,255,255,.18); }
+.also-menu { position: absolute; right: 0; top: calc(100% + 6px); background: var(--white); border: 1px solid var(--limestone); border-radius: 6px; box-shadow: 0 8px 24px rgba(0,0,0,.18); min-width: 220px; padding: 6px; z-index: 20; }
+.topnav .also-menu a { display: block; color: var(--charcoal); text-transform: none; letter-spacing: 0; font-size: .9rem; padding: 8px 10px; border-radius: 4px; }
+.topnav .also-menu a:hover { background: var(--paper); color: var(--charcoal); }
+.also-menu b { display: block; font-weight: 700; }
+.also-menu small { display: block; color: var(--muted); font-weight: 400; font-size: .78rem; }
+.topbar-inner { min-height: 50px; }
+.tracknav { display: flex; flex-wrap: wrap; justify-content: space-between; padding-bottom: 6px; }
+.tracknav a { color: var(--white); text-decoration: none; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; padding: 4px 7px; border-radius: 4px; }
+.tracknav a:hover, .tracknav a.on { background: rgba(255,255,255,.18); color: var(--white); }
+@media (max-width: 760px) { .tracknav { display: none; } }
+/* phones: keep only "Also by me" and Connect in the bar */
+@media (max-width: 760px) {
+  .topnav { display: flex; }
+  .topnav > a:not(.nav-connect) { display: none; }
+  .brand-sub { display: none; }
+  .topbar-inner { padding: 0 14px; gap: 8px; }
+  .also { margin-left: 0; }
+  .also summary, .topnav a.nav-connect { padding: 6px 7px; font-size: .74rem; }
+}
