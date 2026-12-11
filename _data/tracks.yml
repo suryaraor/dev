@@ -97,7 +97,7 @@
   about: Unit tests with JUnit 5 and Mockito, integration tests with Testcontainers, contract tests, and how to build a test suite you can trust.
   topics: [JUnit 5, Mockito, Testcontainers, Contract tests, Test pyramid]
 - slug: ops
-  status: planned
+  status: live
   title: Containers, Kubernetes & CI/CD
   short: DevOps
   area: Delivery
