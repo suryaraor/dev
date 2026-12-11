@@ -121,7 +121,7 @@
   about: Calling LLMs from Java with Spring AI and LangChain4j, prompts and structured output, tool calling, embeddings and RAG, and evaluating what you build.
   topics: [Spring AI, LangChain4j, Tool calling, Embeddings, RAG, Evals]
 - slug: sd
-  status: planned
+  status: live
   title: System Design
   short: System Design
   area: Capstone
