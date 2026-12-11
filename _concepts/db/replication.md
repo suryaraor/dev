@@ -34,7 +34,7 @@ Replication brings a new problem: **lag**. A replica may be milliseconds or seco
 
 **The bigger picture.** Managed services (Amazon RDS and Aurora, Google Cloud SQL, Azure) handle replicas and failover for you; Patroni does it for self-managed PostgreSQL. Distributed SQL databases (CockroachDB, YugabyteDB, Spanner) and Citus for PostgreSQL make sharding more transparent. The CAP theorem and consistency models frame the trade-offs.
 
-**In this track.** Replication is built on the WAL from [ACID durability]({{ site.baseurl }}/db/acid-transactions/); it's part of a [backup and recovery]({{ site.baseurl }}/db/backup-recovery/) strategy; read replicas affect [connection pooling]({{ site.baseurl }}/db/connection-pooling/). Splitting data by service is a theme of the microservices track.
+**In this track.** Replication is built on the WAL from [ACID durability]({{ site.baseurl }}/db/acid-transactions/); it's part of a [backup and recovery]({{ site.baseurl }}/db/backup-recovery/) strategy; read replicas affect [connection pooling]({{ site.baseurl }}/db/connection-pooling/). Splitting data by service is covered in [database per service]({{ site.baseurl }}/micro/database-per-service/).
 
 **Where it shows up.** Read/write routing in Spring (`AbstractRoutingDataSource`, `@Transactional(readOnly = true)`), reports run against a replica, "I saved it but it disappeared" bugs from lag, and failover drills.
 

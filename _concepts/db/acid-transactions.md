@@ -33,7 +33,7 @@ Moving money between two accounts means two updates: subtract here, add there. I
 
 **The bigger picture.** ACID was formalised in the early 1980s. Distributed systems often give it up for availability and scale (the BASE approach and eventual consistency), then rebuild pieces of it with sagas and idempotency. NewSQL databases (CockroachDB, Spanner, YugabyteDB) offer ACID across many machines.
 
-**In this track.** Isolation gets its own pages ([isolation levels]({{ site.baseurl }}/db/isolation-levels/), [MVCC]({{ site.baseurl }}/db/mvcc/), [locking]({{ site.baseurl }}/db/db-locking/)). On the Spring side, transactions are managed with [`@Transactional`]({{ site.baseurl }}/boot/transactional/) and [propagation]({{ site.baseurl }}/jpa/tx-propagation/). Across services, ACID ends and the microservices track begins.
+**In this track.** Isolation gets its own pages ([isolation levels]({{ site.baseurl }}/db/isolation-levels/), [MVCC]({{ site.baseurl }}/db/mvcc/), [locking]({{ site.baseurl }}/db/db-locking/)). On the Spring side, transactions are managed with [`@Transactional`]({{ site.baseurl }}/boot/transactional/) and [propagation]({{ site.baseurl }}/jpa/tx-propagation/). Across services, ACID ends and [sagas]({{ site.baseurl }}/micro/sagas/) begin.
 
 **Where it shows up.** Every write path, the "keep transactions short" rule, long-running transactions blocking vacuum, and partial-failure bugs when work spans the database and an external API.
 

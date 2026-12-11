@@ -65,7 +65,7 @@
   about: Relational modelling, indexes and query plans, isolation levels and MVCC, PostgreSQL in practice, and when to reach for Redis or a document store.
   topics: [Modelling, Indexes, Query plans, MVCC, PostgreSQL, Redis]
 - slug: micro
-  status: planned
+  status: live
   title: Microservices Patterns
   short: Microservices
   area: Distributed systems
