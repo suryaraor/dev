@@ -81,7 +81,7 @@
   about: Topics, partitions and consumer groups, delivery guarantees, ordering, schemas, Kafka Streams and event-driven architecture.
   topics: [Partitions, Consumer groups, Delivery semantics, Schema registry, Kafka Streams, Event sourcing]
 - slug: web
-  status: planned
+  status: live
   title: Frontend with TypeScript & Vue
   short: TypeScript & Vue
   area: Frontend
