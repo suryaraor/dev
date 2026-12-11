@@ -73,7 +73,7 @@
   about: Service boundaries, sagas and the outbox, resilience with circuit breakers and retries, service discovery, gateways and configuration.
   topics: [Bounded contexts, Saga, Outbox, Circuit breaker, Gateway, Service discovery]
 - slug: kafka
-  status: planned
+  status: live
   title: Messaging & Event-Driven Design with Kafka
   short: Kafka & Messaging
   area: Distributed systems

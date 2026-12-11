@@ -33,7 +33,7 @@ Services need to talk. **Synchronous** communication (REST or gRPC) is a direct 
 
 **The bigger picture.** Enterprise integration patterns (Hohpe and Woolf, 2003) catalogue messaging designs that are still current. Event-driven architectures spread with Kafka; synchronous APIs remain the norm for queries and user-facing request paths.
 
-**In this track.** Synchronous calls need [timeouts and retries]({{ site.baseurl }}/micro/timeouts-retries/) and [circuit breakers]({{ site.baseurl }}/micro/circuit-breaker/); asynchronous flows need the [outbox]({{ site.baseurl }}/micro/outbox/), [idempotent consumers]({{ site.baseurl }}/micro/idempotent-consumers/) and [event-driven]({{ site.baseurl }}/micro/event-driven/) design. API design lives in the [API track]({{ site.baseurl }}/api/rest-principles/); messaging in depth in the Kafka track.
+**In this track.** Synchronous calls need [timeouts and retries]({{ site.baseurl }}/micro/timeouts-retries/) and [circuit breakers]({{ site.baseurl }}/micro/circuit-breaker/); asynchronous flows need the [outbox]({{ site.baseurl }}/micro/outbox/), [idempotent consumers]({{ site.baseurl }}/micro/idempotent-consumers/) and [event-driven]({{ site.baseurl }}/micro/event-driven/) design. API design lives in the [API track]({{ site.baseurl }}/api/rest-principles/); messaging in depth in the [Kafka track]({{ site.baseurl }}/kafka/kafka-basics/).
 
 **Where it shows up.** `RestClient` and gRPC stubs between services (see [HTTP clients]({{ site.baseurl }}/boot/http-clients/)), Kafka or RabbitMQ listeners, and incident reviews where one slow dependency cascaded.
 
