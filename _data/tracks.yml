@@ -57,7 +57,7 @@
   about: The security filter chain, authentication and authorization, OAuth 2 and OpenID Connect, JWTs, CSRF and CORS, and the OWASP Top 10.
   topics: [Filter chain, OAuth 2, OIDC, JWT, CSRF & CORS, OWASP Top 10]
 - slug: db
-  status: planned
+  status: live
   title: Databases & SQL
   short: Databases
   area: Data
