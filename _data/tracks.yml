@@ -49,7 +49,7 @@
   about: Resource modelling, HTTP semantics, status codes, versioning, pagination, idempotency, OpenAPI, gRPC and GraphQL.
   topics: [REST, HTTP semantics, Versioning, Idempotency, OpenAPI, gRPC, GraphQL]
 - slug: sec
-  status: planned
+  status: live
   title: Application Security & Spring Security
   short: Security
   area: Backend
