@@ -1,5 +1,5 @@
 # Tracks in the suggested learning order. `slug` is the short URL: suryarao.in/dev/<slug>
-# status: live (20 concepts written) | planned (on the roadmap). kind sets the tag colour.
+# status: live (concepts written; 20 per track, Claude and Agentic are open-ended) | planned (on the roadmap). kind sets the tag colour.
 - slug: boot
   status: live
   title: Spring Boot & the Spring Container
@@ -121,6 +121,26 @@
   kind: ai
   about: Calling LLMs from Java with Spring AI and LangChain4j, prompts and structured output, tool calling, embeddings and RAG, and evaluating what you build.
   topics: [Spring AI, LangChain4j, Tool calling, Embeddings, RAG, Evals]
+- slug: claude
+  status: live
+  title: Claude & the Claude Platform
+  short: Claude
+  nav: claude
+  area: AI
+  kind: ai
+  series: agentic
+  about: Building with Claude from Java. Models and effort, the Messages API, prompt caching, long context, structured outputs, server tools, skills, MCP and batches; Claude Code with CLAUDE.md, permissions, hooks, subagents and CI; the Agent SDK and Managed Agents. Not capped at 20 concepts, because the platform changes every few months.
+  topics: [Models & effort, Messages API, Prompt caching, Structured outputs, Server tools, Agent Skills, MCP, Claude Code, Hooks, Agent SDK, Managed Agents]
+- slug: agentic
+  status: live
+  title: Agentic Development
+  short: Agentic Dev
+  nav: agent
+  area: AI
+  kind: ai
+  series: agentic
+  about: The vendor-neutral craft of building and working with agents. Workflows versus agents, the agent loop, tool design, context engineering and memory; orchestration patterns; the agentic coding loop, specs, tests and review; and running agents in production with evals, tracing, security, least privilege and cost control.
+  topics: [Agent loop, Tool design, Context engineering, Orchestrator-workers, Human in the loop, Agentic coding, Agent evals, Prompt injection, Cost]
 - slug: sd
   status: live
   title: System Design

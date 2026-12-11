@@ -1,5 +1,6 @@
 {
  "url": "https://suryarao.in/anki-ml-ds/fullstack/",
+ "total": "3,086",
  "courses": {
   "boot": 160,
   "jpa": 167,
@@ -16,6 +17,8 @@
   "ops": 196,
   "obs": 185,
   "ai": 185,
+  "claude": 195,
+  "agentic": 193,
   "sd": 188
  },
  "concepts": {
@@ -11453,6 +11456,1670 @@
    {
     "id": "fi-461b44709e3b",
     "q": "Why route between models?"
+   }
+  ],
+  "claude/claude-models": [
+   {
+    "id": "ft-3c1c0d933ca4",
+    "q": "Deprecation"
+   },
+   {
+    "id": "ft-fcd8bd1f21b3",
+    "q": "Context window"
+   },
+   {
+    "id": "ft-4705aa58ddeb",
+    "q": "Model ID"
+   },
+   {
+    "id": "ft-600279c8212f",
+    "q": "Tier"
+   },
+   {
+    "id": "ft-bc1ee3ef44ee",
+    "q": "Input / output price"
+   },
+   {
+    "id": "ft-3f1e727356a5",
+    "q": "Effort"
+   },
+   {
+    "id": "ft-5ded95827847",
+    "q": "Models API"
+   },
+   {
+    "id": "fi-cdc1547f1c63",
+    "q": "How do you choose a Claude model for a feature?"
+   },
+   {
+    "id": "fi-be5d5d705201",
+    "q": "Why put the model ID in configuration?"
+   },
+   {
+    "id": "fi-1120ca9ec6c8",
+    "q": "What usually breaks when you upgrade a model?"
+   }
+  ],
+  "claude/messages-api": [
+   {
+    "id": "ft-3a310f6ec721",
+    "q": "Streaming"
+   },
+   {
+    "id": "ft-8a0db137e6e8",
+    "q": "System prompt"
+   },
+   {
+    "id": "ft-9cf76b84dfee",
+    "q": "max_tokens"
+   },
+   {
+    "id": "ft-17f3467db103",
+    "q": "Messages"
+   },
+   {
+    "id": "ft-d40100e4e6f4",
+    "q": "Content block"
+   },
+   {
+    "id": "ft-bda3e1e379f7",
+    "q": "Stop reason"
+   },
+   {
+    "id": "ft-c629ba0ed338",
+    "q": "Usage"
+   },
+   {
+    "id": "fi-5aede6bbc290",
+    "q": "Is the Messages API stateful?"
+   },
+   {
+    "id": "fi-8474189f4224",
+    "q": "What is a content block and why does it matter?"
+   },
+   {
+    "id": "fi-165600ac9c7d",
+    "q": "What do you check before using a response?"
+   }
+  ],
+  "claude/thinking-effort": [
+   {
+    "id": "ft-3f1e727356a5",
+    "q": "Effort"
+   },
+   {
+    "id": "ft-dd15ce4d8236",
+    "q": "Adaptive thinking"
+   },
+   {
+    "id": "ft-65c3f1722a3f",
+    "q": "Interleaved thinking"
+   },
+   {
+    "id": "ft-3c880a593c63",
+    "q": "Thinking block"
+   },
+   {
+    "id": "ft-40c24d91bc17",
+    "q": "Summarized display"
+   },
+   {
+    "id": "ft-438e0d59e178",
+    "q": "Budget tokens"
+   },
+   {
+    "id": "fi-ea3af7f70084",
+    "q": "What replaced fixed thinking budgets?"
+   },
+   {
+    "id": "fi-cf644c60e385",
+    "q": "A route is too expensive. What do you try first?"
+   },
+   {
+    "id": "fi-b848d7f1540f",
+    "q": "Why keep thinking blocks in a tool-use conversation?"
+   }
+  ],
+  "claude/prompt-caching": [
+   {
+    "id": "ft-2e33266830e7",
+    "q": "TTL"
+   },
+   {
+    "id": "ft-c17cc5f92d70",
+    "q": "Cache breakpoint"
+   },
+   {
+    "id": "ft-b4ebfe34d0fa",
+    "q": "Prefix"
+   },
+   {
+    "id": "ft-fc0379e4e0ca",
+    "q": "Cache write / read"
+   },
+   {
+    "id": "ft-3bb94c54b174",
+    "q": "Silent invalidator"
+   },
+   {
+    "id": "ft-042685f90d19",
+    "q": "cache_read_input_tokens"
+   },
+   {
+    "id": "fi-ad63a3a5bb4f",
+    "q": "How does prompt caching decide a hit?"
+   },
+   {
+    "id": "fi-063db030c6b2",
+    "q": "Why is caching especially important for agents?"
+   },
+   {
+    "id": "fi-4903eb52d1cf",
+    "q": "Name two silent cache invalidators."
+   }
+  ],
+  "claude/long-context-files": [
+   {
+    "id": "ft-7ba0b76a891e",
+    "q": "Document block"
+   },
+   {
+    "id": "ft-1f2aa951c161",
+    "q": "Files API"
+   },
+   {
+    "id": "ft-4fa095702947",
+    "q": "Citations"
+   },
+   {
+    "id": "ft-a1d11a716fc3",
+    "q": "Page location / char location"
+   },
+   {
+    "id": "ft-603071564a99",
+    "q": "Long-context degradation"
+   },
+   {
+    "id": "ft-629a85f4f59d",
+    "q": "Token counting"
+   },
+   {
+    "id": "fi-49af42ef1078",
+    "q": "When would you send a whole document instead of using RAG?"
+   },
+   {
+    "id": "fi-624c00525bfc",
+    "q": "How do you make long-document answers verifiable?"
+   },
+   {
+    "id": "fi-a3ce2900d7bb",
+    "q": "What is the right order of a long-context prompt?"
+   }
+  ],
+  "claude/structured-outputs": [
+   {
+    "id": "ft-535f3079ffb3",
+    "q": "Structured outputs"
+   },
+   {
+    "id": "ft-06978674ed82",
+    "q": "Strict tool"
+   },
+   {
+    "id": "ft-5c0b72a01c86",
+    "q": "additionalProperties: false"
+   },
+   {
+    "id": "ft-0f27585991fd",
+    "q": "Typed response"
+   },
+   {
+    "id": "ft-2ee8b5c783a3",
+    "q": "Prefill"
+   },
+   {
+    "id": "ft-19d896e1b51d",
+    "q": "Semantic validation"
+   },
+   {
+    "id": "fi-7048d482e5c6",
+    "q": "How do you get reliable JSON from Claude?"
+   },
+   {
+    "id": "fi-07081469cf9e",
+    "q": "What does strict: true on a tool guarantee?"
+   },
+   {
+    "id": "fi-8bb16d1f77c5",
+    "q": "Why still validate after structured output?"
+   }
+  ],
+  "claude/server-tools": [
+   {
+    "id": "ft-cb81532a70e1",
+    "q": "Server tool"
+   },
+   {
+    "id": "ft-9bcd6141c769",
+    "q": "Client tool"
+   },
+   {
+    "id": "ft-b90096bdb1a8",
+    "q": "Web search"
+   },
+   {
+    "id": "ft-010f3dab59ea",
+    "q": "Web fetch"
+   },
+   {
+    "id": "ft-41d07d3def9e",
+    "q": "Code execution"
+   },
+   {
+    "id": "ft-124d8b8e123f",
+    "q": "pause_turn"
+   },
+   {
+    "id": "ft-ef3344bb9d5c",
+    "q": "allowed_domains"
+   },
+   {
+    "id": "fi-0432afa9241d",
+    "q": "What is the difference between a server tool and a client tool?"
+   },
+   {
+    "id": "fi-c2b8150e1a32",
+    "q": "How do you keep web search safe and relevant?"
+   },
+   {
+    "id": "fi-5075163a417b",
+    "q": "What does pause_turn mean?"
+   }
+  ],
+  "claude/tool-search": [
+   {
+    "id": "ft-aa0a896a804e",
+    "q": "Round trip"
+   },
+   {
+    "id": "ft-dffae7ef492c",
+    "q": "Deferred loading"
+   },
+   {
+    "id": "ft-7486cb2799b6",
+    "q": "Tool search tool"
+   },
+   {
+    "id": "ft-5a0bd198e8b4",
+    "q": "Programmatic tool calling"
+   },
+   {
+    "id": "ft-dd64115c1e9c",
+    "q": "allowed_callers"
+   },
+   {
+    "id": "ft-2c9786c0498f",
+    "q": "Context pollution"
+   },
+   {
+    "id": "fi-764e04e509fa",
+    "q": "How do you give an agent hundreds of tools?"
+   },
+   {
+    "id": "fi-d59f2c0426c5",
+    "q": "What does programmatic tool calling save?"
+   },
+   {
+    "id": "fi-34d4970e968e",
+    "q": "Why does tool search preserve the prompt cache?"
+   }
+  ],
+  "claude/compaction": [
+   {
+    "id": "ft-100ae4a67494",
+    "q": "Context editing"
+   },
+   {
+    "id": "ft-6a2b80d9f61e",
+    "q": "Compaction"
+   },
+   {
+    "id": "ft-3ea6d0b02d34",
+    "q": "Compaction block"
+   },
+   {
+    "id": "ft-32138095c40e",
+    "q": "Trigger threshold"
+   },
+   {
+    "id": "ft-b348e008f11c",
+    "q": "Context rot"
+   },
+   {
+    "id": "ft-1905540396f0",
+    "q": "Append-only history"
+   },
+   {
+    "id": "fi-2aebe0c94387",
+    "q": "Context editing versus compaction?"
+   },
+   {
+    "id": "fi-a89a66b40be0",
+    "q": "What breaks if you append only the response text?"
+   },
+   {
+    "id": "fi-0d6beb2ff1b8",
+    "q": "Where should critical facts live in a long agent run?"
+   }
+  ],
+  "claude/memory-tool": [
+   {
+    "id": "ft-aacd3103f3f1",
+    "q": "Scope"
+   },
+   {
+    "id": "ft-31e69adfb28b",
+    "q": "Retention"
+   },
+   {
+    "id": "ft-aafa38b0a1a0",
+    "q": "Memory tool"
+   },
+   {
+    "id": "ft-b1d448a1c385",
+    "q": "Memory handler"
+   },
+   {
+    "id": "ft-b32ab83020e3",
+    "q": "Path traversal"
+   },
+   {
+    "id": "ft-3240106aedb6",
+    "q": "Episodic vs semantic memory"
+   },
+   {
+    "id": "fi-39c6977f30e4",
+    "q": "Who stores the data for Claude's memory tool?"
+   },
+   {
+    "id": "fi-eabeff6dbf0c",
+    "q": "What security checks does a memory handler need?"
+   },
+   {
+    "id": "fi-40b99cd55868",
+    "q": "Memory versus compaction?"
+   }
+  ],
+  "claude/agent-skills": [
+   {
+    "id": "ft-34b33e00b199",
+    "q": "Skill"
+   },
+   {
+    "id": "ft-a197baef3243",
+    "q": "Frontmatter"
+   },
+   {
+    "id": "ft-081b6696bcd5",
+    "q": "Progressive disclosure"
+   },
+   {
+    "id": "ft-63d62d4aee9a",
+    "q": "Trigger"
+   },
+   {
+    "id": "ft-0bbd1decc591",
+    "q": "Pre-built skills"
+   },
+   {
+    "id": "ft-7a3cbae17c9b",
+    "q": "Custom skill"
+   },
+   {
+    "id": "fi-4e42f44aa719",
+    "q": "What is progressive disclosure in Agent Skills?"
+   },
+   {
+    "id": "fi-2a1ca089e5ea",
+    "q": "What makes a skill trigger reliably?"
+   },
+   {
+    "id": "fi-2960695a9c92",
+    "q": "Why put scripts inside a skill?"
+   }
+  ],
+  "claude/mcp-claude": [
+   {
+    "id": "ft-eabc8586c03a",
+    "q": "MCP server"
+   },
+   {
+    "id": "ft-a8e6012e4ab8",
+    "q": "Transport"
+   },
+   {
+    "id": "ft-a0e52d4777ca",
+    "q": "MCP client"
+   },
+   {
+    "id": "ft-3c94c0cb8a6f",
+    "q": "MCP connector"
+   },
+   {
+    "id": "ft-91f3c6bdc1d1",
+    "q": "OAuth for MCP"
+   },
+   {
+    "id": "ft-68536a0b918c",
+    "q": "Tool annotations"
+   },
+   {
+    "id": "fi-8ea62432ab5f",
+    "q": "Why build an MCP server instead of a custom integration?"
+   },
+   {
+    "id": "fi-b069adfa28ff",
+    "q": "What is the most important security property of a remote MCP server?"
+   },
+   {
+    "id": "fi-650e3936b536",
+    "q": "stdio versus HTTP transport?"
+   }
+  ],
+  "claude/batches": [
+   {
+    "id": "ft-7f01fe787c49",
+    "q": "Batch"
+   },
+   {
+    "id": "ft-00eb3969671c",
+    "q": "custom_id"
+   },
+   {
+    "id": "ft-84f4174985e9",
+    "q": "Processing status"
+   },
+   {
+    "id": "ft-22292ec2cae6",
+    "q": "Result types"
+   },
+   {
+    "id": "ft-7d752f2c5e95",
+    "q": "Asynchronous"
+   },
+   {
+    "id": "fi-0939522dd4ba",
+    "q": "When would you use the Batches API?"
+   },
+   {
+    "id": "fi-40101d6c4b5c",
+    "q": "How do you match batch results to inputs?"
+   },
+   {
+    "id": "fi-d4a2b437dea3",
+    "q": "What makes a batch job safe to restart?"
+   }
+  ],
+  "claude/claude-code": [
+   {
+    "id": "ft-fcbdc4c271c8",
+    "q": "Session"
+   },
+   {
+    "id": "ft-ea2dad11df0b",
+    "q": "Built-in tools"
+   },
+   {
+    "id": "ft-bd7270c6b9f6",
+    "q": "Plan mode"
+   },
+   {
+    "id": "ft-a4875ca8aa76",
+    "q": "Checkpoint / rewind"
+   },
+   {
+    "id": "ft-6470a45baff6",
+    "q": "/compact and /clear"
+   },
+   {
+    "id": "ft-849bafd26818",
+    "q": "Surfaces"
+   },
+   {
+    "id": "fi-3deef9a1faa4",
+    "q": "How is an agentic coding tool different from code completion?"
+   },
+   {
+    "id": "fi-4e585571697e",
+    "q": "What single thing most improves an agent's coding results?"
+   },
+   {
+    "id": "fi-f8525134ea47",
+    "q": "How do you keep a long Claude Code session effective?"
+   }
+  ],
+  "claude/claude-md": [
+   {
+    "id": "ft-b9d1dd662a6e",
+    "q": "CLAUDE.md"
+   },
+   {
+    "id": "ft-d2fde65d019d",
+    "q": "User memory"
+   },
+   {
+    "id": "ft-97cdf4cb506e",
+    "q": "Project memory"
+   },
+   {
+    "id": "ft-bacdcd9db719",
+    "q": "Nested CLAUDE.md"
+   },
+   {
+    "id": "ft-649d69d4a033",
+    "q": "Imports"
+   },
+   {
+    "id": "ft-fd62812fbd9e",
+    "q": "/init"
+   },
+   {
+    "id": "ft-30017afea065",
+    "q": "Auto memory"
+   },
+   {
+    "id": "fi-2d77392b9def",
+    "q": "What belongs in CLAUDE.md?"
+   },
+   {
+    "id": "fi-4fb0918d7257",
+    "q": "Why keep it short?"
+   },
+   {
+    "id": "fi-836b70a81dbc",
+    "q": "CLAUDE.md versus a skill?"
+   }
+  ],
+  "claude/claude-code-permissions": [
+   {
+    "id": "ft-bd7270c6b9f6",
+    "q": "Plan mode"
+   },
+   {
+    "id": "ft-5fe0ea068282",
+    "q": "Allow / ask / deny rules"
+   },
+   {
+    "id": "ft-787c68223214",
+    "q": "Permission mode"
+   },
+   {
+    "id": "ft-481243334553",
+    "q": "Auto mode"
+   },
+   {
+    "id": "ft-340414f9bec3",
+    "q": "Managed settings"
+   },
+   {
+    "id": "ft-7812c87b40ec",
+    "q": "Sandboxing"
+   },
+   {
+    "id": "fi-0de4ed4442dc",
+    "q": "How do you make an agent both safe and not annoying?"
+   },
+   {
+    "id": "fi-9f7091ba17d2",
+    "q": "Where should autonomous coding agents run?"
+   },
+   {
+    "id": "fi-1d8559331f97",
+    "q": "What do managed settings add?"
+   }
+  ],
+  "claude/claude-code-hooks": [
+   {
+    "id": "ft-5de1a6d449d6",
+    "q": "Hook event"
+   },
+   {
+    "id": "ft-9d3b513e4ce6",
+    "q": "Matcher"
+   },
+   {
+    "id": "ft-000085013a02",
+    "q": "Blocking"
+   },
+   {
+    "id": "ft-2e80d7a94abf",
+    "q": "Hook input"
+   },
+   {
+    "id": "ft-af6236dc50b2",
+    "q": "Deterministic guardrail"
+   },
+   {
+    "id": "fi-807e547699df",
+    "q": "Why use a hook instead of an instruction in CLAUDE.md?"
+   },
+   {
+    "id": "fi-ac61aabfafe4",
+    "q": "How does a hook block an action?"
+   },
+   {
+    "id": "fi-11606cc17c04",
+    "q": "Give a good use of a Stop hook."
+   }
+  ],
+  "claude/claude-code-extend": [
+   {
+    "id": "ft-34b33e00b199",
+    "q": "Skill"
+   },
+   {
+    "id": "ft-4bd6277c9a6f",
+    "q": "Slash command"
+   },
+   {
+    "id": "ft-4a78d263f34e",
+    "q": "Subagent"
+   },
+   {
+    "id": "ft-e6f8b4b66a54",
+    "q": "Fresh context"
+   },
+   {
+    "id": "ft-fd8c7c8edae3",
+    "q": "Plugin"
+   },
+   {
+    "id": "ft-b934bfa00ac4",
+    "q": "Marketplace"
+   },
+   {
+    "id": "fi-45355f5b93e3",
+    "q": "When do you use a subagent rather than doing the work in the main session?"
+   },
+   {
+    "id": "fi-568b2587556d",
+    "q": "Skill versus slash command?"
+   },
+   {
+    "id": "fi-ad4718db0041",
+    "q": "What is a plugin for?"
+   }
+  ],
+  "claude/claude-code-ci": [
+   {
+    "id": "ft-83da95c92f0b",
+    "q": "Headless mode"
+   },
+   {
+    "id": "ft-295eb4bdda6c",
+    "q": "Output format"
+   },
+   {
+    "id": "ft-53ec7c9bfd40",
+    "q": "Allowed tools"
+   },
+   {
+    "id": "ft-d930a87a9b39",
+    "q": "GitHub Action"
+   },
+   {
+    "id": "ft-ce46722dea21",
+    "q": "Max turns"
+   },
+   {
+    "id": "fi-a9915035aa26",
+    "q": "What changes when an agent runs in CI instead of a terminal?"
+   },
+   {
+    "id": "fi-3aff93e6e284",
+    "q": "How do you keep an @claude GitHub workflow safe?"
+   },
+   {
+    "id": "fi-93355d3cdedd",
+    "q": "Why use JSON output in headless mode?"
+   }
+  ],
+  "claude/agent-sdk": [
+   {
+    "id": "ft-7cd9148ec5a5",
+    "q": "@Query"
+   },
+   {
+    "id": "ft-ea2dad11df0b",
+    "q": "Built-in tools"
+   },
+   {
+    "id": "ft-7035e5f987b7",
+    "q": "Agent SDK"
+   },
+   {
+    "id": "ft-2c300b6e0385",
+    "q": "Allowed tools / permission mode"
+   },
+   {
+    "id": "ft-6275b1ca6527",
+    "q": "Custom tools"
+   },
+   {
+    "id": "ft-28b49a8fdb42",
+    "q": "Tool runner"
+   },
+   {
+    "id": "fi-e71ac5188eac",
+    "q": "What does the Claude Agent SDK give you?"
+   },
+   {
+    "id": "fi-70df60d3579d",
+    "q": "Agent SDK versus Managed Agents?"
+   },
+   {
+    "id": "fi-ad02b754fd77",
+    "q": "How would a Spring backend use it?"
+   }
+  ],
+  "claude/managed-agents": [
+   {
+    "id": "ft-c6e454d960df",
+    "q": "Environment"
+   },
+   {
+    "id": "ft-fcbdc4c271c8",
+    "q": "Session"
+   },
+   {
+    "id": "ft-0608c4054662",
+    "q": "Agent"
+   },
+   {
+    "id": "ft-82d50d9042de",
+    "q": "Events"
+   },
+   {
+    "id": "ft-a64c89f2592b",
+    "q": "Vault"
+   },
+   {
+    "id": "ft-417cb0e06d74",
+    "q": "Permission policy"
+   },
+   {
+    "id": "ft-dfcb43ff4ef6",
+    "q": "Outcome"
+   },
+   {
+    "id": "fi-fb6038565945",
+    "q": "What does Managed Agents host that the Messages API does not?"
+   },
+   {
+    "id": "fi-896520949368",
+    "q": "Why are agents versioned?"
+   },
+   {
+    "id": "fi-b2c90528fc10",
+    "q": "How are credentials kept away from the agent?"
+   }
+  ],
+  "claude/keeping-up": [
+   {
+    "id": "ft-2ec6b31e22b3",
+    "q": "Regression eval"
+   },
+   {
+    "id": "ft-477b6fc28134",
+    "q": "Migration guide"
+   },
+   {
+    "id": "ft-360423e9e375",
+    "q": "Deprecation schedule"
+   },
+   {
+    "id": "ft-2e7343eed561",
+    "q": "API version header"
+   },
+   {
+    "id": "ft-abe0e84f2d14",
+    "q": "Beta header"
+   },
+   {
+    "id": "ft-1635afe65416",
+    "q": "Prompt cruft"
+   },
+   {
+    "id": "fi-521a63fceb24",
+    "q": "How do you manage frequent model releases?"
+   },
+   {
+    "id": "fi-35d2c98ef209",
+    "q": "What is prompt cruft?"
+   },
+   {
+    "id": "fi-e982855b26a6",
+    "q": "Why isolate beta features?"
+   }
+  ],
+  "agentic/workflows-vs-agents": [
+   {
+    "id": "ft-0608c4054662",
+    "q": "Agent"
+   },
+   {
+    "id": "ft-899531e0f885",
+    "q": "Workflow"
+   },
+   {
+    "id": "ft-8c023bd04a15",
+    "q": "Single call"
+   },
+   {
+    "id": "ft-44ea3a99dbba",
+    "q": "Autonomy"
+   },
+   {
+    "id": "ft-951cc8863030",
+    "q": "Agentic system"
+   },
+   {
+    "id": "fi-4edc90c5ec98",
+    "q": "What is the difference between a workflow and an agent?"
+   },
+   {
+    "id": "fi-ba444dbbbd4d",
+    "q": "When is an agent justified?"
+   },
+   {
+    "id": "fi-fa0dd88c9c1d",
+    "q": "Why start with the simplest design?"
+   }
+  ],
+  "agentic/agent-loop": [
+   {
+    "id": "ft-d3124b52f9ba",
+    "q": "Parallel tool calls"
+   },
+   {
+    "id": "ft-bda3e1e379f7",
+    "q": "Stop reason"
+   },
+   {
+    "id": "ft-28b49a8fdb42",
+    "q": "Tool runner"
+   },
+   {
+    "id": "ft-d4c4ac545397",
+    "q": "tool_use block"
+   },
+   {
+    "id": "ft-3c030be1cce4",
+    "q": "tool_result block"
+   },
+   {
+    "id": "ft-c55878a76c25",
+    "q": "is_error"
+   },
+   {
+    "id": "fi-c2c1f9e78273",
+    "q": "Describe the agent loop."
+   },
+   {
+    "id": "fi-a9884011cbb6",
+    "q": "How should a failing tool be reported?"
+   },
+   {
+    "id": "fi-c2855c2d95ae",
+    "q": "What limits does every agent loop need?"
+   }
+  ],
+  "agentic/tool-design": [
+   {
+    "id": "ft-da493908188e",
+    "q": "Agent-computer interface (ACI)"
+   },
+   {
+    "id": "ft-0fbc03b4c91d",
+    "q": "Tool description"
+   },
+   {
+    "id": "ft-22bda56de26b",
+    "q": "Task-shaped tool"
+   },
+   {
+    "id": "ft-31147487c572",
+    "q": "Response shaping"
+   },
+   {
+    "id": "ft-50a177334d08",
+    "q": "Actionable error"
+   },
+   {
+    "id": "ft-5bc9a23cfd32",
+    "q": "Bash vs dedicated tool"
+   },
+   {
+    "id": "fi-5b1c34c0335e",
+    "q": "What makes a good tool for an agent?"
+   },
+   {
+    "id": "fi-f0315fedda36",
+    "q": "Why not expose every API endpoint as a tool?"
+   },
+   {
+    "id": "fi-02d303501267",
+    "q": "When should an action be a dedicated tool instead of a shell command?"
+   }
+  ],
+  "agentic/context-engineering": [
+   {
+    "id": "ft-fcd8bd1f21b3",
+    "q": "Context window"
+   },
+   {
+    "id": "ft-b348e008f11c",
+    "q": "Context rot"
+   },
+   {
+    "id": "ft-081b6696bcd5",
+    "q": "Progressive disclosure"
+   },
+   {
+    "id": "ft-a92942278296",
+    "q": "Just-in-time context"
+   },
+   {
+    "id": "ft-96a7687ea63b",
+    "q": "Sub-agent isolation"
+   },
+   {
+    "id": "ft-11cd7e38026e",
+    "q": "Structured note-taking"
+   },
+   {
+    "id": "fi-fbe2d2646273",
+    "q": "What is context engineering?"
+   },
+   {
+    "id": "fi-55191d2c0677",
+    "q": "Why can more context make answers worse?"
+   },
+   {
+    "id": "fi-c5f7e772f5ba",
+    "q": "How do agents get information just in time?"
+   }
+  ],
+  "agentic/agent-memory": [
+   {
+    "id": "ft-b32b297c204f",
+    "q": "Long-term memory"
+   },
+   {
+    "id": "ft-340b86db400c",
+    "q": "Short-term memory"
+   },
+   {
+    "id": "ft-2d498a444d96",
+    "q": "Progress file"
+   },
+   {
+    "id": "ft-b57fd936dc1e",
+    "q": "Semantic memory"
+   },
+   {
+    "id": "ft-3424799bea6d",
+    "q": "Episodic memory"
+   },
+   {
+    "id": "ft-aee9b1dbd3e8",
+    "q": "Memory hygiene"
+   },
+   {
+    "id": "fi-584d9fb22d3b",
+    "q": "Short-term versus long-term memory in agents?"
+   },
+   {
+    "id": "fi-6933321ca285",
+    "q": "What is a simple, effective long-term memory for a coding agent?"
+   },
+   {
+    "id": "fi-f4aad97d3539",
+    "q": "What are the risks of agent memory?"
+   }
+  ],
+  "agentic/chaining-routing": [
+   {
+    "id": "ft-a99beefd4481",
+    "q": "Prompt chaining"
+   },
+   {
+    "id": "ft-ecf60a07c3cc",
+    "q": "Routing"
+   },
+   {
+    "id": "ft-3c5b49277674",
+    "q": "Gate"
+   },
+   {
+    "id": "ft-ffdf39da6720",
+    "q": "Sectioning"
+   },
+   {
+    "id": "ft-382b7c63f107",
+    "q": "Voting"
+   },
+   {
+    "id": "ft-e8648c7a6325",
+    "q": "Fan-out / fan-in"
+   },
+   {
+    "id": "fi-46ecb3ce626c",
+    "q": "What is prompt chaining and when is it useful?"
+   },
+   {
+    "id": "fi-b6bff6b8fa69",
+    "q": "How does routing save money?"
+   },
+   {
+    "id": "fi-4ea3eb6c4187",
+    "q": "Sectioning versus voting?"
+   }
+  ],
+  "agentic/orchestrator-workers": [
+   {
+    "id": "ft-17479c12eb21",
+    "q": "Orchestrator"
+   },
+   {
+    "id": "ft-6fbfa3606ba3",
+    "q": "Worker / subagent"
+   },
+   {
+    "id": "ft-8ec7c73ac780",
+    "q": "Delegation brief"
+   },
+   {
+    "id": "ft-6c943beb4da7",
+    "q": "Synthesis"
+   },
+   {
+    "id": "ft-85e72dd1a1bb",
+    "q": "Context isolation"
+   },
+   {
+    "id": "fi-fa90c9aaf1a8",
+    "q": "When is the orchestrator–workers pattern a good fit?"
+   },
+   {
+    "id": "fi-26d07b8e7c24",
+    "q": "What is the main benefit of subagents?"
+   },
+   {
+    "id": "fi-6fcfaa62574a",
+    "q": "What makes delegation work?"
+   }
+  ],
+  "agentic/evaluator-optimizer": [
+   {
+    "id": "ft-a8b944f9058f",
+    "q": "LLM-as-judge"
+   },
+   {
+    "id": "ft-4468e5deabf5",
+    "q": "Generator"
+   },
+   {
+    "id": "ft-b49b3f032a47",
+    "q": "Evaluator"
+   },
+   {
+    "id": "ft-56230a917786",
+    "q": "Rubric"
+   },
+   {
+    "id": "ft-7548325c117e",
+    "q": "Iteration limit"
+   },
+   {
+    "id": "ft-1df3c869a4a3",
+    "q": "Ground truth check"
+   },
+   {
+    "id": "fi-988d51cc2e7e",
+    "q": "When does the evaluator–optimizer pattern help?"
+   },
+   {
+    "id": "fi-c55902e27e0c",
+    "q": "Why prefer deterministic evaluators?"
+   },
+   {
+    "id": "fi-c0aeddfcfe4a",
+    "q": "How do you keep a revise loop safe?"
+   }
+  ],
+  "agentic/human-in-the-loop": [
+   {
+    "id": "ft-383ec12d499f",
+    "q": "Approval gate"
+   },
+   {
+    "id": "ft-001979884af0",
+    "q": "Reversibility"
+   },
+   {
+    "id": "ft-4a1db796fe7f",
+    "q": "Confirmation payload"
+   },
+   {
+    "id": "ft-24aaa8e99ecd",
+    "q": "Escalation"
+   },
+   {
+    "id": "ft-d0f6ec493dca",
+    "q": "Approval fatigue"
+   },
+   {
+    "id": "ft-3208af09ef72",
+    "q": "Durable pause"
+   },
+   {
+    "id": "fi-9f83cc2821dc",
+    "q": "Which agent actions need human approval?"
+   },
+   {
+    "id": "fi-de4ded659f43",
+    "q": "Why enforce approvals in code rather than the prompt?"
+   },
+   {
+    "id": "fi-62955875b265",
+    "q": "What makes an approval request good?"
+   }
+  ],
+  "agentic/multi-agent": [
+   {
+    "id": "ft-f874ccffbe31",
+    "q": "Multi-agent system"
+   },
+   {
+    "id": "ft-c242f8bba12e",
+    "q": "Coordination"
+   },
+   {
+    "id": "ft-ac9076f3cfc2",
+    "q": "Shared artifact"
+   },
+   {
+    "id": "ft-ae530b2a4124",
+    "q": "Token multiplier"
+   },
+   {
+    "id": "ft-629c10ce7b59",
+    "q": "Tightly coupled task"
+   },
+   {
+    "id": "ft-6bf0fed918df",
+    "q": "Breadth-first task"
+   },
+   {
+    "id": "fi-749aa4814226",
+    "q": "When do multi-agent systems outperform a single agent?"
+   },
+   {
+    "id": "fi-4dc83712170b",
+    "q": "What are their main costs?"
+   },
+   {
+    "id": "fi-fd6d863da33e",
+    "q": "How should agents coordinate?"
+   }
+  ],
+  "agentic/agentic-coding-loop": [
+   {
+    "id": "ft-bd7270c6b9f6",
+    "q": "Plan mode"
+   },
+   {
+    "id": "ft-d80552a91097",
+    "q": "Explore phase"
+   },
+   {
+    "id": "ft-bed97175b06e",
+    "q": "Plan"
+   },
+   {
+    "id": "ft-3c090bce048a",
+    "q": "Small step"
+   },
+   {
+    "id": "ft-65279e1ecf00",
+    "q": "Verification"
+   },
+   {
+    "id": "ft-4d49557164ff",
+    "q": "Course correction"
+   },
+   {
+    "id": "fi-6ec6695912d7",
+    "q": "How do you get reliable results from a coding agent?"
+   },
+   {
+    "id": "fi-271796f658e4",
+    "q": "Why separate planning from coding?"
+   },
+   {
+    "id": "fi-2cc9fc826384",
+    "q": "What should happen after each step?"
+   }
+  ],
+  "agentic/task-specs": [
+   {
+    "id": "ft-9f454fd4e87e",
+    "q": "Constraint"
+   },
+   {
+    "id": "ft-2bd90c7eb9d8",
+    "q": "Acceptance test"
+   },
+   {
+    "id": "ft-db9a022b7562",
+    "q": "Goal"
+   },
+   {
+    "id": "ft-53db119fc9d8",
+    "q": "Definition of done"
+   },
+   {
+    "id": "ft-078772725d00",
+    "q": "Spec"
+   },
+   {
+    "id": "ft-0d94ef3582e6",
+    "q": "Ambiguity budget"
+   },
+   {
+    "id": "fi-cbe0fe82a2b1",
+    "q": "What should a task for a coding agent include?"
+   },
+   {
+    "id": "fi-9322e627bfbf",
+    "q": "Why explain the reason behind a rule?"
+   },
+   {
+    "id": "fi-439fd60d5a64",
+    "q": "When is a written spec worth it?"
+   }
+  ],
+  "agentic/tests-as-feedback": [
+   {
+    "id": "ft-bd9c2c4d2328",
+    "q": "Feedback signal"
+   },
+   {
+    "id": "ft-f49324485546",
+    "q": "Test-first for agents"
+   },
+   {
+    "id": "ft-351e310c7a21",
+    "q": "Reproduction script"
+   },
+   {
+    "id": "ft-2d558dc04d94",
+    "q": "Fast inner loop"
+   },
+   {
+    "id": "ft-1b128d90ed87",
+    "q": "Reward hacking"
+   },
+   {
+    "id": "fi-e25b3540a950",
+    "q": "Why do tests matter even more with coding agents?"
+   },
+   {
+    "id": "fi-f12d130c3ac5",
+    "q": "How do you stop an agent gaming the tests?"
+   },
+   {
+    "id": "fi-70064383d8b9",
+    "q": "What do you do on a legacy codebase without tests?"
+   }
+  ],
+  "agentic/parallel-agents": [
+   {
+    "id": "ft-5788cb3006dd",
+    "q": "Git worktree"
+   },
+   {
+    "id": "ft-4ee64af0b222",
+    "q": "Isolation"
+   },
+   {
+    "id": "ft-bac0e343ae5a",
+    "q": "Fan-out session"
+   },
+   {
+    "id": "ft-cd79e6963e0f",
+    "q": "Merge conflict"
+   },
+   {
+    "id": "ft-7c61b7955a17",
+    "q": "Review bandwidth"
+   },
+   {
+    "id": "fi-f40ce1e3a692",
+    "q": "How do you run several coding agents on one repository safely?"
+   },
+   {
+    "id": "fi-490222a2a574",
+    "q": "What limits how many parallel agents are useful?"
+   },
+   {
+    "id": "fi-70cd4b503801",
+    "q": "Why try two approaches in parallel?"
+   }
+  ],
+  "agentic/reviewing-agent-code": [
+   {
+    "id": "ft-f0fff6b2ac3f",
+    "q": "Plausible code"
+   },
+   {
+    "id": "ft-837509f9eb85",
+    "q": "Test tampering"
+   },
+   {
+    "id": "ft-a283d118e60d",
+    "q": "Sprawl"
+   },
+   {
+    "id": "ft-d2e0daaafa79",
+    "q": "Reviewer agent"
+   },
+   {
+    "id": "ft-2b20ac560868",
+    "q": "Provenance"
+   },
+   {
+    "id": "fi-5b8b1b1a1631",
+    "q": "What do you look for first in an agent-written PR?"
+   },
+   {
+    "id": "fi-851d03ef7a86",
+    "q": "How is reviewing agent code different from reviewing a person's?"
+   },
+   {
+    "id": "fi-6bcf7b97f1f7",
+    "q": "How do you scale review with agents writing more code?"
+   }
+  ],
+  "agentic/long-running-agents": [
+   {
+    "id": "ft-40f15029cb3d",
+    "q": "Drift"
+   },
+   {
+    "id": "ft-2d498a444d96",
+    "q": "Progress file"
+   },
+   {
+    "id": "ft-81e4a5523e4e",
+    "q": "Budget"
+   },
+   {
+    "id": "ft-12429444cf57",
+    "q": "Task budget"
+   },
+   {
+    "id": "ft-5c528ebc85c1",
+    "q": "Checkpoint"
+   },
+   {
+    "id": "ft-a0339d323ede",
+    "q": "Initializer session"
+   },
+   {
+    "id": "fi-627a016edcb3",
+    "q": "How do you make an agent run safely for hours?"
+   },
+   {
+    "id": "fi-8fa0dae6428c",
+    "q": "How does a fresh session continue a long task?"
+   },
+   {
+    "id": "fi-424caf1bb86e",
+    "q": "Hard limit versus task budget?"
+   }
+  ],
+  "agentic/agent-evals": [
+   {
+    "id": "ft-fc1295866eaa",
+    "q": "Task suite"
+   },
+   {
+    "id": "ft-26c23061a2aa",
+    "q": "Outcome grading"
+   },
+   {
+    "id": "ft-f14f15b304f7",
+    "q": "Trajectory"
+   },
+   {
+    "id": "ft-9e82be87e705",
+    "q": "Pass@k"
+   },
+   {
+    "id": "ft-0a4ca4ce7e49",
+    "q": "Harness"
+   },
+   {
+    "id": "ft-5363b1c5b442",
+    "q": "Regression set"
+   },
+   {
+    "id": "fi-cb7110dc4db5",
+    "q": "How is evaluating an agent different from evaluating one LLM call?"
+   },
+   {
+    "id": "fi-ced84a7fba85",
+    "q": "What do you measure besides success?"
+   },
+   {
+    "id": "fi-e87cde34e3fd",
+    "q": "Where do good eval tasks come from?"
+   }
+  ],
+  "agentic/agent-observability": [
+   {
+    "id": "ft-87a14c0a370a",
+    "q": "GenAI semantic conventions"
+   },
+   {
+    "id": "ft-70ab558a298b",
+    "q": "Trace per run"
+   },
+   {
+    "id": "ft-559ed2b8c08b",
+    "q": "LLM span"
+   },
+   {
+    "id": "ft-3ed3b50077bd",
+    "q": "Tool span"
+   },
+   {
+    "id": "ft-ed12c1881239",
+    "q": "Transcript"
+   },
+   {
+    "id": "ft-67b629cbbcae",
+    "q": "Cost attribution"
+   },
+   {
+    "id": "fi-70bba9d2b418",
+    "q": "How do you trace an agent run?"
+   },
+   {
+    "id": "fi-a8546ab5c4eb",
+    "q": "Which metrics matter for agents?"
+   },
+   {
+    "id": "fi-4cac9f85fa76",
+    "q": "What is sensitive about agent transcripts?"
+   }
+  ],
+  "agentic/agent-security": [
+   {
+    "id": "ft-01908681adcb",
+    "q": "Blast radius"
+   },
+   {
+    "id": "ft-1c3de8a93287",
+    "q": "Prompt injection"
+   },
+   {
+    "id": "ft-f1f7a7dc973a",
+    "q": "Indirect injection"
+   },
+   {
+    "id": "ft-b724499c058f",
+    "q": "Lethal trifecta"
+   },
+   {
+    "id": "ft-9ed037b84943",
+    "q": "Sandbox"
+   },
+   {
+    "id": "ft-d784a6d55c1e",
+    "q": "Egress control"
+   },
+   {
+    "id": "fi-ba469bc5b608",
+    "q": "What is indirect prompt injection?"
+   },
+   {
+    "id": "fi-08fe6877ad8d",
+    "q": "What is the lethal trifecta?"
+   },
+   {
+    "id": "fi-8304c8b2df29",
+    "q": "What is the main defence against prompt injection?"
+   }
+  ],
+  "agentic/agent-identity": [
+   {
+    "id": "ft-aacd3103f3f1",
+    "q": "Scope"
+   },
+   {
+    "id": "ft-307064d15aea",
+    "q": "Delegated access"
+   },
+   {
+    "id": "ft-da6c240f21e5",
+    "q": "Short-lived credential"
+   },
+   {
+    "id": "ft-7b01f7aac222",
+    "q": "Vault / credential injection"
+   },
+   {
+    "id": "ft-248018f6fe3e",
+    "q": "Agent identity"
+   },
+   {
+    "id": "ft-623a8ddd4713",
+    "q": "Audit trail"
+   },
+   {
+    "id": "fi-0aacbf45b21f",
+    "q": "Which identity should an agent use?"
+   },
+   {
+    "id": "fi-082a8f0fe9f8",
+    "q": "Why should the agent never see raw secrets?"
+   },
+   {
+    "id": "fi-9a1f0c766710",
+    "q": "Where is authorisation enforced in an agent system?"
+   }
+  ],
+  "agentic/agent-cost": [
+   {
+    "id": "ft-22a6df8635f1",
+    "q": "Cost per completed task"
+   },
+   {
+    "id": "ft-80b79eb81c00",
+    "q": "Input-dominated cost"
+   },
+   {
+    "id": "ft-6a27a149b3ed",
+    "q": "Cache hit rate"
+   },
+   {
+    "id": "ft-c9b0814c6e85",
+    "q": "Model cascade"
+   },
+   {
+    "id": "ft-46236cf956f6",
+    "q": "Fast mode / priority"
+   },
+   {
+    "id": "ft-4620a749ca2d",
+    "q": "Turn count"
+   },
+   {
+    "id": "fi-6dd2767f7444",
+    "q": "What dominates the cost of an agent run?"
+   },
+   {
+    "id": "fi-969c3fa2e1ce",
+    "q": "In what order would you reduce agent cost?"
+   },
+   {
+    "id": "fi-3e56a4d489a0",
+    "q": "Why measure cost per completed task?"
+   }
+  ],
+  "agentic/failure-modes": [
+   {
+    "id": "ft-229bb79888f3",
+    "q": "Goal misread"
+   },
+   {
+    "id": "ft-7d016d3423be",
+    "q": "Hallucinated interface"
+   },
+   {
+    "id": "ft-4df814679f7d",
+    "q": "Doom loop"
+   },
+   {
+    "id": "ft-cdbb7c0eb731",
+    "q": "Premature victory"
+   },
+   {
+    "id": "ft-140d5484b9f0",
+    "q": "Overreach"
+   },
+   {
+    "id": "ft-7e440ae8a2cc",
+    "q": "Context loss"
+   },
+   {
+    "id": "ft-d11db3011218",
+    "q": "Error analysis"
+   },
+   {
+    "id": "fi-daae9b8238a4",
+    "q": "Name common reasons agents fail."
+   },
+   {
+    "id": "fi-646792e08f5e",
+    "q": "How do you improve an agent systematically?"
+   },
+   {
+    "id": "fi-ace8fb9b4099",
+    "q": "Why are most remaining failures engineering problems?"
    }
   ],
   "sd/sd-approach": [

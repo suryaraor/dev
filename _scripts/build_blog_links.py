@@ -49,6 +49,7 @@ def tag_posts():
 def parse_post(path):
     page = get(BLOG + path)
     title = text(re.search(r'<h1 class="post-title">(.*?)</h1>', page, re.S).group(1))
+    part = re.match(r".*?, Part (\d+):", title)
     links = CONCEPT_LINK.findall(page)
     if not links:
         return None
@@ -77,6 +78,7 @@ def parse_post(path):
         "glance": next((BLOG + path + "#" + i for i in re.findall(r'id="([^"]*' + GLANCE + ')"', page)), None),
         "sections": sections,
         "kid": kid,
+        "series_part": int(part.group(1)) if part else None,
     }
 
 
@@ -84,12 +86,17 @@ def main():
     courses, concepts = {}, {}
     for path in tag_posts():
         post = parse_post(path)
-        if not post or post["course"] in courses:
+        if not post:
             continue
         c = post["course"]
-        courses[c] = {"title": post["title"], "url": post["url"], "date": "-".join(post["date"]),
-                      "glance": post["glance"]}
+        entry = {"title": post["title"], "url": post["url"], "date": "-".join(post["date"]), "glance": post["glance"]}
+        if c not in courses or (post.get("series_part") and post["series_part"] < courses[c].get("_part", 10**6)):
+            courses[c] = dict(entry, _part=post.get("series_part") or 10**6)   # a series' track link is its Part 1
+        elif not post.get("series_part"):
+            continue                                                            # one post per track: the first one listed
         for slug in sorted(set(post["sections"]) | set(post["kid"])):
+            if f"{c}/{slug}" in concepts:
+                continue
             sec = post["sections"].get(slug)
             entry = {"url": post["url"] + "#" + sec[0] if sec else post["glance"] or post["url"],
                      "label": sec[1] if sec else "The ideas at a glance"}
@@ -97,6 +104,8 @@ def main():
                 entry["kid"] = post["kid"][slug]
             concepts[f"{c}/{slug}"] = entry
         print(f"{c:5} {len(post['sections']):3} sections  {len(post['kid']):3} glance rows  {post['title']}")
+    for v in courses.values():
+        v.pop("_part", None)
     data = {"tag_url": f"{BLOG}/tags/#{TAG}", "courses": dict(sorted(courses.items())),
             "concepts": dict(sorted(concepts.items()))}
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

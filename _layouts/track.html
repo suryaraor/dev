@@ -32,7 +32,7 @@ layout: default
     <p class="muted small">Key terms and interview questions from every concept page. Each concept page lists its own cards.</p>{% endif %}
     {% assign mgc = site.data.magazine.courses[page.slug] %}{% if mgc %}<h3 class="with-ico">{% include icon.html name="magazine" px=18 %}Magazine</h3>
     <p><a class="fc-course" data-sa href="{{ mgc.url }}" target="_blank" rel="noopener">Read {{ mgc.label }} →</a></p>
-    <p class="muted small">One page per key concept, in the {{ site.data.magazine.series }} magazine series.</p>{% endif %}
+    <p class="muted small">One page per key concept, in the {{ mgc.series | default: site.data.magazine.series }} magazine series.</p>{% endif %}
   </aside>
   <article class="notes">
     {% assign concepts = site.concepts | where: "track", page.slug | sort: "n" %}

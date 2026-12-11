@@ -29,7 +29,7 @@ layout: default
     </aside>{% endif %}
     {% assign mg = site.data.magazine.concepts[fc_key] %}{% assign bl = site.data.blog.concepts[fc_key] %}{% if mg or bl %}<div class="reads">
     {% if bl %}<a class="source blog" data-sa href="{{ bl.url }}" target="_blank" rel="noopener" title="{{ bl.label | escape }}">{% include icon.html name="blog" px=22 %}<span data-sa-slot><small>Blog story · {{ bl.label }}</small>{% if bl.kid %}“{{ bl.kid }}”{% else %}Read the story{% endif %} →</span></a>{% endif %}
-    {% if mg %}<a class="source" data-sa href="{{ mg.url }}" target="_blank" rel="noopener">{% include icon.html name="magazine" px=22 %}<span data-sa-slot><small>{{ site.data.magazine.series }} magazine · one page on this</small>{{ mg.label }} →</span></a>{% endif %}</div>{% endif %}
+    {% if mg %}<a class="source" data-sa href="{{ mg.url }}" target="_blank" rel="noopener">{% include icon.html name="magazine" px=22 %}<span data-sa-slot><small>{{ mg.series | default: site.data.magazine.series }} magazine · one page on this</small>{{ mg.label }} →</span></a>{% endif %}</div>{% endif %}
     {{ content }}
   </article>
 </main>

@@ -1,6 +1,226 @@
 {
  "series": "STACK/TRACE",
  "concepts": {
+  "claude/claude-models": {
+   "label": "AGENT/LOOP Issue 01, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F01%20Claude%20Foundations.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "claude/messages-api": {
+   "label": "AGENT/LOOP Issue 01, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F01%20Claude%20Foundations.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "claude/thinking-effort": {
+   "label": "AGENT/LOOP Issue 01, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F01%20Claude%20Foundations.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "claude/prompt-caching": {
+   "label": "AGENT/LOOP Issue 01, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F01%20Claude%20Foundations.pdf&p=6",
+   "series": "AGENT/LOOP"
+  },
+  "claude/long-context-files": {
+   "label": "AGENT/LOOP Issue 01, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F01%20Claude%20Foundations.pdf&p=7",
+   "series": "AGENT/LOOP"
+  },
+  "claude/structured-outputs": {
+   "label": "AGENT/LOOP Issue 02, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "claude/server-tools": {
+   "label": "AGENT/LOOP Issue 02, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "claude/tool-search": {
+   "label": "AGENT/LOOP Issue 02, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "claude/compaction": {
+   "label": "AGENT/LOOP Issue 02, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=6",
+   "series": "AGENT/LOOP"
+  },
+  "claude/memory-tool": {
+   "label": "AGENT/LOOP Issue 02, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=7",
+   "series": "AGENT/LOOP"
+  },
+  "claude/agent-skills": {
+   "label": "AGENT/LOOP Issue 02, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=8",
+   "series": "AGENT/LOOP"
+  },
+  "claude/mcp-claude": {
+   "label": "AGENT/LOOP Issue 02, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=9",
+   "series": "AGENT/LOOP"
+  },
+  "claude/batches": {
+   "label": "AGENT/LOOP Issue 02, p. 10",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F02%20Claude%20API%20for%20Agents.pdf&p=10",
+   "series": "AGENT/LOOP"
+  },
+  "claude/claude-code": {
+   "label": "AGENT/LOOP Issue 03, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F03%20Claude%20Code.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "claude/claude-md": {
+   "label": "AGENT/LOOP Issue 03, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F03%20Claude%20Code.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "claude/claude-code-permissions": {
+   "label": "AGENT/LOOP Issue 03, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F03%20Claude%20Code.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "claude/claude-code-hooks": {
+   "label": "AGENT/LOOP Issue 03, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F03%20Claude%20Code.pdf&p=6",
+   "series": "AGENT/LOOP"
+  },
+  "claude/claude-code-extend": {
+   "label": "AGENT/LOOP Issue 03, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F03%20Claude%20Code.pdf&p=7",
+   "series": "AGENT/LOOP"
+  },
+  "claude/claude-code-ci": {
+   "label": "AGENT/LOOP Issue 03, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F03%20Claude%20Code.pdf&p=8",
+   "series": "AGENT/LOOP"
+  },
+  "claude/agent-sdk": {
+   "label": "AGENT/LOOP Issue 04, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F04%20Running%20Claude%20Agents.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "claude/managed-agents": {
+   "label": "AGENT/LOOP Issue 04, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F04%20Running%20Claude%20Agents.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "claude/keeping-up": {
+   "label": "AGENT/LOOP Issue 04, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F04%20Running%20Claude%20Agents.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/workflows-vs-agents": {
+   "label": "AGENT/LOOP Issue 05, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F05%20Agent%20Core.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agent-loop": {
+   "label": "AGENT/LOOP Issue 05, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F05%20Agent%20Core.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/tool-design": {
+   "label": "AGENT/LOOP Issue 05, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F05%20Agent%20Core.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/context-engineering": {
+   "label": "AGENT/LOOP Issue 05, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F05%20Agent%20Core.pdf&p=6",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agent-memory": {
+   "label": "AGENT/LOOP Issue 05, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F05%20Agent%20Core.pdf&p=7",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/chaining-routing": {
+   "label": "AGENT/LOOP Issue 06, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F06%20Agentic%20Patterns.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/orchestrator-workers": {
+   "label": "AGENT/LOOP Issue 06, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F06%20Agentic%20Patterns.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/evaluator-optimizer": {
+   "label": "AGENT/LOOP Issue 06, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F06%20Agentic%20Patterns.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/human-in-the-loop": {
+   "label": "AGENT/LOOP Issue 06, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F06%20Agentic%20Patterns.pdf&p=6",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/multi-agent": {
+   "label": "AGENT/LOOP Issue 06, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F06%20Agentic%20Patterns.pdf&p=7",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agentic-coding-loop": {
+   "label": "AGENT/LOOP Issue 07, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F07%20Shipping%20with%20Agents.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/task-specs": {
+   "label": "AGENT/LOOP Issue 07, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F07%20Shipping%20with%20Agents.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/tests-as-feedback": {
+   "label": "AGENT/LOOP Issue 07, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F07%20Shipping%20with%20Agents.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/parallel-agents": {
+   "label": "AGENT/LOOP Issue 07, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F07%20Shipping%20with%20Agents.pdf&p=6",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/reviewing-agent-code": {
+   "label": "AGENT/LOOP Issue 07, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F07%20Shipping%20with%20Agents.pdf&p=7",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/long-running-agents": {
+   "label": "AGENT/LOOP Issue 08, p. 3",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F08%20Agents%20in%20Production.pdf&p=3",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agent-evals": {
+   "label": "AGENT/LOOP Issue 08, p. 4",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F08%20Agents%20in%20Production.pdf&p=4",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agent-observability": {
+   "label": "AGENT/LOOP Issue 08, p. 5",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F08%20Agents%20in%20Production.pdf&p=5",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agent-security": {
+   "label": "AGENT/LOOP Issue 08, p. 6",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F08%20Agents%20in%20Production.pdf&p=6",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agent-identity": {
+   "label": "AGENT/LOOP Issue 08, p. 7",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F08%20Agents%20in%20Production.pdf&p=7",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/agent-cost": {
+   "label": "AGENT/LOOP Issue 08, p. 8",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F08%20Agents%20in%20Production.pdf&p=8",
+   "series": "AGENT/LOOP"
+  },
+  "agentic/failure-modes": {
+   "label": "AGENT/LOOP Issue 08, p. 9",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F08%20Agents%20in%20Production.pdf&p=9",
+   "series": "AGENT/LOOP"
+  },
   "boot/ioc-di": {
    "label": "STACK/TRACE Issue 01, p. 3",
    "url": "https://suryarao.in/magazine/#read=data%2Fdev%2F01%20Spring%20Boot.pdf&p=3"
@@ -1283,6 +1503,18 @@
   }
  },
  "courses": {
+  "claude": {
+   "issue": 1,
+   "label": "AGENT/LOOP Issue 01",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F01%20Claude%20Foundations.pdf",
+   "series": "AGENT/LOOP"
+  },
+  "agentic": {
+   "issue": 5,
+   "label": "AGENT/LOOP Issue 05",
+   "url": "https://suryarao.in/magazine/#read=data%2Fagentic%2F05%20Agent%20Core.pdf",
+   "series": "AGENT/LOOP"
+  },
   "boot": {
    "issue": 1,
    "label": "STACK/TRACE Issue 01",
