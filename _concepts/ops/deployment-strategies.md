@@ -34,7 +34,7 @@ A **rolling update** (Kubernetes' default) replaces pods a few at a time; cheap 
 
 **The bigger picture.** Blue-green and canary come from large web companies' practice of reducing release risk; progressive delivery tools automate them on Kubernetes and service meshes. The key enabler is backward compatibility: during any non-instant switch, two versions run together.
 
-**In this track.** Strategies rely on [probes]({{ site.baseurl }}/ops/probes/), traffic control from [networking]({{ site.baseurl }}/ops/k8s-networking/) or a [service mesh]({{ site.baseurl }}/micro/service-mesh/), [GitOps]({{ site.baseurl }}/ops/gitops/) to apply changes, [feature flags]({{ site.baseurl }}/ops/feature-flags/) and [backward-compatible migrations]({{ site.baseurl }}/ops/zero-downtime-migrations/). Metrics for canary analysis come from the observability track.
+**In this track.** Strategies rely on [probes]({{ site.baseurl }}/ops/probes/), traffic control from [networking]({{ site.baseurl }}/ops/k8s-networking/) or a [service mesh]({{ site.baseurl }}/micro/service-mesh/), [GitOps]({{ site.baseurl }}/ops/gitops/) to apply changes, [feature flags]({{ site.baseurl }}/ops/feature-flags/) and [backward-compatible migrations]({{ site.baseurl }}/ops/zero-downtime-migrations/). Metrics for canary analysis follow [RED metrics]({{ site.baseurl }}/obs/metric-design/) and [SLOs]({{ site.baseurl }}/obs/slos/).
 
 **Where it shows up.** Release processes, Argo Rollouts configs, incident reviews ("we rolled out to 100% at once"), and Friday deployment debates.
 

@@ -34,7 +34,7 @@ Tools like **Gatling** (Java/Scala/Kotlin DSL) and **k6** (JavaScript) simulate 
 
 **The bigger picture.** Performance testing evolved from expensive specialised tools (LoadRunner) to code-based, version-controlled scripts in CI (Gatling, k6, Locust). Microbenchmarks (JMH) are a different tool for code-level performance; load tests measure the system.
 
-**In this track.** Results are read with metrics and traces from the observability track; bottlenecks usually show in [connection pools]({{ site.baseurl }}/db/connection-pooling/), [query plans]({{ site.baseurl }}/db/query-plans/), [thread pools]({{ site.baseurl }}/conc/pool-sizing/) or [GC]({{ site.baseurl }}/jvm/gc-tuning/). Code-level measurement is [benchmarking]({{ site.baseurl }}/jvm/benchmarking/).
+**In this track.** Results are read with [metrics]({{ site.baseurl }}/obs/metric-design/) and [traces]({{ site.baseurl }}/obs/distributed-tracing/); bottlenecks usually show in [connection pools]({{ site.baseurl }}/db/connection-pooling/), [query plans]({{ site.baseurl }}/db/query-plans/), [thread pools]({{ site.baseurl }}/conc/pool-sizing/) or [GC]({{ site.baseurl }}/jvm/gc-tuning/). Code-level measurement is [benchmarking]({{ site.baseurl }}/jvm/benchmarking/).
 
 **Where it shows up.** Pre-launch readiness, capacity planning, performance regression checks in pipelines, and validating autoscaling.
 

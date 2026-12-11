@@ -33,7 +33,7 @@ Practical techniques: run fast unit tests first for quick feedback, integration 
 
 **The bigger picture.** Continuous integration (merging small changes frequently with automated tests) is a core DevOps practice; DORA research links fast feedback and trunk-based development with better delivery performance. Build tools offer test acceleration (Gradle's build cache and test distribution, Develocity's predictive test selection).
 
-**In this track.** Pipelines run the [test strategy]({{ site.baseurl }}/test/test-strategy/) layers, need Docker for [Testcontainers]({{ site.baseurl }}/test/testcontainers/), report [coverage]({{ site.baseurl }}/test/coverage-mutation/), and must eliminate [flaky tests]({{ site.baseurl }}/test/flaky-tests/). Deployment pipelines are covered in the ops track.
+**In this track.** Pipelines run the [test strategy]({{ site.baseurl }}/test/test-strategy/) layers, need Docker for [Testcontainers]({{ site.baseurl }}/test/testcontainers/), report [coverage]({{ site.baseurl }}/test/coverage-mutation/), and must eliminate [flaky tests]({{ site.baseurl }}/test/flaky-tests/). Deployment pipelines are covered in [CI/CD pipelines]({{ site.baseurl }}/ops/ci-pipelines/).
 
 **Where it shows up.** GitHub Actions or GitLab CI files, pull request checks, build time dashboards, and "who broke main?" messages.
 

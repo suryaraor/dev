@@ -33,7 +33,7 @@ Either way, three details make or break it: requests to client-side routes like 
 
 **The bigger picture.** Packaging the SPA in the Spring Boot jar is popular for internal and smaller apps; separate deployment behind a CDN suits public, high-traffic apps and independent team release cycles. Platforms like Netlify and Vercel automate the CDN route; a gateway or ingress handles path routing in Kubernetes.
 
-**In this track.** It ships the [Vite]({{ site.baseurl }}/web/vite/) build, depends on [Vue Router's]({{ site.baseurl }}/web/vue-router/) history fallback, applies [HTTP caching]({{ site.baseurl }}/api/http-caching/) and [security headers]({{ site.baseurl }}/sec/security-headers/), and keeps [auth cookies and CSRF]({{ site.baseurl }}/web/auth-in-spa/) simple by staying same-origin. Containers and pipelines are in the ops track.
+**In this track.** It ships the [Vite]({{ site.baseurl }}/web/vite/) build, depends on [Vue Router's]({{ site.baseurl }}/web/vue-router/) history fallback, applies [HTTP caching]({{ site.baseurl }}/api/http-caching/) and [security headers]({{ site.baseurl }}/sec/security-headers/), and keeps [auth cookies and CSRF]({{ site.baseurl }}/web/auth-in-spa/) simple by staying same-origin. Containers and pipelines are in [building images]({{ site.baseurl }}/ops/dockerfile-java/) and [CI/CD pipelines]({{ site.baseurl }}/ops/ci-pipelines/).
 
 **Where it shows up.** `pom.xml` frontend build steps, `WebMvcConfigurer` resource handlers, nginx or ingress configs, CDN cache invalidation, and "users see the old version" tickets.
 

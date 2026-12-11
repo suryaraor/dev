@@ -33,7 +33,7 @@ The abstraction is thin by design: every Kafka client property is still reachabl
 
 **The bigger picture.** Spring Kafka is the standard way to use Kafka from Spring applications; Spring Cloud Stream adds a binder abstraction over Kafka and RabbitMQ; Kafka Streams has its own Spring integration. Spring Boot 3 integrates Micrometer observations for tracing through Kafka.
 
-**In this track.** It implements [producer]({{ site.baseurl }}/kafka/producers/) and [consumer]({{ site.baseurl }}/kafka/consumers/) settings, [error handling]({{ site.baseurl }}/kafka/error-handling/) and [transactions]({{ site.baseurl }}/kafka/exactly-once/). Testing follows [testing slices]({{ site.baseurl }}/boot/testing-slices/); tracing across Kafka is part of the observability track.
+**In this track.** It implements [producer]({{ site.baseurl }}/kafka/producers/) and [consumer]({{ site.baseurl }}/kafka/consumers/) settings, [error handling]({{ site.baseurl }}/kafka/error-handling/) and [transactions]({{ site.baseurl }}/kafka/exactly-once/). Testing follows [testing slices]({{ site.baseurl }}/boot/testing-slices/); tracing across Kafka is covered in [context propagation]({{ site.baseurl }}/obs/context-propagation/).
 
 **Where it shows up.** Every Spring Boot service using Kafka, `application.yml` Kafka sections, and integration tests with a containerised broker.
 

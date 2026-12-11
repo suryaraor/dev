@@ -33,7 +33,7 @@ Picking the right type often turns an index that's too big or useless into one t
 
 **The bigger picture.** PostgreSQL's extensible index framework is one reason it can replace specialised systems for many use cases: full-text search, geospatial (PostGIS), JSON documents and vector search (pgvector's HNSW and IVFFlat indexes). Other databases have some equivalents, but PostgreSQL's range is unusual.
 
-**In this track.** These extend [B-tree indexes]({{ site.baseurl }}/db/indexes/); their use is visible in [query plans]({{ site.baseurl }}/db/query-plans/). GIN supports [JSONB features]({{ site.baseurl }}/db/postgres-features/); BRIN pairs well with [partitioning]({{ site.baseurl }}/db/partitioning/). Vector indexes return in the AI track.
+**In this track.** These extend [B-tree indexes]({{ site.baseurl }}/db/indexes/); their use is visible in [query plans]({{ site.baseurl }}/db/query-plans/). GIN supports [JSONB features]({{ site.baseurl }}/db/postgres-features/); BRIN pairs well with [partitioning]({{ site.baseurl }}/db/partitioning/). Vector indexes return in the AI track's [vector stores]({{ site.baseurl }}/ai/vector-stores/) page.
 
 **Where it shows up.** Status-filtered work queues, search boxes, JSONB attribute filters, event and log tables with billions of rows, and soft-deleted rows excluded from uniqueness.
 

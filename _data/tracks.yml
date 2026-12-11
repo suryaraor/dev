@@ -113,7 +113,7 @@
   about: Structured logging, metrics with Micrometer, distributed tracing with OpenTelemetry, SLOs and alerting.
   topics: [Logging, Micrometer, OpenTelemetry, Tracing, SLOs]
 - slug: ai
-  status: planned
+  status: live
   title: AI for Java Developers
   short: AI for Java
   area: AI
