@@ -1,6 +1,12 @@
 {
  "tag_url": "https://blog.suryarao.in/tags/#full-stack",
  "courses": {
+  "agentic": {
+   "title": "Agentic Development, Part 1: Inside the Loop",
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-1-inside-the-loop/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/agentic-development-1-inside-the-loop/#the-5-ideas-at-a-glance"
+  },
   "ai": {
    "title": "AI for Java Developers",
    "url": "https://blog.suryarao.in/2026/12/07/ai-for-java-developers/",
@@ -18,6 +24,12 @@
    "url": "https://blog.suryarao.in/2026/10/12/spring-boot-and-the-spring-container/",
    "date": "2026-10-12",
    "glance": "https://blog.suryarao.in/2026/10/12/spring-boot-and-the-spring-container/#the-20-ideas-at-a-glance"
+  },
+  "claude": {
+   "title": "Building with Claude, Part 1: The Foundations",
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-1-foundations/",
+   "date": "2026-12-11",
+   "glance": "https://blog.suryarao.in/2026/12/11/building-with-claude-1-foundations/#the-5-ideas-at-a-glance"
   },
   "conc": {
    "title": "Concurrency & Virtual Threads",
@@ -99,6 +111,116 @@
   }
  },
  "concepts": {
+  "agentic/agent-cost": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-4-agents-in-production/#cost-and-latency-engineering",
+   "label": "Cost and latency engineering",
+   "kid": "Cache, trim, tune effort, measure per completed task"
+  },
+  "agentic/agent-evals": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-4-agents-in-production/#evaluating-agents",
+   "label": "Evaluating agents",
+   "kid": "Real tasks, graded end states, several runs each"
+  },
+  "agentic/agent-identity": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-4-agents-in-production/#credentials-identity-and-least-privilege",
+   "label": "Credentials, identity and least privilege",
+   "kid": "Act as the user, scoped and short-lived, secrets out of reach"
+  },
+  "agentic/agent-loop": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-1-inside-the-loop/#tools-in-results-back",
+   "label": "Tools in, results back",
+   "kid": "Run requested tools until done, within hard limits"
+  },
+  "agentic/agent-memory": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-1-inside-the-loop/#memory-patterns-for-agents",
+   "label": "Memory patterns for agents",
+   "kid": "Plain, scoped notes the agent rereads next time"
+  },
+  "agentic/agent-observability": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-4-agents-in-production/#tracing-logs-and-cost",
+   "label": "Tracing, logs and cost",
+   "kid": "One trace per run, a span per call, cost attached"
+  },
+  "agentic/agent-security": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-4-agents-in-production/#agent-security-and-the-lethal-trifecta",
+   "label": "Agent security and the lethal trifecta",
+   "kid": "Never private data, untrusted text and an outbound channel unguarded"
+  },
+  "agentic/agentic-coding-loop": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-3-shipping-software-with-agents/#the-agentic-coding-loop-explore-plan-code-verify",
+   "label": "The agentic coding loop: explore, plan, code, verify",
+   "kid": "Read, agree a plan, small steps, prove each one"
+  },
+  "agentic/chaining-routing": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-2-patterns-that-hold/#chaining-routing-and-parallel-calls",
+   "label": "Chaining, routing and parallel calls",
+   "kid": "Fixed steps with gates, the right path per input, concurrent calls"
+  },
+  "agentic/context-engineering": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-1-inside-the-loop/#context-engineering",
+   "label": "Context engineering",
+   "kid": "The right information at the right step, nothing more"
+  },
+  "agentic/evaluator-optimizer": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-2-patterns-that-hold/#evaluator-and-optimizer",
+   "label": "Evaluator and optimizer",
+   "kid": "Draft, check against criteria, revise, with a cap"
+  },
+  "agentic/failure-modes": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-4-agents-in-production/#why-agents-fail",
+   "label": "Why agents fail",
+   "kid": "A few patterns, each with an engineering fix"
+  },
+  "agentic/human-in-the-loop": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-2-patterns-that-hold/#human-in-the-loop",
+   "label": "Human in the loop",
+   "kid": "People approve what is hard to undo"
+  },
+  "agentic/long-running-agents": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-4-agents-in-production/#long-running-agents",
+   "label": "Long-running agents",
+   "kid": "Units, checkpoints, progress files and budgets"
+  },
+  "agentic/multi-agent": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-2-patterns-that-hold/#multi-agent-systems",
+   "label": "Multi-agent systems",
+   "kid": "Breadth-first wins, coordination costs"
+  },
+  "agentic/orchestrator-workers": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-2-patterns-that-hold/#orchestrator-and-workers",
+   "label": "Orchestrator and workers",
+   "kid": "A lead plans, workers read in fresh contexts"
+  },
+  "agentic/parallel-agents": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-3-shipping-software-with-agents/#parallel-agents-on-worktrees",
+   "label": "Parallel agents on worktrees",
+   "kid": "One worktree per agent; limited by review capacity"
+  },
+  "agentic/reviewing-agent-code": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-3-shipping-software-with-agents/#reviewing-agent-written-code",
+   "label": "Reviewing agent-written code",
+   "kid": "Test diffs first, then assumptions, scope and security"
+  },
+  "agentic/task-specs": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-3-shipping-software-with-agents/#writing-tasks-and-specs-for-agents",
+   "label": "Writing tasks and specs for agents",
+   "kid": "Goal with its reason, context, constraints, done"
+  },
+  "agentic/tests-as-feedback": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-3-shipping-software-with-agents/#tests-types-and-checks-as-feedback",
+   "label": "Tests, types and checks as feedback",
+   "kid": "Reproduce first; tests are the agent’s eyes"
+  },
+  "agentic/tool-design": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-1-inside-the-loop/#designing-tools-for-agents",
+   "label": "Designing tools for agents",
+   "kid": "Few task-shaped tools, clear descriptions, helpful errors"
+  },
+  "agentic/workflows-vs-agents": {
+   "url": "https://blog.suryarao.in/2026/12/11/agentic-development-1-inside-the-loop/#workflows-versus-agents",
+   "label": "Workflows versus agents",
+   "kid": "Code decides the path, or the model does; start simple"
+  },
   "ai/advanced-rag": {
    "url": "https://blog.suryarao.in/2026/12/07/ai-for-java-developers/#part-3-the-professors-own-library",
    "label": "Part 3: The Professor’s own library",
@@ -398,6 +520,116 @@
    "url": "https://blog.suryarao.in/2026/10/12/spring-boot-and-the-spring-container/#part-4-an-order-arrives",
    "label": "Part 4: An order arrives",
    "kid": "Check the order makes sense"
+  },
+  "claude/agent-sdk": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-4-running-claude-agents/#the-claude-agent-sdk",
+   "label": "The Claude Agent SDK",
+   "kid": "Claude Code’s harness as a library you host"
+  },
+  "claude/agent-skills": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#agent-skills",
+   "label": "Agent Skills",
+   "kid": "Know-how loaded only when a task needs it"
+  },
+  "claude/batches": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#message-batches",
+   "label": "Message batches",
+   "kid": "Bulk work at half price, matched by custom ID"
+  },
+  "claude/claude-code": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-3-claude-code/#what-claude-code-actually-is",
+   "label": "What Claude Code actually is",
+   "kid": "Explore, plan, code, verify, then review the diff"
+  },
+  "claude/claude-code-ci": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-3-claude-code/#headless-mode-and-github-actions",
+   "label": "Headless mode and GitHub Actions",
+   "kid": "Unattended runs with least privilege and human merges"
+  },
+  "claude/claude-code-extend": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-3-claude-code/#skills-subagents-slash-commands-and-plugins",
+   "label": "Skills, subagents, slash commands and plugins",
+   "kid": "Team know-how and specialists, shared as files"
+  },
+  "claude/claude-code-hooks": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-3-claude-code/#hooks",
+   "label": "Hooks",
+   "kid": "Rules enforced by code at every step"
+  },
+  "claude/claude-code-permissions": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-3-claude-code/#permission-modes-and-settings",
+   "label": "Permission modes and settings",
+   "kid": "Allow the routine, deny the dangerous, ask the rest"
+  },
+  "claude/claude-md": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-3-claude-code/#claudemd-and-project-memory",
+   "label": "CLAUDE.md and project memory",
+   "kid": "Commands, conventions and traps every session reads"
+  },
+  "claude/claude-models": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-1-foundations/#pick-per-route-revisit-per-release",
+   "label": "Pick per route, revisit per release",
+   "kid": "Model and effort per route, in config, checked by evals"
+  },
+  "claude/compaction": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#context-editing-and-compaction",
+   "label": "Context editing and compaction",
+   "kid": "Clear stale results, summarise when the window fills"
+  },
+  "claude/keeping-up": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-4-running-claude-agents/#keeping-up-with-a-field-that-changes-monthly",
+   "label": "Keeping up with a field that changes monthly",
+   "kid": "Config, evals, migration notes, one change at a time"
+  },
+  "claude/long-context-files": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-1-foundations/#long-context-files-and-citations",
+   "label": "Long context, files and citations",
+   "kid": "Whole documents when bounded, with sources shown"
+  },
+  "claude/managed-agents": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-4-running-claude-agents/#claude-managed-agents",
+   "label": "Claude Managed Agents",
+   "kid": "Anthropic hosts the loop, sandbox, versions and vaults"
+  },
+  "claude/mcp-claude": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#mcp-with-claude-and-mcp-servers-in-java",
+   "label": "MCP with Claude, and MCP servers in Java",
+   "kid": "Expose your systems once, per user, to every client"
+  },
+  "claude/memory-tool": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#the-memory-tool",
+   "label": "The memory tool",
+   "kid": "File-like memory across sessions, stored by you"
+  },
+  "claude/messages-api": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-1-foundations/#the-messages-api-from-java",
+   "label": "The Messages API from Java",
+   "kid": "Stateless calls, typed blocks, read the stop reason first"
+  },
+  "claude/prompt-caching": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-1-foundations/#prompt-caching",
+   "label": "Prompt caching",
+   "kid": "Stable prefix first, volatile last, verify cache reads"
+  },
+  "claude/server-tools": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#server-tools",
+   "label": "Server tools",
+   "kid": "Anthropic runs search, fetch and a sandbox for you"
+  },
+  "claude/structured-outputs": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#structured-outputs-and-strict-tools",
+   "label": "Structured outputs and strict tools",
+   "kid": "Guaranteed JSON shape; you still check the meaning"
+  },
+  "claude/thinking-effort": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-1-foundations/#adaptive-thinking-and-the-effort-dial",
+   "label": "Adaptive thinking and the effort dial",
+   "kid": "The model decides how much to think; you set effort"
+  },
+  "claude/tool-search": {
+   "url": "https://blog.suryarao.in/2026/12/11/building-with-claude-2-api-features-for-agents/#tool-search-and-programmatic-tool-calling",
+   "label": "Tool search and programmatic tool calling",
+   "kid": "Load tools on demand; loop over calls in code"
   },
   "conc/atomics": {
    "url": "https://blog.suryarao.in/2026/10/28/concurrency-and-virtual-threads/#part-1-more-cooks-more-problems",
