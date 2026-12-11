@@ -33,7 +33,7 @@
   about: Class loading, memory layout, garbage collectors, the JIT, and how to profile and tune a running service.
   topics: [Class loading, Heap & stack, G1 & ZGC, JIT, JFR, Heap dumps]
 - slug: conc
-  status: planned
+  status: live
   title: Concurrency & Virtual Threads
   short: Concurrency
   area: Language & runtime
